@@ -1,0 +1,113 @@
+{
+ "file": "124_tabineko_cancel.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:36:29.414Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "cancel",
+    "not_booking_type": null,
+    "site": "たびねこ予約",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "TN-250294"
+    ],
+    "booking_number_text": "TN-250294",
+    "guest_name": "Olivia Silva 様",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 30,
+     "weekday_text": "土",
+     "time": "18:00",
+     "text": "2027年1月30日(土)18:00"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 1,
+     "day": 31,
+     "weekday_text": "日",
+     "time": "10:00",
+     "text": "2027年1月31日(日)10:00"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "一棟貸し「朝霧」",
+      "guess": "R2",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 1,
+    "children": null,
+    "infants": null,
+    "people_text": "大人1名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 13000,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 867,
+    "output": 419,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "cancel",
+    "not_booking_type": null,
+    "site": "たびねこ予約",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "TN-250294"
+    ],
+    "booking_number_text": "TN-250294",
+    "guest_name": "Olivia Silva",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 30,
+     "weekday_text": "土",
+     "time": "18:00",
+     "text": "2027年1月30日(土)18:00"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 1,
+     "day": 31,
+     "weekday_text": "日",
+     "time": "10:00",
+     "text": "2027年1月31日(日)10:00"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "一棟貸し「朝霧」",
+      "guess": "R2",
+      "adults": 1,
+      "children": null
+     }
+    ],
+    "adults": 1,
+    "children": null,
+    "infants": null,
+    "people_text": "大人1名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 13000,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 867,
+    "output": 419,
+    "thought": 0
+   }
+  }
+ ]
+}

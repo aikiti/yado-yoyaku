@@ -1,0 +1,125 @@
+{
+ "file": "040_soramame_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:25:52.070Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "そらまめトラベル",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "SM-56156"
+    ],
+    "booking_number_text": "SM-56156",
+    "guest_name": "山内 友美",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 2,
+     "weekday_text": "火",
+     "time": "17:00",
+     "text": "2027/02/02(火)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 4,
+     "weekday_text": "木",
+     "time": null,
+     "text": "2027/02/04(木)"
+    },
+    "nights": 2,
+    "nights_text": "2泊",
+    "rooms": [
+     {
+      "text": "Wakakusa Villa(大人2名)",
+      "guess": "R3",
+      "adults": 2,
+      "children": null
+     },
+     {
+      "text": "Ran House(大人2名・子ども1名)",
+      "guess": "R7",
+      "adults": 2,
+      "children": 1
+     }
+    ],
+    "adults": 4,
+    "children": 1,
+    "infants": null,
+    "people_text": "合計 大人4名・子ども1名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 68000,
+    "requests": "到着が遅くなるかもしれません。",
+    "concerns": []
+   },
+   "usage": {
+    "input": 898,
+    "output": 460,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "そらまめトラベル",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "SM-56156"
+    ],
+    "booking_number_text": "SM-56156",
+    "guest_name": "山内 友美",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 2,
+     "weekday_text": "火",
+     "time": "17:00",
+     "text": "2027/02/02(火)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 4,
+     "weekday_text": "木",
+     "time": null,
+     "text": "2027/02/04(木)"
+    },
+    "nights": 2,
+    "nights_text": "2泊",
+    "rooms": [
+     {
+      "text": "Wakakusa Villa(大人2名)",
+      "guess": "R3",
+      "adults": 2,
+      "children": null
+     },
+     {
+      "text": "Ran House(大人2名・子ども1名)",
+      "guess": "R7",
+      "adults": 2,
+      "children": 1
+     }
+    ],
+    "adults": 4,
+    "children": 1,
+    "infants": null,
+    "people_text": "合計 大人4名・子ども1名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 68000,
+    "requests": "到着が遅くなるかもしれません。",
+    "concerns": []
+   },
+   "usage": {
+    "input": 898,
+    "output": 460,
+    "thought": 0
+   }
+  }
+ ]
+}

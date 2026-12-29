@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 496" width="760" height="496" role="img" aria-labelledby="t d" font-family="'BIZ UDPGothic','Hiragino Sans','Yu Gothic UI','Yu Gothic','Noto Sans JP',sans-serif">
+<title id="t">足した6つが、どこに効くか</title>
+<desc id="d">はじめのやり方は、渡す前に作り物を流して不具合を見つけ、渡したあとは宿の方が見比べながら慣れて、見つけた不具合をリストに残す。6つを足して、渡す前に取り置きと画像の増やし方、渡したあとに裏で回す・件数で終わりを決める・今のやり方も採点する、次の仕組みに予想の当たり外れ、まで広がった。見比べるのは仕組みに任せ、合格した種類から宿の方が使い始めて慣れる。</desc>
+<defs><marker id="ya" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#55635c"/></marker></defs>
+<rect width="760" height="496" fill="#ffffff"/>
+<path d="M112 14 H310 L320 41 L310 68 H112 z" fill="#1f4d3a"/>
+<text x="212.0" y="38" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">渡す前</text>
+<text x="212.0" y="59" font-size="12.5" fill="#ffffff" text-anchor="middle">たとえると「研修」</text>
+<path d="M330 14 H546 L556 41 L546 68 H330 z" fill="#1f4d3a"/>
+<text x="439.0" y="38" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">渡したあと</text>
+<text x="439.0" y="59" font-size="12.5" fill="#ffffff" text-anchor="middle">たとえると「見習い」</text>
+<path d="M566 14 H736 L746 41 L736 68 H566 z" fill="#1f4d3a"/>
+<text x="652.0" y="38" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">次の仕組み</text>
+<text x="652.0" y="59" font-size="12.5" fill="#ffffff" text-anchor="middle">たとえると「次の新人」</text>
+<text x="10" y="112" font-size="15" fill="#55635c" font-weight="700">はじめの</text>
+<text x="10" y="132" font-size="15" fill="#55635c" font-weight="700">やり方</text>
+<rect x="112" y="84" width="208" height="66" rx="8" fill="#f1f3f2" stroke="#f1f3f2" stroke-width="1.5"/>
+<text x="216.0" y="112" font-size="14.5" fill="#1d2421" text-anchor="middle">作り物を流して</text>
+<text x="216.0" y="134" font-size="14.5" fill="#1d2421" text-anchor="middle">不具合を先に見つける</text>
+<rect x="330" y="84" width="226" height="66" rx="8" fill="#f1f3f2" stroke="#f1f3f2" stroke-width="1.5"/>
+<text x="443.0" y="112" font-size="14.5" fill="#1d2421" text-anchor="middle">宿の方が、答えを</text>
+<text x="443.0" y="134" font-size="14.5" fill="#1d2421" text-anchor="middle">見比べながら慣れる</text>
+<rect x="566" y="84" width="180" height="66" rx="8" fill="#f1f3f2" stroke="#f1f3f2" stroke-width="1.5"/>
+<text x="656.0" y="112" font-size="14.5" fill="#1d2421" text-anchor="middle">見つけた不具合を</text>
+<text x="656.0" y="134" font-size="14.5" fill="#1d2421" text-anchor="middle">リストに残す</text>
+<text x="10" y="196" font-size="15" fill="#1f4d3a" font-weight="700">6つを</text>
+<text x="10" y="216" font-size="15" fill="#1f4d3a" font-weight="700">足したあと</text>
+<rect x="112" y="168" width="208" height="78" rx="8" fill="#eaf2ed" stroke="#2f7d5b" stroke-width="1.5"/>
+<text x="124" y="194" font-size="17" fill="#1f4d3a" font-weight="700">取り置き</text>
+<text x="124" y="215" font-size="13.5" fill="#1d2421">最後に、初めて見る</text>
+<text x="124" y="233" font-size="13.5" fill="#1d2421">メールで1回だけ試す</text>
+<rect x="112" y="256" width="208" height="78" rx="8" fill="#eaf2ed" stroke="#2f7d5b" stroke-width="1.5"/>
+<text x="124" y="282" font-size="17" fill="#1f4d3a" font-weight="700">画像は1枚から増やす</text>
+<text x="124" y="303" font-size="13.5" fill="#1d2421">1枚を暗くする・ぼかす</text>
+<text x="124" y="321" font-size="13.5" fill="#1d2421">（予約では使わない）</text>
+<rect x="330" y="168" width="226" height="78" rx="8" fill="#eaf2ed" stroke="#2f7d5b" stroke-width="1.5"/>
+<text x="342" y="194" font-size="17" fill="#1f4d3a" font-weight="700">裏で回す</text>
+<text x="342" y="215" font-size="13.5" fill="#1d2421">宿の方は今のやり方だけ。</text>
+<text x="342" y="233" font-size="13.5" fill="#1d2421">見比べるのは仕組み</text>
+<rect x="330" y="256" width="226" height="78" rx="8" fill="#eaf2ed" stroke="#2f7d5b" stroke-width="1.5"/>
+<text x="342" y="282" font-size="17" fill="#1f4d3a" font-weight="700">件数で終わりを決める</text>
+<text x="342" y="303" font-size="13.5" fill="#1d2421">「2週間たったら」ではなく</text>
+<text x="342" y="321" font-size="13.5" fill="#1d2421">「300件見比べたら」</text>
+<rect x="330" y="344" width="226" height="78" rx="8" fill="#eaf2ed" stroke="#2f7d5b" stroke-width="1.5"/>
+<text x="342" y="370" font-size="17" fill="#1f4d3a" font-weight="700">今のやり方も採点する</text>
+<text x="342" y="391" font-size="13.5" fill="#1d2421">「間違い0なら」ではなく</text>
+<text x="342" y="409" font-size="13.5" fill="#1d2421">「今より正確なら」合格</text>
+<rect x="566" y="168" width="180" height="78" rx="8" fill="#eaf2ed" stroke="#2f7d5b" stroke-width="1.5"/>
+<text x="578" y="194" font-size="17" fill="#1f4d3a" font-weight="700">予想の当たり外れ</text>
+<text x="578" y="215" font-size="13.5" fill="#1d2421">予想と実際を並べる。</text>
+<text x="578" y="233" font-size="13.5" fill="#1d2421">次の日数の目安になる</text>
+<path d="M443 425 V444" stroke="#55635c" stroke-width="2" fill="none" marker-end="url(#ya)"/>
+<rect x="330" y="447" width="226" height="40" rx="8" fill="#2f7d5b" stroke="#2f7d5b" stroke-width="1.5"/>
+<text x="443" y="472" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">合格した種類から使って慣れる</text>
+</svg>

@@ -1,0 +1,26 @@
+From: StayWagon <no-reply@staywagon.example>
+To: yoyaku@yado.example
+Date: 2026-11-14 03:22
+Subject: [StayWagon] New reservation - SW-88690
+Content-Type: text/plain
+
+Hello Mihon no Yado,
+
+StayWagon has received a new reservation for your property.
+
+--- Reservation ---
+Booking ref     : SW-88690
+Status          : New
+Guest name      : Olivia Brown
+Check-in        : 05/03/2027 (check-in from 15:00)
+Check-out       : 07/03/2027
+Length of stay  : 2 nights
+Room            : Shizuku House
+Guests          : 2 adults
+Meal plan       : Room only
+Total price     : JPY 52,000
+Guest request   : -
+-------------------
+
+Please do not reply to this email.
+StayWagon Partner Desk

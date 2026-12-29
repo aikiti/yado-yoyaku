@@ -1,0 +1,262 @@
+{
+ "file": "12_official_form.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-19-11-52",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "見本の宿 公式",
+    "facility": "見本の宿",
+    "booking_numbers": [],
+    "booking_number_text": null,
+    "guest_name": "佐藤 健太",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 20,
+     "weekday_text": null,
+     "time": "16:00ごろ",
+     "text": "2026/12/20"
+    },
+    "checkout": {
+     "year": 2026,
+     "month": 12,
+     "day": 22,
+     "weekday_text": null,
+     "time": null,
+     "text": "2026/12/22"
+    },
+    "nights": null,
+    "nights_text": null,
+    "rooms": [
+     {
+      "text": "朝霧",
+      "guess": "R2",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 3,
+    "children": null,
+    "infants": null,
+    "people_text": "大人3名",
+    "breakfast": "yes",
+    "plan": null,
+    "amount": null,
+    "requests": "車で伺います。駐車場は1台分お願いします。",
+    "concerns": []
+   },
+   "usage": {
+    "input": 825,
+    "output": 377,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ホームページのご予約フォーム",
+    "facility": "見本の宿",
+    "booking_numbers": [],
+    "booking_number_text": null,
+    "guest_name": "佐藤 健太",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 20,
+     "weekday_text": null,
+     "time": "16:00ごろ",
+     "text": "2026/12/20"
+    },
+    "checkout": {
+     "year": 2026,
+     "month": 12,
+     "day": 22,
+     "weekday_text": null,
+     "time": null,
+     "text": "2026/12/22"
+    },
+    "nights": null,
+    "nights_text": null,
+    "rooms": [
+     {
+      "text": "朝霧",
+      "guess": "R2",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 3,
+    "children": null,
+    "infants": null,
+    "people_text": "大人3名",
+    "breakfast": "yes",
+    "plan": null,
+    "amount": null,
+    "requests": "車で伺います。駐車場は1台分お願いします。",
+    "concerns": []
+   },
+   "usage": {
+    "input": 825,
+    "output": 376,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "見本の宿 公式",
+    "facility": "見本の宿",
+    "booking_numbers": [],
+    "booking_number_text": null,
+    "guest_name": "佐藤 健太",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 20,
+     "weekday_text": null,
+     "time": "16:00ごろ",
+     "text": "2026/12/20"
+    },
+    "checkout": {
+     "year": 2026,
+     "month": 12,
+     "day": 22,
+     "weekday_text": null,
+     "time": null,
+     "text": "2026/12/22"
+    },
+    "nights": null,
+    "nights_text": null,
+    "rooms": [
+     {
+      "text": "朝霧",
+      "guess": "R2",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 3,
+    "children": null,
+    "infants": null,
+    "people_text": "大人3名",
+    "breakfast": "yes",
+    "plan": null,
+    "amount": null,
+    "requests": "車で伺います。駐車場は1台分お願いします。",
+    "concerns": []
+   },
+   "usage": {
+    "input": 825,
+    "output": 377,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ホームページのご予約フォーム",
+    "facility": "見本の宿",
+    "booking_numbers": [],
+    "booking_number_text": null,
+    "guest_name": "佐藤 健太",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 20,
+     "weekday_text": null,
+     "time": "16:00ごろ",
+     "text": "2026/12/20"
+    },
+    "checkout": {
+     "year": 2026,
+     "month": 12,
+     "day": 22,
+     "weekday_text": null,
+     "time": null,
+     "text": "2026/12/22"
+    },
+    "nights": null,
+    "nights_text": null,
+    "rooms": [
+     {
+      "text": "朝霧",
+      "guess": "R2",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 3,
+    "children": null,
+    "infants": null,
+    "people_text": "大人3名",
+    "breakfast": "yes",
+    "plan": null,
+    "amount": null,
+    "requests": "車で伺います。駐車場は1台分お願いします。",
+    "concerns": []
+   },
+   "usage": {
+    "input": 825,
+    "output": 376,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ホームページ",
+    "facility": "見本の宿",
+    "booking_numbers": [],
+    "booking_number_text": null,
+    "guest_name": "佐藤 健太",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 20,
+     "weekday_text": null,
+     "time": "16:00ごろ",
+     "text": "2026/12/20"
+    },
+    "checkout": {
+     "year": 2026,
+     "month": 12,
+     "day": 22,
+     "weekday_text": null,
+     "time": null,
+     "text": "2026/12/22"
+    },
+    "nights": null,
+    "nights_text": null,
+    "rooms": [
+     {
+      "text": "朝霧",
+      "guess": "R2",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 3,
+    "children": null,
+    "infants": null,
+    "people_text": "大人3名",
+    "breakfast": "yes",
+    "plan": null,
+    "amount": null,
+    "requests": "車で伺います。駐車場は1台分お願いします。",
+    "concerns": []
+   },
+   "usage": {
+    "input": 825,
+    "output": 373,
+    "thought": 0
+   }
+  }
+ ]
+}

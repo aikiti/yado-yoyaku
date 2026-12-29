@@ -1,0 +1,13 @@
+From: ゆけむりネット <yoyaku@yukemuri-net.example>
+To: yoyaku@yado.example
+Date: 2027-01-04 09:00
+Subject: 【ゆけむりネット】精算書を発行しました（2027年01月分）
+Content-Type: text/plain
+
+見本の宿 様
+
+ゆけむりネットの精算書を発行しました。
+管理画面の「精算」からご確認ください。
+
+※このメールは送信専用です。
+ゆけむりネット 宿泊施設窓口

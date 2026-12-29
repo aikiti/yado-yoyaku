@@ -1,0 +1,30 @@
+From: Mihon no Yado Official Booking (Nekonote Engine) <system@nekonote-engine.example>
+To: yoyaku@yado.example
+Date: 2026-11-11 22:10
+Subject: [Nekonote Booking Engine] New reservation KM-10044 (Mihon no Yado)
+Content-Type: text/plain
+
+To the reservations team,
+
+A new reservation was made on the English page of your official website.
+
+Reservation details
+- Reservation No.: KM-10044
+- Received: 2026-11-11 22:07 (JST)
+- Property: Mihon no Yado
+- Room: Kiri Machiya (Entire townhouse)
+- Guest: Chen Wei
+- Arrival: 29 Jan 2027 (Fri)
+- Departure: 1 Feb 2027 (Mon)
+- Nights: 3
+- Adults: 4
+- Children: 0
+- Plan: Room only
+- Total: JPY 105,000 (tax included, pay at the property)
+- Arrival time: not specified
+- Requests: none
+
+You can view or cancel this reservation in the admin screen.
+--
+Nekonote Booking Engine
+system@nekonote-engine.example

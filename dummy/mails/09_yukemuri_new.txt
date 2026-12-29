@@ -1,0 +1,26 @@
+From: ゆけむりネット <yoyaku@yukemuri-net.example>
+To: yoyaku@yado.example
+Date: 2026-11-10 13:33
+Subject: 【ゆけむりネット】ご予約成立のお知らせ（YK-7781）
+Content-Type: text/html
+
+<!DOCTYPE html>
+<html lang="ja">
+<head><meta charset="UTF-8"><title>ご予約成立のお知らせ</title></head>
+<body>
+<p>見本の宿 様</p>
+<p>ゆけむりネットで、次のご予約が成立しました。</p>
+<table border="1" cellpadding="4" cellspacing="0">
+<tr><th>予約番号</th><td>YK-7781</td></tr>
+<tr><th>お名前</th><td>中村 健 様</td></tr>
+<tr><th>チェックイン</th><td>2027年1月22日(金) 16:00</td></tr>
+<tr><th>チェックアウト</th><td>2027年1月23日(土)</td></tr>
+<tr><th>泊数</th><td>1泊</td></tr>
+<tr><th>お部屋</th><td>しおⅡ</td></tr>
+<tr><th>人数</th><td>大人3名</td></tr>
+<tr><th>お食事</th><td>朝食付き</td></tr>
+<tr><th>料金</th><td>33,000円（税込）</td></tr>
+</table>
+<p>※このメールは送信専用です。<br>ゆけむりネット 宿泊施設窓口</p>
+</body>
+</html>

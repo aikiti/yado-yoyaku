@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 222" width="760" height="222" role="img" aria-labelledby="t d" font-family="'BIZ UDPGothic','Hiragino Sans','Yu Gothic UI','Yu Gothic','Noto Sans JP',sans-serif">
+<title id="t">流した件数と、間違い0件のときに言えること</title>
+<desc id="d">間違いが0件のとき、本当の間違いの割合は、30件なら多くても約10%、100件なら約3%、300件なら約1%、1000件なら約0.3%。</desc>
+<defs><marker id="ya" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#55635c"/></marker></defs>
+<rect width="760" height="222" fill="#ffffff"/>
+<text x="16" y="30" font-size="16.5" fill="#1d2421" font-weight="700">間違いが0件のとき、本当の間違いは多くてもどれほどか</text>
+<text x="94" y="71" font-size="16" fill="#1d2421" text-anchor="end">30件</text>
+<path d="M108 54 H624.0 Q628.0 54 628.0 58 V74 Q628.0 78 624.0 78 H108 z" fill="#2f7d5b"/>
+<text x="638.0" y="72" font-size="16" fill="#1d2421" font-weight="700">約10%</text>
+<text x="94" y="111" font-size="16" fill="#1d2421" text-anchor="end">100件</text>
+<path d="M108 94 H260.0 Q264.0 94 264.0 98 V114 Q264.0 118 260.0 118 H108 z" fill="#2f7d5b"/>
+<text x="274.0" y="112" font-size="16" fill="#1d2421" font-weight="700">約3%</text>
+<text x="94" y="151" font-size="16" fill="#1d2421" text-anchor="end">300件</text>
+<path d="M108 134 H156.0 Q160.0 134 160.0 138 V154 Q160.0 158 156.0 158 H108 z" fill="#2f7d5b"/>
+<text x="170.0" y="152" font-size="16" fill="#1d2421" font-weight="700">約1%</text>
+<text x="94" y="191" font-size="16" fill="#1d2421" text-anchor="end">1,000件</text>
+<path d="M108 174 H119.6 Q123.6 174 123.6 178 V194 Q123.6 198 119.6 198 H108 z" fill="#2f7d5b"/>
+<text x="133.6" y="192" font-size="16" fill="#1d2421" font-weight="700">約0.3%</text>
+<line x1="108" y1="46" x2="108" y2="206" stroke="#c3cec8" stroke-width="1"/>
+</svg>

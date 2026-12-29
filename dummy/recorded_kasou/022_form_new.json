@@ -1,0 +1,109 @@
+{
+ "file": "022_form_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:23:30.869Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ホームページのご予約フォーム",
+    "facility": "見本の宿",
+    "booking_numbers": [],
+    "booking_number_text": null,
+    "guest_name": "青木 美穂",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 17,
+     "weekday_text": null,
+     "time": null,
+     "text": "2026/12/17"
+    },
+    "checkout": {
+     "year": 2026,
+     "month": 12,
+     "day": 18,
+     "weekday_text": null,
+     "time": null,
+     "text": "2026/12/18"
+    },
+    "nights": null,
+    "nights_text": null,
+    "rooms": [
+     {
+      "text": "若草",
+      "guess": "R3",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 4,
+    "children": null,
+    "infants": null,
+    "people_text": "大人4名",
+    "breakfast": "yes",
+    "plan": null,
+    "amount": null,
+    "requests": "ベビーベッドがあれば助かります。",
+    "concerns": []
+   },
+   "usage": {
+    "input": 781,
+    "output": 358,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ホームページのご予約フォーム",
+    "facility": "見本の宿",
+    "booking_numbers": [],
+    "booking_number_text": null,
+    "guest_name": "青木 美穂",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 17,
+     "weekday_text": null,
+     "time": null,
+     "text": "2026/12/17"
+    },
+    "checkout": {
+     "year": 2026,
+     "month": 12,
+     "day": 18,
+     "weekday_text": null,
+     "time": null,
+     "text": "2026/12/18"
+    },
+    "nights": null,
+    "nights_text": null,
+    "rooms": [
+     {
+      "text": "若草",
+      "guess": "R3",
+      "adults": 4,
+      "children": null
+     }
+    ],
+    "adults": 4,
+    "children": null,
+    "infants": null,
+    "people_text": "大人4名",
+    "breakfast": "yes",
+    "plan": null,
+    "amount": null,
+    "requests": "ベビーベッドがあれば助かります。",
+    "concerns": []
+   },
+   "usage": {
+    "input": 781,
+    "output": 359,
+    "thought": 0
+   }
+  }
+ ]
+}

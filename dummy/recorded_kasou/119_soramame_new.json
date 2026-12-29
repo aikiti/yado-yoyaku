@@ -1,0 +1,113 @@
+{
+ "file": "119_soramame_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:35:41.184Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "そらまめトラベル",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "SM-56460"
+    ],
+    "booking_number_text": "SM-56460",
+    "guest_name": "前川 恵子",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 9,
+     "weekday_text": "土",
+     "time": null,
+     "text": "2027/01/09(土)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 1,
+     "day": 14,
+     "weekday_text": "木",
+     "time": null,
+     "text": "2027/01/14(木)"
+    },
+    "nights": 5,
+    "nights_text": "5泊",
+    "rooms": [
+     {
+      "text": "Akatsuki House",
+      "guess": "R1",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": 2,
+    "infants": null,
+    "people_text": "大人2名・子ども2名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 70000,
+    "requests": "ベビーベッドがあれば助かります。",
+    "concerns": []
+   },
+   "usage": {
+    "input": 860,
+    "output": 403,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "そらまめトラベル",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "SM-56460"
+    ],
+    "booking_number_text": "SM-56460",
+    "guest_name": "前川 恵子",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 9,
+     "weekday_text": "土",
+     "time": null,
+     "text": "2027/01/09(土)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 1,
+     "day": 14,
+     "weekday_text": "木",
+     "time": null,
+     "text": "2027/01/14(木)"
+    },
+    "nights": 5,
+    "nights_text": "5泊",
+    "rooms": [
+     {
+      "text": "Akatsuki House",
+      "guess": "R1",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": 2,
+    "infants": null,
+    "people_text": "大人2名・子ども2名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 70000,
+    "requests": "ベビーベッドがあれば助かります。",
+    "concerns": []
+   },
+   "usage": {
+    "input": 860,
+    "output": 403,
+    "thought": 0
+   }
+  }
+ ]
+}

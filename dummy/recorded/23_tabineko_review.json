@@ -1,0 +1,235 @@
+{
+ "file": "23_tabineko_review.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-19-11-52",
+ "runs": [
+  {
+   "data": {
+    "kind": "not_booking",
+    "not_booking_type": "口コミ",
+    "site": "たびねこ予約",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "TN-239500"
+    ],
+    "booking_number_text": "TN-239500",
+    "guest_name": null,
+    "checkin": {
+     "year": null,
+     "month": null,
+     "day": null,
+     "weekday_text": null,
+     "time": null,
+     "text": null
+    },
+    "checkout": {
+     "year": null,
+     "month": null,
+     "day": null,
+     "weekday_text": null,
+     "time": null,
+     "text": null
+    },
+    "nights": null,
+    "nights_text": null,
+    "rooms": [],
+    "adults": null,
+    "children": null,
+    "infants": null,
+    "people_text": null,
+    "breakfast": "unknown",
+    "plan": null,
+    "amount": null,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 834,
+    "output": 297,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "not_booking",
+    "not_booking_type": "口コミ",
+    "site": "たびねこ予約",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "TN-239500"
+    ],
+    "booking_number_text": "TN-239500",
+    "guest_name": null,
+    "checkin": {
+     "year": null,
+     "month": null,
+     "day": null,
+     "weekday_text": null,
+     "time": null,
+     "text": null
+    },
+    "checkout": {
+     "year": null,
+     "month": null,
+     "day": null,
+     "weekday_text": null,
+     "time": null,
+     "text": null
+    },
+    "nights": null,
+    "nights_text": null,
+    "rooms": [],
+    "adults": null,
+    "children": null,
+    "infants": null,
+    "people_text": null,
+    "breakfast": "unknown",
+    "plan": null,
+    "amount": null,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 834,
+    "output": 297,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "not_booking",
+    "not_booking_type": "口コミ",
+    "site": "たびねこ予約",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "TN-239500"
+    ],
+    "booking_number_text": "TN-239500",
+    "guest_name": null,
+    "checkin": {
+     "year": null,
+     "month": null,
+     "day": null,
+     "weekday_text": null,
+     "time": null,
+     "text": null
+    },
+    "checkout": {
+     "year": null,
+     "month": null,
+     "day": null,
+     "weekday_text": null,
+     "time": null,
+     "text": null
+    },
+    "nights": null,
+    "nights_text": null,
+    "rooms": [],
+    "adults": null,
+    "children": null,
+    "infants": null,
+    "people_text": null,
+    "breakfast": "unknown",
+    "plan": null,
+    "amount": null,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 834,
+    "output": 297,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "not_booking",
+    "not_booking_type": "口コミ",
+    "site": "たびねこ予約",
+    "facility": "見本の宿",
+    "booking_numbers": [],
+    "booking_number_text": null,
+    "guest_name": null,
+    "checkin": {
+     "year": null,
+     "month": null,
+     "day": null,
+     "weekday_text": null,
+     "time": null,
+     "text": null
+    },
+    "checkout": {
+     "year": null,
+     "month": null,
+     "day": null,
+     "weekday_text": null,
+     "time": null,
+     "text": null
+    },
+    "nights": null,
+    "nights_text": null,
+    "rooms": [],
+    "adults": null,
+    "children": null,
+    "infants": null,
+    "people_text": null,
+    "breakfast": "unknown",
+    "plan": null,
+    "amount": null,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 834,
+    "output": 274,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "not_booking",
+    "not_booking_type": "口コミ",
+    "site": "たびねこ予約",
+    "facility": "見本の宿",
+    "booking_numbers": [],
+    "booking_number_text": null,
+    "guest_name": null,
+    "checkin": {
+     "year": null,
+     "month": null,
+     "day": null,
+     "weekday_text": null,
+     "time": null,
+     "text": null
+    },
+    "checkout": {
+     "year": null,
+     "month": null,
+     "day": null,
+     "weekday_text": null,
+     "time": null,
+     "text": null
+    },
+    "nights": null,
+    "nights_text": null,
+    "rooms": [],
+    "adults": null,
+    "children": null,
+    "infants": null,
+    "people_text": null,
+    "breakfast": "unknown",
+    "plan": null,
+    "amount": null,
+    "requests": null,
+    "concerns": [
+     "口コミのメールであり予約の新規・変更・取消ではない"
+    ]
+   },
+   "usage": {
+    "input": 834,
+    "output": 293,
+    "thought": 0
+   }
+  }
+ ]
+}

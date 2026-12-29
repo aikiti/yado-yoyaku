@@ -1,0 +1,109 @@
+{
+ "file": "140_form_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:38:23.120Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ホームページ",
+    "facility": "見本の宿",
+    "booking_numbers": [],
+    "booking_number_text": null,
+    "guest_name": "平野 真由美",
+    "checkin": {
+     "year": 2027,
+     "month": 3,
+     "day": 15,
+     "weekday_text": null,
+     "time": null,
+     "text": "2027/03/15"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 3,
+     "day": 16,
+     "weekday_text": null,
+     "time": null,
+     "text": "2027/03/16"
+    },
+    "nights": null,
+    "nights_text": null,
+    "rooms": [
+     {
+      "text": "しおII",
+      "guess": "R6",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "大人2名",
+    "breakfast": "no",
+    "plan": null,
+    "amount": null,
+    "requests": "とくになし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 776,
+    "output": 353,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "見本の宿 公式",
+    "facility": "見本の宿",
+    "booking_numbers": [],
+    "booking_number_text": null,
+    "guest_name": "平野 真由美",
+    "checkin": {
+     "year": 2027,
+     "month": 3,
+     "day": 15,
+     "weekday_text": null,
+     "time": null,
+     "text": "2027/03/15"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 3,
+     "day": 16,
+     "weekday_text": null,
+     "time": null,
+     "text": "2027/03/16"
+    },
+    "nights": null,
+    "nights_text": null,
+    "rooms": [
+     {
+      "text": "しおII",
+      "guess": "R6",
+      "adults": 2,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "大人2名",
+    "breakfast": "no",
+    "plan": null,
+    "amount": null,
+    "requests": "とくになし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 776,
+    "output": 357,
+    "thought": 0
+   }
+  }
+ ]
+}

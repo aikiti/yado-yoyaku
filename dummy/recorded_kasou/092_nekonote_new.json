@@ -1,0 +1,113 @@
+{
+ "file": "092_nekonote_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:32:20.684Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ねこのて予約エンジン",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "KM-10628"
+    ],
+    "booking_number_text": "KM-10628",
+    "guest_name": "山内 翔",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 4,
+     "weekday_text": "月",
+     "time": "15:30",
+     "text": "2027年1月4日(月)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 1,
+     "day": 5,
+     "weekday_text": "火",
+     "time": null,
+     "text": "1月5日(火)"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "しおII(一棟貸し・3名様まで)",
+      "guess": "R6",
+      "adults": 2,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "大人2名",
+    "breakfast": "yes",
+    "plan": "朝食付きプラン",
+    "amount": 15000,
+    "requests": "記念日の旅行です。",
+    "concerns": []
+   },
+   "usage": {
+    "input": 885,
+    "output": 402,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ねこのて予約エンジン",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "KM-10628"
+    ],
+    "booking_number_text": "KM-10628",
+    "guest_name": "山内 翔",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 4,
+     "weekday_text": "月",
+     "time": "15:30",
+     "text": "2027年1月4日(月)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 1,
+     "day": 5,
+     "weekday_text": "火",
+     "time": null,
+     "text": "1月5日(火)"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "しおII(一棟貸し・3名様まで)",
+      "guess": "R6",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "大人2名",
+    "breakfast": "yes",
+    "plan": "朝食付きプラン",
+    "amount": 15000,
+    "requests": "記念日の旅行です。",
+    "concerns": []
+   },
+   "usage": {
+    "input": 885,
+    "output": 401,
+    "thought": 0
+   }
+  }
+ ]
+}

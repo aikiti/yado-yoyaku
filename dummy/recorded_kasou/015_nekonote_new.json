@@ -1,0 +1,113 @@
+{
+ "file": "015_nekonote_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:22:41.109Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ねこのて予約エンジン",
+    "facility": "見本の宿 離れ・蘭",
+    "booking_numbers": [
+     "KM-10520"
+    ],
+    "booking_number_text": "KM-10520",
+    "guest_name": "渡部 修",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 26,
+     "weekday_text": "土",
+     "time": "15:30",
+     "text": "2026年12月26日(土)"
+    },
+    "checkout": {
+     "year": 2026,
+     "month": 12,
+     "day": 27,
+     "weekday_text": "日",
+     "time": null,
+     "text": "12月27日(日)"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "一棟貸し(6名様まで)",
+      "guess": "R7",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 3,
+    "children": null,
+    "infants": null,
+    "people_text": "大人3名",
+    "breakfast": "yes",
+    "plan": "朝食付きプラン",
+    "amount": 23400,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 891,
+    "output": 407,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ねこのて予約エンジン",
+    "facility": "見本の宿 離れ・蘭",
+    "booking_numbers": [
+     "KM-10520"
+    ],
+    "booking_number_text": "KM-10520",
+    "guest_name": "渡部 修",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 26,
+     "weekday_text": "土",
+     "time": "15:30",
+     "text": "2026年12月26日(土)"
+    },
+    "checkout": {
+     "year": 2026,
+     "month": 12,
+     "day": 27,
+     "weekday_text": "日",
+     "time": null,
+     "text": "12月27日(日)"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "一棟貸し(6名様まで)",
+      "guess": "UNKNOWN",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 3,
+    "children": null,
+    "infants": null,
+    "people_text": "大人3名",
+    "breakfast": "yes",
+    "plan": "朝食付きプラン",
+    "amount": 23400,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 891,
+    "output": 406,
+    "thought": 0
+   }
+  }
+ ]
+}

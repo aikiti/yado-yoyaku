@@ -1,0 +1,113 @@
+{
+ "file": "058_yukemuri_cancel.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:27:42.020Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "cancel",
+    "not_booking_type": null,
+    "site": "ゆけむりネット",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "YK-7934"
+    ],
+    "booking_number_text": "YK-7934",
+    "guest_name": "橋本 和也",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 24,
+     "weekday_text": "水",
+     "time": "15:00",
+     "text": "2027年2月24日(水) 15:00"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 25,
+     "weekday_text": "木",
+     "time": null,
+     "text": "2027年2月25日(木)"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "しおI",
+      "guess": "R5",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 1,
+    "children": null,
+    "infants": null,
+    "people_text": "大人1名",
+    "breakfast": "yes",
+    "plan": null,
+    "amount": 15000,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 813,
+    "output": 397,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "cancel",
+    "not_booking_type": null,
+    "site": "ゆけむりネット",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "YK-7934"
+    ],
+    "booking_number_text": "YK-7934",
+    "guest_name": "橋本 和也",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 24,
+     "weekday_text": "水",
+     "time": "15:00",
+     "text": "2027年2月24日(水) 15:00"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 25,
+     "weekday_text": "木",
+     "time": null,
+     "text": "2027年2月25日(木)"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "しおI",
+      "guess": "R5",
+      "adults": 1,
+      "children": null
+     }
+    ],
+    "adults": 1,
+    "children": null,
+    "infants": null,
+    "people_text": "大人1名",
+    "breakfast": "yes",
+    "plan": null,
+    "amount": 15000,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 813,
+    "output": 398,
+    "thought": 0
+   }
+  }
+ ]
+}

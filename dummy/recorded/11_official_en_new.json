@@ -1,0 +1,272 @@
+{
+ "file": "11_official_en_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-19-11-52",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "English page of your official website",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "KM-10044"
+    ],
+    "booking_number_text": "Reservation No.: KM-10044",
+    "guest_name": "Chen Wei",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 29,
+     "weekday_text": "Fri",
+     "time": null,
+     "text": "29 Jan 2027 (Fri)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 1,
+     "weekday_text": "Mon",
+     "time": null,
+     "text": "1 Feb 2027 (Mon)"
+    },
+    "nights": 3,
+    "nights_text": "3",
+    "rooms": [
+     {
+      "text": "Kiri Machiya (Entire townhouse)",
+      "guess": "R8",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 4,
+    "children": 0,
+    "infants": null,
+    "people_text": "Adults: 4",
+    "breakfast": "no",
+    "plan": "Room only",
+    "amount": 105000,
+    "requests": "none",
+    "concerns": []
+   },
+   "usage": {
+    "input": 920,
+    "output": 399,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "Nekonote Booking Engine",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "KM-10044"
+    ],
+    "booking_number_text": "KM-10044",
+    "guest_name": "Chen Wei",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 29,
+     "weekday_text": "Fri",
+     "time": null,
+     "text": "29 Jan 2027 (Fri)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 1,
+     "weekday_text": "Mon",
+     "time": null,
+     "text": "1 Feb 2027 (Mon)"
+    },
+    "nights": 3,
+    "nights_text": "3",
+    "rooms": [
+     {
+      "text": "Kiri Machiya (Entire townhouse)",
+      "guess": "R8",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 4,
+    "children": 0,
+    "infants": null,
+    "people_text": "Adults: 4",
+    "breakfast": "no",
+    "plan": "Room only",
+    "amount": 105000,
+    "requests": "none",
+    "concerns": []
+   },
+   "usage": {
+    "input": 920,
+    "output": 396,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "Nekonote Booking Engine",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "KM-10044"
+    ],
+    "booking_number_text": "KM-10044",
+    "guest_name": "Chen Wei",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 29,
+     "weekday_text": "Fri",
+     "time": null,
+     "text": "29 Jan 2027 (Fri)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 1,
+     "weekday_text": "Mon",
+     "time": null,
+     "text": "1 Feb 2027 (Mon)"
+    },
+    "nights": 3,
+    "nights_text": "3",
+    "rooms": [
+     {
+      "text": "Kiri Machiya (Entire townhouse)",
+      "guess": "R8",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 4,
+    "children": 0,
+    "infants": null,
+    "people_text": "Adults: 4",
+    "breakfast": "no",
+    "plan": "Room only",
+    "amount": 105000,
+    "requests": "none",
+    "concerns": []
+   },
+   "usage": {
+    "input": 920,
+    "output": 396,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "Nekonote Engine",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "KM-10044"
+    ],
+    "booking_number_text": "KM-10044",
+    "guest_name": "Chen Wei",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 29,
+     "weekday_text": "Fri",
+     "time": null,
+     "text": "29 Jan 2027 (Fri)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 1,
+     "weekday_text": "Mon",
+     "time": null,
+     "text": "1 Feb 2027 (Mon)"
+    },
+    "nights": 3,
+    "nights_text": "3",
+    "rooms": [
+     {
+      "text": "Kiri Machiya (Entire townhouse)",
+      "guess": "R8",
+      "adults": 4,
+      "children": 0
+     }
+    ],
+    "adults": 4,
+    "children": 0,
+    "infants": null,
+    "people_text": "Adults: 4, Children: 0",
+    "breakfast": "no",
+    "plan": "Room only",
+    "amount": 105000,
+    "requests": "none",
+    "concerns": []
+   },
+   "usage": {
+    "input": 920,
+    "output": 402,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "Nekonote Engine",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "KM-10044"
+    ],
+    "booking_number_text": "KM-10044",
+    "guest_name": "Chen Wei",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 29,
+     "weekday_text": "Fri",
+     "time": null,
+     "text": "29 Jan 2027 (Fri)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 1,
+     "weekday_text": "Mon",
+     "time": null,
+     "text": "1 Feb 2027 (Mon)"
+    },
+    "nights": 3,
+    "nights_text": "3",
+    "rooms": [
+     {
+      "text": "Kiri Machiya (Entire townhouse)",
+      "guess": "R8",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 4,
+    "children": 0,
+    "infants": null,
+    "people_text": "Adults: 4",
+    "breakfast": "no",
+    "plan": "Room only",
+    "amount": 105000,
+    "requests": "none",
+    "concerns": []
+   },
+   "usage": {
+    "input": 920,
+    "output": 395,
+    "thought": 0
+   }
+  }
+ ]
+}

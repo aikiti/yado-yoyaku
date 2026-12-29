@@ -1,0 +1,25 @@
+From: StayWagon <no-reply@staywagon.example>
+To: yoyaku@yado.example
+Date: 2026-12-15 04:55
+Subject: [StayWagon] Reservation cancelled - SW-89037
+Content-Type: text/plain
+
+Hello Mihon no Yado,
+
+A reservation for your property has been cancelled by the guest.
+
+--- Reservation ---
+Booking ref     : SW-89037
+Status          : Cancelled
+Guest name      : Lucas Silva
+Check-in        : Sat, 26 Dec 2026 (check-in from 15:00)
+Check-out       : Sun, 27 Dec 2026
+Length of stay  : 1 night
+Room            : Wakakusa Villa (Entire house)
+Guests          : 2 adults
+Meal plan       : Room only
+Total price     : JPY 16,000
+-------------------
+
+Please do not reply to this email.
+StayWagon Partner Desk

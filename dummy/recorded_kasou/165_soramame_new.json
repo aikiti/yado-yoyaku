@@ -1,0 +1,113 @@
+{
+ "file": "165_soramame_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:41:30.334Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "そらまめトラベル",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "SM-56128"
+    ],
+    "booking_number_text": "SM-56128",
+    "guest_name": "西川 健一",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 31,
+     "weekday_text": "日",
+     "time": null,
+     "text": "2027/01/31(日)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 1,
+     "weekday_text": "月",
+     "time": null,
+     "text": "2027/02/01(月)"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "Wakakusa Villa",
+      "guess": "R3",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 3,
+    "children": 2,
+    "infants": null,
+    "people_text": "大人3名・子ども2名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 20800,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 854,
+    "output": 398,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "そらまめトラベル",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "SM-56128"
+    ],
+    "booking_number_text": "SM-56128",
+    "guest_name": "西川 健一",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 31,
+     "weekday_text": "日",
+     "time": null,
+     "text": "2027/01/31(日)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 1,
+     "weekday_text": "月",
+     "time": null,
+     "text": "2027/02/01(月)"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "Wakakusa Villa",
+      "guess": "R3",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 3,
+    "children": 2,
+    "infants": null,
+    "people_text": "大人3名・子ども2名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 20800,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 854,
+    "output": 398,
+    "thought": 0
+   }
+  }
+ ]
+}

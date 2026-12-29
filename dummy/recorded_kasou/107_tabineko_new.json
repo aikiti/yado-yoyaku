@@ -1,0 +1,113 @@
+{
+ "file": "107_tabineko_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:34:14.426Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "たびねこ予約",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "TN-250663"
+    ],
+    "booking_number_text": "TN-250663",
+    "guest_name": "高田 早紀",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 10,
+     "weekday_text": "日",
+     "time": "15:30",
+     "text": "2027年1月10日(日)15:30"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 1,
+     "day": 12,
+     "weekday_text": "火",
+     "time": "10:00",
+     "text": "2027年1月12日(火)10:00"
+    },
+    "nights": 2,
+    "nights_text": "2泊",
+    "rooms": [
+     {
+      "text": "一棟貸し「しおII」",
+      "guess": "R6",
+      "adults": 2,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "大人2名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 30000,
+    "requests": "駐車場を1台お願いします。",
+    "concerns": []
+   },
+   "usage": {
+    "input": 857,
+    "output": 427,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "たびねこ予約",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "TN-250663"
+    ],
+    "booking_number_text": "TN-250663",
+    "guest_name": "高田 早紀",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 10,
+     "weekday_text": "日",
+     "time": "15:30",
+     "text": "2027年1月10日(日)15:30"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 1,
+     "day": 12,
+     "weekday_text": "火",
+     "time": "10:00",
+     "text": "2027年1月12日(火)10:00"
+    },
+    "nights": 2,
+    "nights_text": "2泊",
+    "rooms": [
+     {
+      "text": "一棟貸し「しおII」",
+      "guess": "R6",
+      "adults": 2,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "大人2名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 30000,
+    "requests": "駐車場を1台お願いします。",
+    "concerns": []
+   },
+   "usage": {
+    "input": 857,
+    "output": 427,
+    "thought": 0
+   }
+  }
+ ]
+}

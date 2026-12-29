@@ -1,0 +1,27 @@
+From: ゆけむりネット <yoyaku@yukemuri-net.example>
+To: yoyaku@yado.example
+Date: 2026-12-20 03:04
+Subject: 【ゆけむりネット】ご予約取消のお知らせ（YK-7934）
+Content-Type: text/html
+
+<!DOCTYPE html>
+<html lang="ja">
+<head><meta charset="UTF-8"><title>ご予約取消のお知らせ</title></head>
+<body>
+<p>見本の宿 様</p>
+<p>ゆけむりネットで、次のご予約が取り消されました。</p>
+<table border="1" cellpadding="4" cellspacing="0">
+<tr><th>予約番号</th><td>YK-7934</td></tr>
+<tr><th>状態</th><td>取消</td></tr>
+<tr><th>お名前</th><td>橋本 和也 様</td></tr>
+<tr><th>チェックイン</th><td>2027年2月24日(水) 15:00</td></tr>
+<tr><th>チェックアウト</th><td>2027年2月25日(木)</td></tr>
+<tr><th>泊数</th><td>1泊</td></tr>
+<tr><th>お部屋</th><td>しおⅠ</td></tr>
+<tr><th>人数</th><td>大人1名</td></tr>
+<tr><th>お食事</th><td>朝食付き</td></tr>
+<tr><th>料金</th><td>15,000円（税込）</td></tr>
+</table>
+<p>※このメールは送信専用です。<br>ゆけむりネット 宿泊施設窓口</p>
+</body>
+</html>

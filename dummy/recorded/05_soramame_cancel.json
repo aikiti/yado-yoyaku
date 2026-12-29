@@ -1,0 +1,272 @@
+{
+ "file": "05_soramame_cancel.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-19-11-52",
+ "runs": [
+  {
+   "data": {
+    "kind": "cancel",
+    "not_booking_type": null,
+    "site": "そらまめトラベル",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "SM-55021"
+    ],
+    "booking_number_text": "SM-55021",
+    "guest_name": "伊藤 由美",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 20,
+     "weekday_text": "日",
+     "time": null,
+     "text": "2026/12/20(日)"
+    },
+    "checkout": {
+     "year": 2026,
+     "month": 12,
+     "day": 22,
+     "weekday_text": "火",
+     "time": null,
+     "text": "2026/12/22(火)"
+    },
+    "nights": 2,
+    "nights_text": "2泊",
+    "rooms": [
+     {
+      "text": "Asagiri House",
+      "guess": "R2",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "大人2名",
+    "breakfast": "yes",
+    "plan": "朝食付きプラン",
+    "amount": 52800,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 900,
+    "output": 399,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "cancel",
+    "not_booking_type": null,
+    "site": "そらまめトラベル",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "SM-55021"
+    ],
+    "booking_number_text": "SM-55021",
+    "guest_name": "伊藤 由美",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 20,
+     "weekday_text": "日",
+     "time": null,
+     "text": "2026/12/20(日)"
+    },
+    "checkout": {
+     "year": 2026,
+     "month": 12,
+     "day": 22,
+     "weekday_text": "火",
+     "time": null,
+     "text": "2026/12/22(火)"
+    },
+    "nights": 2,
+    "nights_text": "2泊",
+    "rooms": [
+     {
+      "text": "Asagiri House",
+      "guess": "R2",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "大人2名",
+    "breakfast": "yes",
+    "plan": "朝食付きプラン",
+    "amount": 52800,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 900,
+    "output": 399,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "cancel",
+    "not_booking_type": null,
+    "site": "そらまめトラベル",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "SM-55021"
+    ],
+    "booking_number_text": "SM-55021",
+    "guest_name": "伊藤 由美",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 20,
+     "weekday_text": "日",
+     "time": null,
+     "text": "2026/12/20(日)"
+    },
+    "checkout": {
+     "year": 2026,
+     "month": 12,
+     "day": 22,
+     "weekday_text": "火",
+     "time": null,
+     "text": "2026/12/22(火)"
+    },
+    "nights": 2,
+    "nights_text": "2泊",
+    "rooms": [
+     {
+      "text": "Asagiri House",
+      "guess": "R2",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "大人2名",
+    "breakfast": "yes",
+    "plan": "朝食付きプラン",
+    "amount": 52800,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 900,
+    "output": 399,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "cancel",
+    "not_booking_type": null,
+    "site": "そらまめトラベル",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "SM-55021"
+    ],
+    "booking_number_text": "SM-55021",
+    "guest_name": "伊藤 由美",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 20,
+     "weekday_text": "日",
+     "time": null,
+     "text": "2026/12/20(日)"
+    },
+    "checkout": {
+     "year": 2026,
+     "month": 12,
+     "day": 22,
+     "weekday_text": "火",
+     "time": null,
+     "text": "2026/12/22(火)"
+    },
+    "nights": 2,
+    "nights_text": "2泊",
+    "rooms": [
+     {
+      "text": "Asagiri House",
+      "guess": "R2",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "大人2名",
+    "breakfast": "yes",
+    "plan": "朝食付きプラン",
+    "amount": 52800,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 900,
+    "output": 399,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "cancel",
+    "not_booking_type": null,
+    "site": "そらまめトラベル",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "SM-55021"
+    ],
+    "booking_number_text": "SM-55021",
+    "guest_name": "伊藤 由美 様",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 20,
+     "weekday_text": "日",
+     "time": null,
+     "text": "2026/12/20(日)"
+    },
+    "checkout": {
+     "year": 2026,
+     "month": 12,
+     "day": 22,
+     "weekday_text": "火",
+     "time": null,
+     "text": "2026/12/22(火)"
+    },
+    "nights": 2,
+    "nights_text": "2泊",
+    "rooms": [
+     {
+      "text": "Asagiri House",
+      "guess": "R2",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "大人2名",
+    "breakfast": "yes",
+    "plan": "朝食付きプラン",
+    "amount": 52800,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 900,
+    "output": 400,
+    "thought": 0
+   }
+  }
+ ]
+}

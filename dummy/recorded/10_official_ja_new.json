@@ -1,0 +1,272 @@
+{
+ "file": "10_official_ja_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-19-11-52",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ねこのて予約エンジン",
+    "facility": "見本の宿 離れ・蘭",
+    "booking_numbers": [
+     "KM-10021"
+    ],
+    "booking_number_text": "KM-10021",
+    "guest_name": "小林 美咲",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 18,
+     "weekday_text": "金",
+     "time": "15:30",
+     "text": "2026年12月18日(金)"
+    },
+    "checkout": {
+     "year": 2026,
+     "month": 12,
+     "day": 19,
+     "weekday_text": "土",
+     "time": null,
+     "text": "12月19日(土)"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "一棟貸し(2名様まで)",
+      "guess": "R7",
+      "adults": 2,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "大人2名",
+    "breakfast": "yes",
+    "plan": "朝食付きプラン",
+    "amount": 36000,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 921,
+    "output": 411,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ねこのて予約エンジン",
+    "facility": "見本の宿 離れ・蘭",
+    "booking_numbers": [
+     "KM-10021"
+    ],
+    "booking_number_text": "KM-10021",
+    "guest_name": "小林 美咲",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 18,
+     "weekday_text": "金",
+     "time": "15:30",
+     "text": "2026年12月18日(金)"
+    },
+    "checkout": {
+     "year": 2026,
+     "month": 12,
+     "day": 19,
+     "weekday_text": "土",
+     "time": null,
+     "text": "12月19日(土)"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "一棟貸し(2名様まで)",
+      "guess": "R7",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": 0,
+    "infants": 0,
+    "people_text": "大人2名",
+    "breakfast": "yes",
+    "plan": "朝食付きプラン",
+    "amount": 36000,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 921,
+    "output": 412,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ねこのて予約エンジン",
+    "facility": "見本の宿 離れ・蘭",
+    "booking_numbers": [
+     "KM-10021"
+    ],
+    "booking_number_text": "KM-10021",
+    "guest_name": "小林 美咲",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 18,
+     "weekday_text": "金",
+     "time": "15:30",
+     "text": "2026年12月18日(金)"
+    },
+    "checkout": {
+     "year": 2026,
+     "month": 12,
+     "day": 19,
+     "weekday_text": "土",
+     "time": null,
+     "text": "12月19日(土)"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "一棟貸し(2名様まで)",
+      "guess": "R7",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": 0,
+    "infants": 0,
+    "people_text": "大人2名",
+    "breakfast": "yes",
+    "plan": "朝食付きプラン",
+    "amount": 36000,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 921,
+    "output": 412,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ねこのて予約エンジン",
+    "facility": "見本の宿 離れ・蘭",
+    "booking_numbers": [
+     "KM-10021"
+    ],
+    "booking_number_text": "KM-10021",
+    "guest_name": "小林 美咲",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 18,
+     "weekday_text": "金",
+     "time": "15:30",
+     "text": "2026年12月18日(金)"
+    },
+    "checkout": {
+     "year": 2026,
+     "month": 12,
+     "day": 19,
+     "weekday_text": "土",
+     "time": null,
+     "text": "12月19日(土)"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "一棟貸し(2名様まで)",
+      "guess": "R7",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": 0,
+    "infants": 0,
+    "people_text": "大人2名",
+    "breakfast": "yes",
+    "plan": "朝食付きプラン",
+    "amount": 36000,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 921,
+    "output": 412,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ねこのて予約エンジン",
+    "facility": "見本の宿 離れ・蘭",
+    "booking_numbers": [
+     "KM-10021"
+    ],
+    "booking_number_text": "KM-10021",
+    "guest_name": "小林 美咲 様",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 18,
+     "weekday_text": "金",
+     "time": "15:30",
+     "text": "2026年12月18日(金)"
+    },
+    "checkout": {
+     "year": 2026,
+     "month": 12,
+     "day": 19,
+     "weekday_text": "土",
+     "time": null,
+     "text": "12月19日(土)"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "一棟貸し(2名様まで)",
+      "guess": "R7",
+      "adults": 2,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "大人2名",
+    "breakfast": "yes",
+    "plan": "朝食付きプラン",
+    "amount": 36000,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 921,
+    "output": 412,
+    "thought": 0
+   }
+  }
+ ]
+}

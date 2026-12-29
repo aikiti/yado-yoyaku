@@ -1,0 +1,113 @@
+{
+ "file": "065_tabineko_cancel.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:28:41.165Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "cancel",
+    "not_booking_type": null,
+    "site": "たびねこ予約",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "TN-250164"
+    ],
+    "booking_number_text": "TN-250164",
+    "guest_name": "平野 大樹",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 29,
+     "weekday_text": "火",
+     "time": "15:00",
+     "text": "2026年12月29日(火)15:00"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 1,
+     "day": 1,
+     "weekday_text": "金",
+     "time": "10:00",
+     "text": "2027年1月1日(金)10:00"
+    },
+    "nights": 3,
+    "nights_text": "3泊",
+    "rooms": [
+     {
+      "text": "一棟貸し「雫」",
+      "guess": "R4",
+      "adults": 1,
+      "children": null
+     }
+    ],
+    "adults": 1,
+    "children": null,
+    "infants": null,
+    "people_text": "大人1名",
+    "breakfast": "yes",
+    "plan": "朝食付きプラン",
+    "amount": 36000,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 869,
+    "output": 421,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "cancel",
+    "not_booking_type": null,
+    "site": "たびねこ予約",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "TN-250164"
+    ],
+    "booking_number_text": "TN-250164",
+    "guest_name": "平野 大樹",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 29,
+     "weekday_text": "火",
+     "time": "15:00",
+     "text": "2026年12月29日(火)15:00"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 1,
+     "day": 1,
+     "weekday_text": "金",
+     "time": "10:00",
+     "text": "2027年1月1日(金)10:00"
+    },
+    "nights": 3,
+    "nights_text": "3泊",
+    "rooms": [
+     {
+      "text": "一棟貸し「雫」",
+      "guess": "R4",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 1,
+    "children": null,
+    "infants": null,
+    "people_text": "大人1名",
+    "breakfast": "yes",
+    "plan": "朝食付きプラン",
+    "amount": 36000,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 869,
+    "output": 420,
+    "thought": 0
+   }
+  }
+ ]
+}

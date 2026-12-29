@@ -1,0 +1,113 @@
+{
+ "file": "009_soramame_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:22:07.383Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "そらまめトラベル",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "SM-56271"
+    ],
+    "booking_number_text": "SM-56271",
+    "guest_name": "斉藤 修",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 3,
+     "weekday_text": "水",
+     "time": "15:30",
+     "text": "2027/02/03(水)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 4,
+     "weekday_text": "木",
+     "time": null,
+     "text": "2027/02/04(木)"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "Akatsuki House",
+      "guess": "R1",
+      "adults": 4,
+      "children": null
+     }
+    ],
+    "adults": 4,
+    "children": null,
+    "infants": null,
+    "people_text": "大人4名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 18200,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 852,
+    "output": 397,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "そらまめトラベル",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "SM-56271"
+    ],
+    "booking_number_text": "SM-56271",
+    "guest_name": "斉藤 修 様",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 3,
+     "weekday_text": "水",
+     "time": "15:30",
+     "text": "2027/02/03(水)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 4,
+     "weekday_text": "木",
+     "time": null,
+     "text": "2027/02/04(木)"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "Akatsuki House",
+      "guess": "R1",
+      "adults": 4,
+      "children": null
+     }
+    ],
+    "adults": 4,
+    "children": null,
+    "infants": null,
+    "people_text": "大人4名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 18200,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 852,
+    "output": 398,
+    "thought": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+From: StayWagon <no-reply@staywagon.example>
+To: yoyaku@yado.example
+Date: 2027-01-19 17:00
+Subject: [StayWagon] New reservation - SW-89146
+Content-Type: text/plain
+
+Hello Mihon no Yado,
+
+StayWagon has received a new reservation for your property.
+
+--- Reservation ---
+Booking ref     : SW-89146
+Status          : New
+Guest name      : Mia Garcia
+Check-in        : Thu, 11 Feb 2027 (check-in from 15:00)
+Check-out       : Fri, 12 Feb 2027
+Length of stay  : 1 night
+Room            : Shizuku House (Entire house)
+Guests          : 1 adult
+Meal plan       : Breakfast included
+Total price     : JPY 12,000
+Guest request   : Arrival around 19:00
+-------------------
+
+Please do not reply to this email.
+StayWagon Partner Desk

@@ -1,0 +1,268 @@
+{
+ "file": "21_guest_mail_ja.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-19-11-52",
+ "runs": [
+  {
+   "data": {
+    "kind": "inquiry",
+    "not_booking_type": null,
+    "site": null,
+    "facility": "見本の宿",
+    "booking_numbers": [],
+    "booking_number_text": null,
+    "guest_name": "鈴木 一郎",
+    "checkin": {
+     "year": null,
+     "month": 1,
+     "day": 10,
+     "weekday_text": "土",
+     "time": "15時すぎ",
+     "text": "1月10日の土曜日"
+    },
+    "checkout": {
+     "year": null,
+     "month": null,
+     "day": null,
+     "weekday_text": null,
+     "time": null,
+     "text": null
+    },
+    "nights": 2,
+    "nights_text": "2泊",
+    "rooms": [
+     {
+      "text": "若草",
+      "guess": "R3",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": 2,
+    "infants": null,
+    "people_text": "大人2人、小学生2人",
+    "breakfast": "unknown",
+    "plan": null,
+    "amount": null,
+    "requests": null,
+    "concerns": [
+     "年は書かれていません"
+    ]
+   },
+   "usage": {
+    "input": 767,
+    "output": 352,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "inquiry",
+    "not_booking_type": null,
+    "site": null,
+    "facility": "見本の宿",
+    "booking_numbers": [],
+    "booking_number_text": null,
+    "guest_name": "鈴木 一郎",
+    "checkin": {
+     "year": null,
+     "month": 1,
+     "day": 10,
+     "weekday_text": "土",
+     "time": "15時すぎ",
+     "text": "1月10日の土曜日"
+    },
+    "checkout": {
+     "year": null,
+     "month": null,
+     "day": null,
+     "weekday_text": null,
+     "time": null,
+     "text": null
+    },
+    "nights": 2,
+    "nights_text": "2泊",
+    "rooms": [
+     {
+      "text": "若草",
+      "guess": "R3",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": 2,
+    "infants": null,
+    "people_text": "家族4人(大人2人、小学生2人)",
+    "breakfast": "unknown",
+    "plan": null,
+    "amount": null,
+    "requests": "若草希望。チェックインは15時すぎ。",
+    "concerns": [
+     "年は書かれていません"
+    ]
+   },
+   "usage": {
+    "input": 767,
+    "output": 369,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "inquiry",
+    "not_booking_type": null,
+    "site": null,
+    "facility": "見本の宿",
+    "booking_numbers": [],
+    "booking_number_text": null,
+    "guest_name": "鈴木 一郎",
+    "checkin": {
+     "year": null,
+     "month": 1,
+     "day": 10,
+     "weekday_text": "土",
+     "time": "15時すぎ",
+     "text": "1月10日の土曜日"
+    },
+    "checkout": {
+     "year": null,
+     "month": null,
+     "day": null,
+     "weekday_text": null,
+     "time": null,
+     "text": null
+    },
+    "nights": 2,
+    "nights_text": "2泊",
+    "rooms": [
+     {
+      "text": "若草",
+      "guess": "R3",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": 2,
+    "infants": null,
+    "people_text": "大人2人、小学生2人",
+    "breakfast": "unknown",
+    "plan": null,
+    "amount": null,
+    "requests": "チェックインは15時すぎになると思います。",
+    "concerns": [
+     "年が明記されていない"
+    ]
+   },
+   "usage": {
+    "input": 767,
+    "output": 362,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "inquiry",
+    "not_booking_type": null,
+    "site": null,
+    "facility": "見本の宿",
+    "booking_numbers": [],
+    "booking_number_text": null,
+    "guest_name": "鈴木 一郎",
+    "checkin": {
+     "year": null,
+     "month": 1,
+     "day": 10,
+     "weekday_text": "土",
+     "time": "15時すぎ",
+     "text": "1月10日の土曜日"
+    },
+    "checkout": {
+     "year": null,
+     "month": null,
+     "day": null,
+     "weekday_text": null,
+     "time": null,
+     "text": null
+    },
+    "nights": 2,
+    "nights_text": "2泊",
+    "rooms": [
+     {
+      "text": "若草",
+      "guess": "R3",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": 2,
+    "infants": null,
+    "people_text": "大人2人、小学生2人",
+    "breakfast": "unknown",
+    "plan": null,
+    "amount": null,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 767,
+    "output": 338,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "inquiry",
+    "not_booking_type": null,
+    "site": null,
+    "facility": "見本の宿",
+    "booking_numbers": [],
+    "booking_number_text": null,
+    "guest_name": "鈴木 一郎",
+    "checkin": {
+     "year": null,
+     "month": 1,
+     "day": 10,
+     "weekday_text": "土曜日",
+     "time": "15時すぎ",
+     "text": "1月10日の土曜日"
+    },
+    "checkout": {
+     "year": null,
+     "month": null,
+     "day": null,
+     "weekday_text": null,
+     "time": null,
+     "text": null
+    },
+    "nights": 2,
+    "nights_text": "2泊",
+    "rooms": [
+     {
+      "text": "若草",
+      "guess": "R3",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": 2,
+    "infants": null,
+    "people_text": "大人2人、小学生2人",
+    "breakfast": "unknown",
+    "plan": null,
+    "amount": null,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 767,
+    "output": 339,
+    "thought": 0
+   }
+  }
+ ]
+}

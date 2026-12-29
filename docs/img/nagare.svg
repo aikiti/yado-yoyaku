@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" width="760" height="370" role="img" aria-labelledby="t d" font-family="'BIZ UDPGothic','Hiragino Sans','Yu Gothic UI','Yu Gothic','Noto Sans JP',sans-serif">
+<title id="t">仮想試験運用の流し方</title>
+<desc id="d">作り物のメールと正しい答えを一緒に作る。メールを予約の仕組みに読ませ、仕組みの答えを正しい答えと見比べる。同じなら合っている。違えば直して流し直す。</desc>
+<defs><marker id="ya" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#55635c"/></marker></defs>
+<rect width="760" height="370" fill="#ffffff"/>
+<rect x="12" y="16" width="250" height="148" rx="8" fill="#ffffff" stroke="#c3cec8" stroke-width="1.5"/>
+<text x="28" y="44" font-size="17" fill="#1f4d3a" font-weight="700">作り物のメール</text>
+<text x="28" y="72" font-size="15" fill="#1d2421">お部屋：一棟貸し「桐」</text>
+<text x="28" y="96" font-size="15" fill="#1d2421">チェックイン：12月26日</text>
+<text x="28" y="120" font-size="15" fill="#1d2421">泊数：2泊</text>
+<text x="28" y="144" font-size="15" fill="#1d2421">人数：大人2名</text>
+<line x1="264" y1="90" x2="304" y2="90" stroke="#55635c" stroke-width="2" marker-end="url(#ya)"/>
+<rect x="308" y="46" width="144" height="88" rx="8" fill="#2f7d5b" stroke="#2f7d5b" stroke-width="1.5"/>
+<text x="380" y="84" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">予約の仕組み</text>
+<text x="380" y="110" font-size="15" fill="#ffffff" text-anchor="middle">AI が読む</text>
+<line x1="454" y1="90" x2="494" y2="90" stroke="#55635c" stroke-width="2" marker-end="url(#ya)"/>
+<rect x="498" y="16" width="250" height="148" rx="8" fill="#ffffff" stroke="#c3cec8" stroke-width="1.5"/>
+<text x="514" y="44" font-size="17" fill="#1f4d3a" font-weight="700">仕組みの答え（台帳）</text>
+<text x="514" y="76" font-size="15" fill="#1d2421">桐</text>
+<text x="514" y="102" font-size="15" fill="#1d2421">12/26〜12/28（2泊）</text>
+<text x="514" y="128" font-size="15" fill="#1d2421">大人2名</text>
+<rect x="12" y="210" width="250" height="146" rx="8" fill="#ffffff" stroke="#c3cec8" stroke-width="1.5"/>
+<text x="28" y="238" font-size="17" fill="#1f4d3a" font-weight="700">正しい答え</text>
+<text x="28" y="258" font-size="12.5" fill="#55635c">メールと一緒に作っておく</text>
+<text x="28" y="286" font-size="15" fill="#1d2421">桐</text>
+<text x="28" y="312" font-size="15" fill="#1d2421">12/26〜12/28（2泊）</text>
+<text x="28" y="338" font-size="15" fill="#1d2421">大人2名</text>
+<line x1="264" y1="280" x2="494" y2="280" stroke="#55635c" stroke-width="2" marker-end="url(#ya)"/>
+<text x="379" y="268" font-size="16" fill="#1d2421" font-weight="700" text-anchor="middle">見比べる</text>
+<line x1="623" y1="166" x2="623" y2="232" stroke="#55635c" stroke-width="2" marker-end="url(#ya)"/>
+<rect x="498" y="236" width="250" height="90" rx="8" fill="#eaf2ed" stroke="#2f7d5b" stroke-width="1.5"/>
+<text x="514" y="270" font-size="16" fill="#1d2421" font-weight="700">同じ</text>
+<text x="554" y="270" font-size="15" fill="#1d2421">→ 合っている</text>
+<text x="514" y="302" font-size="16" fill="#1d2421" font-weight="700">違う</text>
+<text x="554" y="302" font-size="15" fill="#1d2421">→ 直して流し直す</text>
+</svg>

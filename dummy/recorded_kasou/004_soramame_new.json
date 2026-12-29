@@ -1,0 +1,125 @@
+{
+ "file": "004_soramame_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:21:18.978Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "そらまめトラベル",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "SM-56184"
+    ],
+    "booking_number_text": "SM-56184",
+    "guest_name": "大野 美蘭 様",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 7,
+     "weekday_text": "月",
+     "time": "15:30",
+     "text": "2026/12/07(月)"
+    },
+    "checkout": {
+     "year": 2026,
+     "month": 12,
+     "day": 8,
+     "weekday_text": "火",
+     "time": null,
+     "text": "2026/12/08(火)"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "Wakakusa Villa(大人3名)",
+      "guess": "R3",
+      "adults": 3,
+      "children": null
+     },
+     {
+      "text": "Shio I Cottage(大人3名)",
+      "guess": "R5",
+      "adults": 3,
+      "children": null
+     }
+    ],
+    "adults": 6,
+    "children": null,
+    "infants": null,
+    "people_text": "合計 大人6名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 40300,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 886,
+    "output": 450,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "そらまめトラベル",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "SM-56184"
+    ],
+    "booking_number_text": "SM-56184",
+    "guest_name": "大野 美蘭",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 7,
+     "weekday_text": "月",
+     "time": "15:30",
+     "text": "2026/12/07(月)"
+    },
+    "checkout": {
+     "year": 2026,
+     "month": 12,
+     "day": 8,
+     "weekday_text": "火",
+     "time": null,
+     "text": "2026/12/08(火)"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "Wakakusa Villa(大人3名)",
+      "guess": "R3",
+      "adults": 3,
+      "children": null
+     },
+     {
+      "text": "Shio I Cottage(大人3名)",
+      "guess": "R5",
+      "adults": 3,
+      "children": null
+     }
+    ],
+    "adults": 6,
+    "children": null,
+    "infants": null,
+    "people_text": "合計 大人6名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 40300,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 886,
+    "output": 449,
+    "thought": 0
+   }
+  }
+ ]
+}

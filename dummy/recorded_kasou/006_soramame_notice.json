@@ -1,0 +1,95 @@
+{
+ "file": "006_soramame_notice.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:21:29.780Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "not_booking",
+    "not_booking_type": "お知らせ",
+    "site": "そらまめトラベル",
+    "facility": "見本の宿",
+    "booking_numbers": [],
+    "booking_number_text": null,
+    "guest_name": null,
+    "checkin": {
+     "year": null,
+     "month": null,
+     "day": null,
+     "weekday_text": null,
+     "time": null,
+     "text": null
+    },
+    "checkout": {
+     "year": null,
+     "month": null,
+     "day": null,
+     "weekday_text": null,
+     "time": null,
+     "text": null
+    },
+    "nights": null,
+    "nights_text": null,
+    "rooms": [],
+    "adults": null,
+    "children": null,
+    "infants": null,
+    "people_text": null,
+    "breakfast": "unknown",
+    "plan": null,
+    "amount": null,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 769,
+    "output": 271,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "not_booking",
+    "not_booking_type": "お知らせ",
+    "site": "そらまめトラベル",
+    "facility": "見本の宿",
+    "booking_numbers": [],
+    "booking_number_text": null,
+    "guest_name": null,
+    "checkin": {
+     "year": null,
+     "month": null,
+     "day": null,
+     "weekday_text": null,
+     "time": null,
+     "text": null
+    },
+    "checkout": {
+     "year": null,
+     "month": null,
+     "day": null,
+     "weekday_text": null,
+     "time": null,
+     "text": null
+    },
+    "nights": null,
+    "nights_text": null,
+    "rooms": [],
+    "adults": null,
+    "children": null,
+    "infants": null,
+    "people_text": null,
+    "breakfast": "unknown",
+    "plan": null,
+    "amount": null,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 769,
+    "output": 271,
+    "thought": 0
+   }
+  }
+ ]
+}

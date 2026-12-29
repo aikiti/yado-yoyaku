@@ -1,0 +1,113 @@
+{
+ "file": "037_yukemuri_new_dup.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:25:35.288Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ゆけむりネット",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "YK-7963"
+    ],
+    "booking_number_text": "YK-7963",
+    "guest_name": "安田 和也",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 5,
+     "weekday_text": "火",
+     "time": "19:00",
+     "text": "2027年1月5日(火) 19:00"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 1,
+     "day": 6,
+     "weekday_text": "水",
+     "time": null,
+     "text": "2027年1月6日(水)"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "若草",
+      "guess": "R3",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 3,
+    "children": null,
+    "infants": null,
+    "people_text": "大人3名",
+    "breakfast": "yes",
+    "plan": null,
+    "amount": 20800,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 808,
+    "output": 393,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ゆけむりネット",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "YK-7963"
+    ],
+    "booking_number_text": "YK-7963",
+    "guest_name": "安田 和也",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 5,
+     "weekday_text": "火",
+     "time": "19:00",
+     "text": "2027年1月5日(火) 19:00"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 1,
+     "day": 6,
+     "weekday_text": "水",
+     "time": null,
+     "text": "2027年1月6日(水)"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "若草",
+      "guess": "R3",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 3,
+    "children": null,
+    "infants": null,
+    "people_text": "大人3名",
+    "breakfast": "yes",
+    "plan": null,
+    "amount": 20800,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 808,
+    "output": 393,
+    "thought": 0
+   }
+  }
+ ]
+}

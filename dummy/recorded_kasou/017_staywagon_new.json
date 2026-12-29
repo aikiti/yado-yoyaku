@@ -1,0 +1,117 @@
+{
+ "file": "017_staywagon_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:23:02.620Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "StayWagon",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "SW-89408"
+    ],
+    "booking_number_text": "SW-89408",
+    "guest_name": "Leo Martin",
+    "checkin": {
+     "year": 2027,
+     "month": 9,
+     "day": 1,
+     "weekday_text": null,
+     "time": "15:00",
+     "text": "09/01/2027 (check-in from 15:00)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 11,
+     "day": 1,
+     "weekday_text": null,
+     "time": null,
+     "text": "11/01/2027"
+    },
+    "nights": 2,
+    "nights_text": "2 nights",
+    "rooms": [
+     {
+      "text": "Asagiri House (Entire house)",
+      "guess": "R2",
+      "adults": 2,
+      "children": 1
+     }
+    ],
+    "adults": 2,
+    "children": 1,
+    "infants": null,
+    "people_text": "2 adults, 1 child",
+    "breakfast": "no",
+    "plan": "Room only",
+    "amount": 26000,
+    "requests": null,
+    "concerns": [
+     "日と月の順番があいまい"
+    ]
+   },
+   "usage": {
+    "input": 830,
+    "output": 422,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "StayWagon",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "SW-89408"
+    ],
+    "booking_number_text": "SW-89408",
+    "guest_name": "Leo Martin",
+    "checkin": {
+     "year": 2027,
+     "month": 9,
+     "day": 1,
+     "weekday_text": null,
+     "time": "15:00",
+     "text": "09/01/2027"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 11,
+     "day": 1,
+     "weekday_text": null,
+     "time": null,
+     "text": "11/01/2027"
+    },
+    "nights": 2,
+    "nights_text": "2 nights",
+    "rooms": [
+     {
+      "text": "Asagiri House (Entire house)",
+      "guess": "R2",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": 1,
+    "infants": null,
+    "people_text": "2 adults, 1 child",
+    "breakfast": "no",
+    "plan": "Room only",
+    "amount": 26000,
+    "requests": null,
+    "concerns": [
+     "日と月の順番があいまい"
+    ]
+   },
+   "usage": {
+    "input": 830,
+    "output": 409,
+    "thought": 0
+   }
+  }
+ ]
+}

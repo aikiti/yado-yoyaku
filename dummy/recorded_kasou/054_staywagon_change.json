@@ -1,0 +1,113 @@
+{
+ "file": "054_staywagon_change.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:27:19.420Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "change",
+    "not_booking_type": null,
+    "site": "StayWagon",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "SW-89054"
+    ],
+    "booking_number_text": "SW-89054",
+    "guest_name": "Leo Wilson",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 31,
+     "weekday_text": "Thu",
+     "time": "15:00",
+     "text": "Thu, 31 Dec 2026 (check-in from 15:00)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 1,
+     "day": 3,
+     "weekday_text": "Sun",
+     "time": null,
+     "text": "Sun, 3 Jan 2027"
+    },
+    "nights": 3,
+    "nights_text": "3 nights",
+    "rooms": [
+     {
+      "text": "Kiri Machiya (Entire house)",
+      "guess": "R8",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 4,
+    "children": 2,
+    "infants": null,
+    "people_text": "4 adults, 2 children",
+    "breakfast": "no",
+    "plan": "Room only",
+    "amount": 68300,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 838,
+    "output": 411,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "change",
+    "not_booking_type": null,
+    "site": "StayWagon",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "SW-89054"
+    ],
+    "booking_number_text": "SW-89054",
+    "guest_name": "Leo Wilson",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 31,
+     "weekday_text": "Thu",
+     "time": "15:00",
+     "text": "Thu, 31 Dec 2026 (check-in from 15:00)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 1,
+     "day": 3,
+     "weekday_text": "Sun",
+     "time": null,
+     "text": "Sun, 3 Jan 2027"
+    },
+    "nights": 3,
+    "nights_text": "3 nights",
+    "rooms": [
+     {
+      "text": "Kiri Machiya (Entire house)",
+      "guess": "R8",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 4,
+    "children": 2,
+    "infants": null,
+    "people_text": "4 adults, 2 children",
+    "breakfast": "no",
+    "plan": "Room only",
+    "amount": 68300,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 838,
+    "output": 411,
+    "thought": 0
+   }
+  }
+ ]
+}

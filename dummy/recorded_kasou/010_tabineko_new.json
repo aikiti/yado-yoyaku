@@ -1,0 +1,113 @@
+{
+ "file": "010_tabineko_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:22:13.074Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "たびねこ予約",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "TN-250727"
+    ],
+    "booking_number_text": "TN-250727",
+    "guest_name": "岡本 真由美",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 8,
+     "weekday_text": "月",
+     "time": "19:00",
+     "text": "2027年2月8日(月)19:00"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 10,
+     "weekday_text": "水",
+     "time": "10:00",
+     "text": "2027年2月10日(水)10:00"
+    },
+    "nights": 2,
+    "nights_text": "2泊",
+    "rooms": [
+     {
+      "text": "一棟貸し「月見の間」",
+      "guess": "UNKNOWN",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 4,
+    "children": 1,
+    "infants": null,
+    "people_text": "大人4名・子ども1名",
+    "breakfast": "yes",
+    "plan": "朝食付きプラン",
+    "amount": 52000,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 851,
+    "output": 425,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "たびねこ予約",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "TN-250727"
+    ],
+    "booking_number_text": "TN-250727",
+    "guest_name": "岡本 真由美",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 8,
+     "weekday_text": "月",
+     "time": "19:00",
+     "text": "2027年2月8日(月)19:00"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 10,
+     "weekday_text": "水",
+     "time": "10:00",
+     "text": "2027年2月10日(水)10:00"
+    },
+    "nights": 2,
+    "nights_text": "2泊",
+    "rooms": [
+     {
+      "text": "一棟貸し「月見の間」",
+      "guess": "UNKNOWN",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 4,
+    "children": 1,
+    "infants": null,
+    "people_text": "大人4名・子ども1名",
+    "breakfast": "yes",
+    "plan": "朝食付きプラン",
+    "amount": 52000,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 851,
+    "output": 425,
+    "thought": 0
+   }
+  }
+ ]
+}

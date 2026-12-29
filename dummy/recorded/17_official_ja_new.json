@@ -1,0 +1,272 @@
+{
+ "file": "17_official_ja_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-19-11-52",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ねこのて予約エンジン",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "KM-10077"
+    ],
+    "booking_number_text": "KM-10077",
+    "guest_name": "山口 翔太",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 30,
+     "weekday_text": "水",
+     "time": "未定",
+     "text": "12月30日(水)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 1,
+     "day": 2,
+     "weekday_text": "土",
+     "time": null,
+     "text": "1月2日(土)"
+    },
+    "nights": 3,
+    "nights_text": "3泊",
+    "rooms": [
+     {
+      "text": "しおⅠ(一棟貸し・3名様まで)",
+      "guess": "R5",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": 1,
+    "infants": null,
+    "people_text": "大人2名・子ども1名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 81000,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 913,
+    "output": 404,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ねこのて予約エンジン",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "KM-10077"
+    ],
+    "booking_number_text": "KM-10077",
+    "guest_name": "山口 翔太 様",
+    "checkin": {
+     "year": null,
+     "month": 12,
+     "day": 30,
+     "weekday_text": "水",
+     "time": "未定",
+     "text": "12月30日(水)"
+    },
+    "checkout": {
+     "year": null,
+     "month": 1,
+     "day": 2,
+     "weekday_text": "土",
+     "time": null,
+     "text": "1月2日(土)"
+    },
+    "nights": 3,
+    "nights_text": "3泊",
+    "rooms": [
+     {
+      "text": "しおⅠ(一棟貸し・3名様まで)",
+      "guess": "R5",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": 1,
+    "infants": null,
+    "people_text": "大人2名・子ども1名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 81000,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 913,
+    "output": 397,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ねこのて予約エンジン",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "KM-10077"
+    ],
+    "booking_number_text": "KM-10077",
+    "guest_name": "山口 翔太",
+    "checkin": {
+     "year": null,
+     "month": 12,
+     "day": 30,
+     "weekday_text": "水",
+     "time": null,
+     "text": "12月30日(水)"
+    },
+    "checkout": {
+     "year": null,
+     "month": 1,
+     "day": 2,
+     "weekday_text": "土",
+     "time": null,
+     "text": "1月2日(土)"
+    },
+    "nights": 3,
+    "nights_text": "3泊",
+    "rooms": [
+     {
+      "text": "しおⅠ(一棟貸し・3名様まで)",
+      "guess": "R5",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": 1,
+    "infants": null,
+    "people_text": "大人2名・子ども1名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 81000,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 913,
+    "output": 394,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ねこのて予約エンジン",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "KM-10077"
+    ],
+    "booking_number_text": "KM-10077",
+    "guest_name": "山口 翔太",
+    "checkin": {
+     "year": null,
+     "month": 12,
+     "day": 30,
+     "weekday_text": "水",
+     "time": null,
+     "text": "12月30日(水)"
+    },
+    "checkout": {
+     "year": null,
+     "month": 1,
+     "day": 2,
+     "weekday_text": "土",
+     "time": null,
+     "text": "1月2日(土)"
+    },
+    "nights": 3,
+    "nights_text": "3泊",
+    "rooms": [
+     {
+      "text": "しおⅠ(一棟貸し・3名様まで)",
+      "guess": "R5",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": 1,
+    "infants": null,
+    "people_text": "大人2名・子ども1名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 81000,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 913,
+    "output": 394,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ねこのて予約エンジン",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "KM-10077"
+    ],
+    "booking_number_text": "KM-10077",
+    "guest_name": "山口 翔太 様",
+    "checkin": {
+     "year": null,
+     "month": 12,
+     "day": 30,
+     "weekday_text": "水",
+     "time": "未定",
+     "text": "12月30日(水)"
+    },
+    "checkout": {
+     "year": null,
+     "month": 1,
+     "day": 2,
+     "weekday_text": "土",
+     "time": null,
+     "text": "1月2日(土)"
+    },
+    "nights": 3,
+    "nights_text": "3泊",
+    "rooms": [
+     {
+      "text": "しおⅠ(一棟貸し・3名様まで)",
+      "guess": "R5",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": 1,
+    "infants": null,
+    "people_text": "大人2名・子ども1名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 81000,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 913,
+    "output": 397,
+    "thought": 0
+   }
+  }
+ ]
+}

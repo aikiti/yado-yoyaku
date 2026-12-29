@@ -1,0 +1,113 @@
+{
+ "file": "115_tabineko_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:35:19.580Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "たびねこ予約",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "TN-250794"
+    ],
+    "booking_number_text": "TN-250794",
+    "guest_name": "竹内 大樹",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 31,
+     "weekday_text": "日",
+     "time": "17:00",
+     "text": "2027年1月31日(日)17:00"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 1,
+     "weekday_text": "月",
+     "time": "10:00",
+     "text": "2027年2月1日(月)10:00"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "一棟貸し「朝霧」",
+      "guess": "R2",
+      "adults": 4,
+      "children": null
+     }
+    ],
+    "adults": 4,
+    "children": null,
+    "infants": null,
+    "people_text": "大人4名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 16900,
+    "requests": "ベビーベッドがあれば助かります。",
+    "concerns": []
+   },
+   "usage": {
+    "input": 856,
+    "output": 424,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "たびねこ予約",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "TN-250794"
+    ],
+    "booking_number_text": "TN-250794",
+    "guest_name": "竹内 大樹",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 31,
+     "weekday_text": "日",
+     "time": "17:00",
+     "text": "2027年1月31日(日)17:00"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 1,
+     "weekday_text": "月",
+     "time": "10:00",
+     "text": "2027年2月1日(月)10:00"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "一棟貸し「朝霧」",
+      "guess": "R2",
+      "adults": 4,
+      "children": null
+     }
+    ],
+    "adults": 4,
+    "children": null,
+    "infants": null,
+    "people_text": "大人4名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 16900,
+    "requests": "ベビーベッドがあれば助かります。",
+    "concerns": []
+   },
+   "usage": {
+    "input": 856,
+    "output": 424,
+    "thought": 0
+   }
+  }
+ ]
+}

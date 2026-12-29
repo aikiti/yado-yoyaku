@@ -1,0 +1,272 @@
+{
+ "file": "18_staywagon_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-19-11-52",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "StayWagon",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "SW-88507"
+    ],
+    "booking_number_text": "SW-88507",
+    "guest_name": "Sophie Laurent",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 5,
+     "weekday_text": "Fri",
+     "time": "15:00",
+     "text": "Fri, 5 Feb 2027"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 8,
+     "weekday_text": "Mon",
+     "time": null,
+     "text": "Mon, 8 Feb 2027"
+    },
+    "nights": 3,
+    "nights_text": "3 nights",
+    "rooms": [
+     {
+      "text": "Shio I Cottage",
+      "guess": "R5",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "2 adults",
+    "breakfast": "yes",
+    "plan": "Breakfast included",
+    "amount": 96000,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 853,
+    "output": 391,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "StayWagon",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "SW-88507"
+    ],
+    "booking_number_text": "SW-88507",
+    "guest_name": "Sophie Laurent",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 5,
+     "weekday_text": "Fri",
+     "time": "15:00",
+     "text": "Fri, 5 Feb 2027 (check-in from 15:00)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 8,
+     "weekday_text": "Mon",
+     "time": null,
+     "text": "Mon, 8 Feb 2027"
+    },
+    "nights": 3,
+    "nights_text": "3 nights",
+    "rooms": [
+     {
+      "text": "Shio I Cottage",
+      "guess": "R5",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "2 adults",
+    "breakfast": "yes",
+    "plan": "Breakfast included",
+    "amount": 96000,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 853,
+    "output": 401,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "StayWagon",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "SW-88507"
+    ],
+    "booking_number_text": "SW-88507",
+    "guest_name": "Sophie Laurent",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 5,
+     "weekday_text": "Fri",
+     "time": "15:00",
+     "text": "Fri, 5 Feb 2027"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 8,
+     "weekday_text": "Mon",
+     "time": null,
+     "text": "Mon, 8 Feb 2027"
+    },
+    "nights": 3,
+    "nights_text": "3 nights",
+    "rooms": [
+     {
+      "text": "Shio I Cottage",
+      "guess": "R5",
+      "adults": 2,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "2 adults",
+    "breakfast": "yes",
+    "plan": "Breakfast included",
+    "amount": 96000,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 853,
+    "output": 391,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "StayWagon",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "SW-88507"
+    ],
+    "booking_number_text": "SW-88507",
+    "guest_name": "Sophie Laurent",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 5,
+     "weekday_text": "Fri",
+     "time": "15:00",
+     "text": "Fri, 5 Feb 2027"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 8,
+     "weekday_text": "Mon",
+     "time": null,
+     "text": "Mon, 8 Feb 2027"
+    },
+    "nights": 3,
+    "nights_text": "3 nights",
+    "rooms": [
+     {
+      "text": "Shio I Cottage",
+      "guess": "R5",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "2 adults",
+    "breakfast": "yes",
+    "plan": "Breakfast included",
+    "amount": 96000,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 853,
+    "output": 391,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "StayWagon",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "SW-88507"
+    ],
+    "booking_number_text": "SW-88507",
+    "guest_name": "Sophie Laurent",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 5,
+     "weekday_text": "Fri",
+     "time": "15:00",
+     "text": "Fri, 5 Feb 2027"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 8,
+     "weekday_text": "Mon",
+     "time": null,
+     "text": "Mon, 8 Feb 2027"
+    },
+    "nights": 3,
+    "nights_text": "3 nights",
+    "rooms": [
+     {
+      "text": "Shio I Cottage",
+      "guess": "R5",
+      "adults": 2,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "2 adults",
+    "breakfast": "yes",
+    "plan": "Breakfast included",
+    "amount": 96000,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 853,
+    "output": 391,
+    "thought": 0
+   }
+  }
+ ]
+}

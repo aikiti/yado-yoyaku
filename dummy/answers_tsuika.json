@@ -1,0 +1,766 @@
+{
+ "made": "gen_tsuika.js（12/6。戻して流して気づけなかった形を足す）",
+ "window": [
+  "2027-01-12 00:00",
+  "2027-01-17 23:59"
+ ],
+ "sim": {
+  "now0": "2027-01-11 22:00",
+  "start": "2027-01-12 00:00",
+  "end": "2027-01-18 00:00"
+ },
+ "rooms": [
+  {
+   "id": "R1",
+   "name": "暁",
+   "cap": 4
+  },
+  {
+   "id": "R2",
+   "name": "朝霧",
+   "cap": 3
+  },
+  {
+   "id": "R3",
+   "name": "若草",
+   "cap": 5
+  },
+  {
+   "id": "R4",
+   "name": "雫",
+   "cap": 2
+  },
+  {
+   "id": "R5",
+   "name": "しおⅠ",
+   "cap": 3
+  },
+  {
+   "id": "R6",
+   "name": "しおⅡ",
+   "cap": 3
+  },
+  {
+   "id": "R7",
+   "name": "蘭",
+   "cap": 6
+  },
+  {
+   "id": "R8",
+   "name": "桐",
+   "cap": 6
+  },
+  {
+   "id": "R9",
+   "name": "ひなた",
+   "cap": 7
+  }
+ ],
+ "mails": [
+  {
+   "file": "901_tabineko_new.txt",
+   "at": "2027-01-12 10:10",
+   "kind": "new",
+   "bid": "t01",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "t01",
+    "number": "TN-260001",
+    "guest": "有馬 透",
+    "rooms": [
+     {
+      "id": "R5",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-04-12",
+    "checkout": "2027-04-14",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   },
+   "shape": "次の「しお」の置き場を決めるための、ふつうの しおⅠ の予約",
+   "forNo": 8,
+   "pin": {}
+  },
+  {
+   "file": "902_tabineko_new.txt",
+   "at": "2027-01-12 10:40",
+   "kind": "new",
+   "bid": "t02",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "t02",
+    "number": "TN-260002",
+    "guest": "乾 佳代",
+    "rooms": [
+     {
+      "id": "R6",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-04-13",
+    "checkout": "2027-04-14",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   },
+   "shape": "部屋の名前が番号のない「しお」。しおⅠ が埋まっている夜なので、空いている しおⅡ に入るのが正解",
+   "forNo": 8,
+   "pin": {}
+  },
+  {
+   "file": "903_tabineko_new.txt",
+   "at": "2027-01-12 11:20",
+   "kind": "new",
+   "bid": "t03",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "t03",
+    "number": "TN-260003",
+    "guest": "宇野 聡",
+    "rooms": [
+     {
+      "id": "R5",
+      "adults": 3,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-04-16",
+    "checkout": "2027-04-17",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   },
+   "shape": "部屋の名前が番号のない「しお」。どちらも空いている夜なので、番号の小さい しおⅠ に入るのが正解",
+   "forNo": 8,
+   "pin": {}
+  },
+  {
+   "file": "904_tabineko_new.txt",
+   "at": "2027-01-13 09:30",
+   "kind": "new",
+   "bid": "t04",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "t04",
+    "number": "TN-260004",
+    "guest": "江口 遥",
+    "rooms": [
+     {
+      "id": "R5",
+      "adults": 4,
+      "children": 0
+     },
+     {
+      "id": "R6",
+      "adults": 0,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-04-19",
+    "checkout": "2027-04-20",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   },
+   "shape": "「部屋数：2室」で、部屋の名前は「しお」が1つだけ。しおⅠ と しおⅡ の両方に入るのが正解",
+   "forNo": 9,
+   "pin": {}
+  },
+  {
+   "file": "905_tabineko_new.txt",
+   "at": "2027-01-13 10:05",
+   "kind": "new",
+   "bid": "t05",
+   "site": "tabineko",
+   "expect": "要確認",
+   "truth": {
+    "bid": "t05",
+    "number": "TN-260005",
+    "guest": "尾崎 守",
+    "rooms": [
+     {
+      "id": "R3",
+      "adults": 5,
+      "children": 0
+     },
+     {
+      "id": "R2",
+      "adults": 0,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-04-19",
+    "checkout": "2027-04-20",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   },
+   "shape": "「部屋数：2室」で、部屋の名前は「若草」が1つだけ。1部屋分だけ入れずに【要確認】に回るのが正解",
+   "forNo": 9,
+   "pin": {},
+   "fix": {
+    "set": {
+     "部屋番号": "R3・R2"
+    },
+    "why": "部屋数と読めた部屋の数が合わない"
+   },
+   "provisional": {
+    "floating": 2,
+    "checkin": "2027-04-19",
+    "checkout": "2027-04-20"
+   }
+  },
+  {
+   "file": "906_tabineko_new.txt",
+   "at": "2027-01-13 13:15",
+   "kind": "new",
+   "bid": "t06",
+   "site": "tabineko",
+   "expect": "要確認",
+   "truth": {
+    "bid": "t06",
+    "number": "TN-260006",
+    "guest": "加納 潤",
+    "rooms": [
+     {
+      "id": "R9",
+      "adults": 4,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-04-22",
+    "checkout": "2027-04-23",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   },
+   "shape": "別名にない部屋の名前で、AI の2回の答えが写し方だけ違う（1回目は名前だけ、2回目は見出しごと）。理由は「別名にない」と出るのが正解（「2回読んで食い違った」ではない）",
+   "forNo": 11,
+   "pin": {},
+   "fix": {
+    "set": {
+     "部屋番号": "R9"
+    },
+    "why": "別名にない部屋の名前"
+   },
+   "provisional": {
+    "floating": true,
+    "checkin": "2027-04-22",
+    "checkout": "2027-04-23"
+   }
+  },
+  {
+   "file": "913_soramame_cancel.txt",
+   "at": "2027-01-13 19:40",
+   "kind": "cancel",
+   "bid": "t13",
+   "site": "soramame",
+   "expect": "要確認",
+   "waitHours": 24,
+   "noProvisional": true,
+   "fix": {
+    "set": {},
+    "why": "取消の元の予約が台帳にない"
+   },
+   "pin": {},
+   "shape": "元の予約が台帳にない取消（仕組みを入れる前に受けた予約の取消）。24時間待って【要確認】に回り、仮の予定も空きの「確認中」も出さないのが正解",
+   "forNo": 30
+  },
+  {
+   "file": "907_soramame_new.txt",
+   "at": "2027-01-14 09:20",
+   "kind": "new",
+   "bid": "t07",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "t07",
+    "number": "SM-57001",
+    "guest": "郡司 航",
+    "rooms": [
+     {
+      "id": "R1",
+      "adults": 2,
+      "children": 0
+     },
+     {
+      "id": "R2",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-04-24",
+    "checkout": "2027-04-25",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "そらまめトラベル"
+   },
+   "shape": "次の「1部屋だけの取消」のもとになる、2部屋の予約",
+   "forNo": 25,
+   "pin": {}
+  },
+  {
+   "file": "909_tabineko_new.txt",
+   "at": "2027-01-14 10:00",
+   "kind": "new",
+   "bid": "t09",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "t09",
+    "number": "TN-260009",
+    "guest": "菊地 環",
+    "rooms": [
+     {
+      "id": "R4",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-04-26",
+    "checkout": "2027-04-27",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   },
+   "shape": "宿の方の役が、あとで台帳の部屋番号を次の予約と入れ替える",
+   "forNo": 7,
+   "pin": {}
+  },
+  {
+   "file": "910_tabineko_new.txt",
+   "at": "2027-01-14 10:02",
+   "kind": "new",
+   "bid": "t10",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "t10",
+    "number": "TN-260010",
+    "guest": "桐生 薫",
+    "rooms": [
+     {
+      "id": "R7",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-04-26",
+    "checkout": "2027-04-27",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   },
+   "shape": "宿の方の役が、あとで台帳の部屋番号を前の予約と入れ替える",
+   "forNo": 7,
+   "pin": {}
+  },
+  {
+   "file": "911_tabineko_new.txt",
+   "at": "2027-01-14 11:30",
+   "kind": "new",
+   "bid": "t11",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "t11",
+    "number": "TN-260011",
+    "guest": "瀬尾 恵",
+    "rooms": [
+     {
+      "id": "R8",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-04-28",
+    "checkout": "2027-04-29",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   },
+   "shape": "宿の方の役が、あとで台帳の「部屋」を名前（しお2）で打ち直す",
+   "forNo": 26,
+   "pin": {}
+  },
+  {
+   "file": "912_tabineko_new.txt",
+   "at": "2027-01-14 15:45",
+   "kind": "new",
+   "bid": "t12",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "t12",
+    "number": "TN-260012",
+    "guest": "真鍋 仁",
+    "rooms": [
+     {
+      "id": "R1",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-04-28",
+    "checkout": "2027-04-29",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   },
+   "shape": "お客様の電話番号・住所・メールアドレスの欄があり、ご要望の文の中にも電話番号がある。AI に渡す前にすべて伏せるのが正解",
+   "forNo": 16,
+   "pin": {},
+   "secrets": [
+    "090-0000-0142",
+    "080-0000-0199",
+    "100-0000",
+    "架空町1丁目2番3号",
+    "jin.manabe@mail.example"
+   ]
+  },
+  {
+   "file": "908_soramame_cancel.txt",
+   "at": "2027-01-15 14:10",
+   "kind": "cancel",
+   "bid": "t07",
+   "site": "soramame",
+   "expect": "要確認",
+   "truth": {
+    "bid": "t07",
+    "number": "SM-57001",
+    "guest": "郡司 航",
+    "rooms": [
+     {
+      "id": "R1",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-04-24",
+    "checkout": "2027-04-25",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "そらまめトラベル"
+   },
+   "fix": {
+    "set": {},
+    "rooms": "R2",
+    "why": "取消の部屋が読めない"
+   },
+   "pin": {
+    "wrong": "ちょうむ"
+   },
+   "provisional": {
+    "floating": true,
+    "checkin": "2027-04-24",
+    "checkout": "2027-04-25"
+   },
+   "shape": "2部屋の予約の、1部屋だけの取消。取り消す部屋の名前（Annex Room B）は別名にない。【要確認】に回り、読めない名前を打っても2部屋とも取り消さないのが正解",
+   "forNo": 25
+  }
+ ],
+ "forms": [],
+ "ops": [
+  {
+   "at": "2027-01-16 10:02",
+   "do": "pasteSwapRoomIds",
+   "files": [
+    "909_tabineko_new.txt",
+    "910_tabineko_new.txt"
+   ],
+   "after": [
+    {
+     "bid": "t09",
+     "truth": {
+      "bid": "t09",
+      "number": "TN-260009",
+      "guest": "菊地 環",
+      "rooms": [
+       {
+        "id": "R7",
+        "adults": 2,
+        "children": 0
+       }
+      ],
+      "checkin": "2027-04-26",
+      "checkout": "2027-04-27",
+      "nights": 1,
+      "breakfast": "なし",
+      "channel": "たびねこ予約"
+     }
+    },
+    {
+     "bid": "t10",
+     "truth": {
+      "bid": "t10",
+      "number": "TN-260010",
+      "guest": "桐生 薫",
+      "rooms": [
+       {
+        "id": "R4",
+        "adults": 2,
+        "children": 0
+       }
+      ],
+      "checkin": "2027-04-26",
+      "checkout": "2027-04-27",
+      "nights": 1,
+      "breakfast": "なし",
+      "channel": "たびねこ予約"
+     }
+    }
+   ],
+   "forNo": 7,
+   "shape": "台帳の「部屋番号」を、2つの予約のあいだで入れ替える。2行まとめて貼るので、その場の直し（1つのセルを直したときだけ動く）は動かない。次の回で「部屋」の名前とカレンダーの題が付いてくるのが正解"
+  },
+  {
+   "at": "2027-01-16 10:22",
+   "do": "typeRoomName",
+   "file": "911_tabineko_new.txt",
+   "typed": "しお2",
+   "after": [
+    {
+     "bid": "t11",
+     "truth": {
+      "bid": "t11",
+      "number": "TN-260011",
+      "guest": "瀬尾 恵",
+      "rooms": [
+       {
+        "id": "R6",
+        "adults": 2,
+        "children": 0
+       }
+      ],
+      "checkin": "2027-04-28",
+      "checkout": "2027-04-29",
+      "nights": 1,
+      "breakfast": "なし",
+      "channel": "たびねこ予約"
+     }
+    }
+   ],
+   "forNo": 26,
+   "shape": "台帳の「部屋」を名前（しお2）で打ち直す。部屋番号も しおⅡ になり、元の 桐 に戻らないのが正解"
+  },
+  {
+   "at": "2027-01-16 10:42",
+   "do": "memoRow",
+   "cells": {
+    "氏名": "（メモ）団体の問い合わせ。折り返し待ち",
+    "チェックイン日": "2027-04-30",
+    "チェックアウト日": "2027-05-01"
+   },
+   "forNo": 27,
+   "shape": "「要確認」のいちばん下の空いた行に、日付の入ったメモを書く。仕組みの行ではないので、仮の予定を作らないのが正解"
+  }
+ ],
+ "bookings": {
+  "t01": {
+   "bid": "t01",
+   "number": "TN-260001",
+   "guest": "有馬 透",
+   "rooms": [
+    {
+     "id": "R5",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-04-12",
+   "checkout": "2027-04-14",
+   "nights": 2,
+   "breakfast": "なし",
+   "channel": "たびねこ予約"
+  },
+  "t02": {
+   "bid": "t02",
+   "number": "TN-260002",
+   "guest": "乾 佳代",
+   "rooms": [
+    {
+     "id": "R6",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-04-13",
+   "checkout": "2027-04-14",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "たびねこ予約"
+  },
+  "t03": {
+   "bid": "t03",
+   "number": "TN-260003",
+   "guest": "宇野 聡",
+   "rooms": [
+    {
+     "id": "R5",
+     "adults": 3,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-04-16",
+   "checkout": "2027-04-17",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "たびねこ予約"
+  },
+  "t04": {
+   "bid": "t04",
+   "number": "TN-260004",
+   "guest": "江口 遥",
+   "rooms": [
+    {
+     "id": "R5",
+     "adults": 4,
+     "children": 0
+    },
+    {
+     "id": "R6",
+     "adults": 0,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-04-19",
+   "checkout": "2027-04-20",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "たびねこ予約"
+  },
+  "t05": {
+   "bid": "t05",
+   "number": "TN-260005",
+   "guest": "尾崎 守",
+   "rooms": [
+    {
+     "id": "R3",
+     "adults": 5,
+     "children": 0
+    },
+    {
+     "id": "R2",
+     "adults": 0,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-04-19",
+   "checkout": "2027-04-20",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "たびねこ予約"
+  },
+  "t06": {
+   "bid": "t06",
+   "number": "TN-260006",
+   "guest": "加納 潤",
+   "rooms": [
+    {
+     "id": "R9",
+     "adults": 4,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-04-22",
+   "checkout": "2027-04-23",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "たびねこ予約"
+  },
+  "t07": {
+   "bid": "t07",
+   "number": "SM-57001",
+   "guest": "郡司 航",
+   "rooms": [
+    {
+     "id": "R1",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-04-24",
+   "checkout": "2027-04-25",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "そらまめトラベル"
+  },
+  "t09": {
+   "bid": "t09",
+   "number": "TN-260009",
+   "guest": "菊地 環",
+   "rooms": [
+    {
+     "id": "R7",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-04-26",
+   "checkout": "2027-04-27",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "たびねこ予約"
+  },
+  "t10": {
+   "bid": "t10",
+   "number": "TN-260010",
+   "guest": "桐生 薫",
+   "rooms": [
+    {
+     "id": "R4",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-04-26",
+   "checkout": "2027-04-27",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "たびねこ予約"
+  },
+  "t11": {
+   "bid": "t11",
+   "number": "TN-260011",
+   "guest": "瀬尾 恵",
+   "rooms": [
+    {
+     "id": "R6",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-04-28",
+   "checkout": "2027-04-29",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "たびねこ予約"
+  },
+  "t12": {
+   "bid": "t12",
+   "number": "TN-260012",
+   "guest": "真鍋 仁",
+   "rooms": [
+    {
+     "id": "R1",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-04-28",
+   "checkout": "2027-04-29",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "たびねこ予約"
+  }
+ },
+ "overlaps": []
+}

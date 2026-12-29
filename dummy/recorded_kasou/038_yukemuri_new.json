@@ -1,0 +1,113 @@
+{
+ "file": "038_yukemuri_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:25:40.817Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ゆけむりネット",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "YK-7915"
+    ],
+    "booking_number_text": "YK-7915",
+    "guest_name": "浜田 美穂",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 26,
+     "weekday_text": "土",
+     "time": "17:00",
+     "text": "2026年12月26日(土) 17:00"
+    },
+    "checkout": {
+     "year": 2026,
+     "month": 12,
+     "day": 29,
+     "weekday_text": "火",
+     "time": null,
+     "text": "2026年12月29日(火)"
+    },
+    "nights": 3,
+    "nights_text": "3泊",
+    "rooms": [
+     {
+      "text": "雫",
+      "guess": "R4",
+      "adults": 1,
+      "children": null
+     }
+    ],
+    "adults": 1,
+    "children": null,
+    "infants": null,
+    "people_text": "大人1名",
+    "breakfast": "no",
+    "plan": null,
+    "amount": 36000,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 813,
+    "output": 401,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ゆけむりネット",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "YK-7915"
+    ],
+    "booking_number_text": "YK-7915",
+    "guest_name": "浜田 美穂 様",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 26,
+     "weekday_text": "土",
+     "time": "17:00",
+     "text": "2026年12月26日(土) 17:00"
+    },
+    "checkout": {
+     "year": 2026,
+     "month": 12,
+     "day": 29,
+     "weekday_text": "火",
+     "time": null,
+     "text": "2026年12月29日(火)"
+    },
+    "nights": 3,
+    "nights_text": "3泊",
+    "rooms": [
+     {
+      "text": "雫",
+      "guess": "R4",
+      "adults": 1,
+      "children": null
+     }
+    ],
+    "adults": 1,
+    "children": null,
+    "infants": null,
+    "people_text": "大人1名",
+    "breakfast": "no",
+    "plan": null,
+    "amount": 36000,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 813,
+    "output": 402,
+    "thought": 0
+   }
+  }
+ ]
+}

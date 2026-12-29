@@ -1,0 +1,27 @@
+From: ゆけむりネット <yoyaku@yukemuri-net.example>
+To: yoyaku@yado.example
+Date: 2026-12-12 15:07
+Subject: 【ゆけむりネット】ご予約成立のお知らせ（YK-7963）
+Content-Type: text/html
+
+<!DOCTYPE html>
+<html lang="ja">
+<head><meta charset="UTF-8"><title>ご予約成立のお知らせ</title></head>
+<body>
+<p>見本の宿 様</p>
+<p>ゆけむりネットで、次のご予約が成立しました。</p>
+<table border="1" cellpadding="4" cellspacing="0">
+<tr><th>予約番号</th><td>YK-7963</td></tr>
+<tr><th>状態</th><td>成立</td></tr>
+<tr><th>お名前</th><td>安田 和也 様</td></tr>
+<tr><th>チェックイン</th><td>2027年1月5日(火) 19:00</td></tr>
+<tr><th>チェックアウト</th><td>2027年1月6日(水)</td></tr>
+<tr><th>泊数</th><td>1泊</td></tr>
+<tr><th>お部屋</th><td>若草</td></tr>
+<tr><th>人数</th><td>大人3名</td></tr>
+<tr><th>お食事</th><td>朝食付き</td></tr>
+<tr><th>料金</th><td>20,800円（税込）</td></tr>
+</table>
+<p>※このメールは送信専用です。<br>ゆけむりネット 宿泊施設窓口</p>
+</body>
+</html>

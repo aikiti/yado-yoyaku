@@ -1,0 +1,15 @@
+[
+  ["セルに書く", "設定", "B7", "yoyaku@yado.example、mae@yado.example、atarashii@yado.example"],
+  ["セルに書く", "設定", "B8", "yoyaku@yado.example、mae@yado.example、atarashii@yado.example"],
+  ["セルに書く", "設定", "B20", "yoyaku@yado.example、mae@yado.example、atarashii@yado.example"],
+  ["メニューを押す", "今日の一覧を作って送る"],
+  ["セルに書く", "設定", "B7", "yoyaku@yado.example、atarashii@yado.example"],
+  ["セルに書く", "設定", "B8", "yoyaku@yado.example、atarashii@yado.example"],
+  ["セルに書く", "設定", "B20", "yoyaku@yado.example、atarashii@yado.example"],
+  ["メニューを押す", "今日の一覧を作って送る"],
+  ["フォームで送る", "{\"種類\":\"新規\",\"お名前\":\"ためし\",\"チェックイン日\":\"2027-05-10\",\"泊数\":\"1\",\"部屋\":\"雫\",\"宿研を止めましたか？（取消のときは、戻しましたか？）\":\"あとで\"}"],
+  ["待つ", "5分"],
+  ["セルに書く", "台帳", "D20", "取消"],
+  ["待つ", "次の朝"],
+  ["待つ", "次の朝"]
+]

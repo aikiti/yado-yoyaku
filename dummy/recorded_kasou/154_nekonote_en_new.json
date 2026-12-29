@@ -1,0 +1,113 @@
+{
+ "file": "154_nekonote_en_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:40:05.103Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "Nekonote Engine",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "KM-10838"
+    ],
+    "booking_number_text": "KM-10838",
+    "guest_name": "Nora Silva",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 25,
+     "weekday_text": "Thu",
+     "time": "15:30",
+     "text": "25 Feb 2027 (Thu)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 3,
+     "day": 1,
+     "weekday_text": "Mon",
+     "time": null,
+     "text": "1 Mar 2027 (Mon)"
+    },
+    "nights": 4,
+    "nights_text": "4",
+    "rooms": [
+     {
+      "text": "Shio II Cottage (Entire house)",
+      "guess": "R6",
+      "adults": 3,
+      "children": 0
+     }
+    ],
+    "adults": 3,
+    "children": 0,
+    "infants": 0,
+    "people_text": "Adults: 3",
+    "breakfast": "yes",
+    "plan": "Breakfast included",
+    "amount": 78000,
+    "requests": "none",
+    "concerns": []
+   },
+   "usage": {
+    "input": 896,
+    "output": 401,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "Nekonote Booking Engine",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "KM-10838"
+    ],
+    "booking_number_text": "KM-10838",
+    "guest_name": "Nora Silva",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 25,
+     "weekday_text": "Thu",
+     "time": "15:30",
+     "text": "25 Feb 2027 (Thu)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 3,
+     "day": 1,
+     "weekday_text": "Mon",
+     "time": null,
+     "text": "1 Mar 2027 (Mon)"
+    },
+    "nights": 4,
+    "nights_text": "4",
+    "rooms": [
+     {
+      "text": "Shio II Cottage (Entire house)",
+      "guess": "R6",
+      "adults": 3,
+      "children": 0
+     }
+    ],
+    "adults": 3,
+    "children": 0,
+    "infants": 0,
+    "people_text": "Adults: 3",
+    "breakfast": "yes",
+    "plan": "Breakfast included",
+    "amount": 78000,
+    "requests": "none",
+    "concerns": []
+   },
+   "usage": {
+    "input": 896,
+    "output": 402,
+    "thought": 0
+   }
+  }
+ ]
+}

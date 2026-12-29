@@ -1,0 +1,25 @@
+From: StayWagon <no-reply@staywagon.example>
+To: yoyaku@yado.example
+Date: 2026-12-18 11:17
+Subject: [StayWagon] Reservation cancelled - SW-89043
+Content-Type: text/plain
+
+Hello Mihon no Yado,
+
+A reservation for your property has been cancelled by the guest.
+
+--- Reservation ---
+Booking ref     : SW-89043
+Status          : Cancelled
+Guest name      : Chloe Walker
+Check-in        : Thu, 31 Dec 2026 (check-in from 15:00)
+Check-out       : Sun, 3 Jan 2027
+Length of stay  : 3 nights
+Room            : Asagiri House (Entire house)
+Guests          : 2 adults
+Meal plan       : Breakfast included
+Total price     : JPY 39,000
+-------------------
+
+Please do not reply to this email.
+StayWagon Partner Desk

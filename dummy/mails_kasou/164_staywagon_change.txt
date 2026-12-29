@@ -1,0 +1,26 @@
+From: StayWagon <no-reply@staywagon.example>
+To: yoyaku@yado.example
+Date: 2027-01-31 14:11
+Subject: [StayWagon] Reservation modified - SW-89126
+Content-Type: text/plain
+
+Hello Mihon no Yado,
+
+A reservation for your property has been modified by the guest.
+Changed items are marked with *.
+
+--- Reservation ---
+Booking ref     : SW-89126
+Status          : Modified
+Guest name      : Nora Kim
+* Check-in        : Sat, 20 Mar 2027 (check-in from 15:00)
+* Check-out       : Sun, 21 Mar 2027
+Length of stay  : 1 night
+Room            : Shio I Cottage (Entire house)
+Guests          : 3 adults
+Meal plan       : Breakfast included
+Total price     : JPY 19,500
+-------------------
+
+Please do not reply to this email.
+StayWagon Partner Desk

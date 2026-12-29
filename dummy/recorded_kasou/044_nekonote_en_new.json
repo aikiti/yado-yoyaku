@@ -1,0 +1,113 @@
+{
+ "file": "044_nekonote_en_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:26:13.977Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "Nekonote Booking Engine",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "KM-10774"
+    ],
+    "booking_number_text": "KM-10774",
+    "guest_name": "Mia Dubois",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 11,
+     "weekday_text": "Mon",
+     "time": "16:00",
+     "text": "11 Jan 2027 (Mon)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 1,
+     "day": 12,
+     "weekday_text": "Tue",
+     "time": null,
+     "text": "12 Jan 2027 (Tue)"
+    },
+    "nights": 1,
+    "nights_text": "1",
+    "rooms": [
+     {
+      "text": "Asagiri House (Entire house)",
+      "guess": "R2",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "adults": 1,
+    "children": 0,
+    "infants": 0,
+    "people_text": "Adults: 1",
+    "breakfast": "no",
+    "plan": "Room only",
+    "amount": 13000,
+    "requests": "none",
+    "concerns": []
+   },
+   "usage": {
+    "input": 897,
+    "output": 403,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "Nekonote Booking Engine",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "KM-10774"
+    ],
+    "booking_number_text": "KM-10774",
+    "guest_name": "Mia Dubois",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 11,
+     "weekday_text": "Mon",
+     "time": "16:00",
+     "text": "11 Jan 2027 (Mon)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 1,
+     "day": 12,
+     "weekday_text": "Tue",
+     "time": null,
+     "text": "12 Jan 2027 (Tue)"
+    },
+    "nights": 1,
+    "nights_text": "1",
+    "rooms": [
+     {
+      "text": "Asagiri House (Entire house)",
+      "guess": "R2",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "adults": 1,
+    "children": 0,
+    "infants": 0,
+    "people_text": "Adults: 1\n- Children: 0",
+    "breakfast": "no",
+    "plan": "Room only",
+    "amount": 13000,
+    "requests": "none",
+    "concerns": []
+   },
+   "usage": {
+    "input": 897,
+    "output": 411,
+    "thought": 0
+   }
+  }
+ ]
+}

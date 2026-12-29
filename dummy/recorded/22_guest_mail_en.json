@@ -1,0 +1,262 @@
+{
+ "file": "22_guest_mail_en.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-19-11-52",
+ "runs": [
+  {
+   "data": {
+    "kind": "inquiry",
+    "not_booking_type": null,
+    "site": null,
+    "facility": "見本の宿",
+    "booking_numbers": [],
+    "booking_number_text": null,
+    "guest_name": "Emma Clarke",
+    "checkin": {
+     "year": 2027,
+     "month": 3,
+     "day": 2,
+     "weekday_text": null,
+     "time": null,
+     "text": "2 March to 8 March 2027"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 3,
+     "day": 8,
+     "weekday_text": null,
+     "time": null,
+     "text": "2 March to 8 March 2027"
+    },
+    "nights": 6,
+    "nights_text": "six nights",
+    "rooms": [
+     {
+      "text": "Kiri townhouse",
+      "guess": "R8",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "My husband and I",
+    "breakfast": "unknown",
+    "plan": null,
+    "amount": null,
+    "requests": "Could you recommend a few restaurants near the inn? Could you help us book dinner for our first night? We both eat fish, but we do not eat red meat.",
+    "concerns": []
+   },
+   "usage": {
+    "input": 812,
+    "output": 388,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "inquiry",
+    "not_booking_type": null,
+    "site": null,
+    "facility": "見本の宿",
+    "booking_numbers": [],
+    "booking_number_text": null,
+    "guest_name": "Emma Clarke",
+    "checkin": {
+     "year": 2027,
+     "month": 3,
+     "day": 2,
+     "weekday_text": null,
+     "time": null,
+     "text": "2 March to 8 March 2027"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 3,
+     "day": 8,
+     "weekday_text": null,
+     "time": null,
+     "text": "2 March to 8 March 2027"
+    },
+    "nights": 6,
+    "nights_text": "six nights",
+    "rooms": [
+     {
+      "text": "Kiri townhouse",
+      "guess": "R8",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "My husband and I",
+    "breakfast": "unknown",
+    "plan": null,
+    "amount": null,
+    "requests": "Could you recommend a few restaurants near the inn? Could you help us book dinner for our first night? We both eat fish, but we do not eat red meat.",
+    "concerns": []
+   },
+   "usage": {
+    "input": 812,
+    "output": 388,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "inquiry",
+    "not_booking_type": null,
+    "site": null,
+    "facility": "見本の宿",
+    "booking_numbers": [],
+    "booking_number_text": null,
+    "guest_name": "Emma Clarke",
+    "checkin": {
+     "year": 2027,
+     "month": 3,
+     "day": 2,
+     "weekday_text": null,
+     "time": null,
+     "text": "2 March to 8 March 2027"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 3,
+     "day": 8,
+     "weekday_text": null,
+     "time": null,
+     "text": "2 March to 8 March 2027"
+    },
+    "nights": 6,
+    "nights_text": "six nights",
+    "rooms": [
+     {
+      "text": "Kiri townhouse",
+      "guess": "R8",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "My husband and I",
+    "breakfast": "unknown",
+    "plan": null,
+    "amount": null,
+    "requests": "Could you recommend a few restaurants near the inn? Could you help us book dinner for our first night? We both eat fish, but we do not eat red meat.",
+    "concerns": []
+   },
+   "usage": {
+    "input": 812,
+    "output": 388,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "inquiry",
+    "not_booking_type": null,
+    "site": null,
+    "facility": "見本の宿",
+    "booking_numbers": [],
+    "booking_number_text": null,
+    "guest_name": "Emma Clarke",
+    "checkin": {
+     "year": 2027,
+     "month": 3,
+     "day": 2,
+     "weekday_text": null,
+     "time": null,
+     "text": "2 March 2027"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 3,
+     "day": 8,
+     "weekday_text": null,
+     "time": null,
+     "text": "8 March 2027"
+    },
+    "nights": 6,
+    "nights_text": "six nights",
+    "rooms": [
+     {
+      "text": "Kiri townhouse",
+      "guess": "R8",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "My husband and I",
+    "breakfast": "unknown",
+    "plan": null,
+    "amount": null,
+    "requests": "Could you recommend a few restaurants near the inn? Could you help us book dinner for our first night? We both eat fish, but we do not eat red meat.",
+    "concerns": []
+   },
+   "usage": {
+    "input": 812,
+    "output": 380,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "inquiry",
+    "not_booking_type": null,
+    "site": null,
+    "facility": "見本の宿",
+    "booking_numbers": [],
+    "booking_number_text": null,
+    "guest_name": "Emma Clarke",
+    "checkin": {
+     "year": 2027,
+     "month": 3,
+     "day": 2,
+     "weekday_text": null,
+     "time": null,
+     "text": "2 March to 8 March 2027"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 3,
+     "day": 8,
+     "weekday_text": null,
+     "time": null,
+     "text": "2 March to 8 March 2027"
+    },
+    "nights": 6,
+    "nights_text": "six nights",
+    "rooms": [
+     {
+      "text": "Kiri townhouse",
+      "guess": "R8",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "My husband and I",
+    "breakfast": "unknown",
+    "plan": null,
+    "amount": null,
+    "requests": "Could you recommend a few restaurants near the inn? Could you help us book dinner for our first night? We both eat fish, but we do not eat red meat.",
+    "concerns": []
+   },
+   "usage": {
+    "input": 812,
+    "output": 388,
+    "thought": 0
+   }
+  }
+ ]
+}

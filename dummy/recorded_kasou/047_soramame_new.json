@@ -1,0 +1,113 @@
+{
+ "file": "047_soramame_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:26:30.581Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "そらまめトラベル",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "SM-56350"
+    ],
+    "booking_number_text": "SM-56350",
+    "guest_name": "島田 修",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 2,
+     "weekday_text": "土",
+     "time": null,
+     "text": "2027/01/02(土)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 1,
+     "day": 3,
+     "weekday_text": "日",
+     "time": null,
+     "text": "2027/01/03(日)"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "Shio I Cottage",
+      "guess": "R5",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": 1,
+    "infants": null,
+    "people_text": "大人2名・子ども1名",
+    "breakfast": "yes",
+    "plan": "朝食付きプラン",
+    "amount": 15000,
+    "requests": "ベビーベッドがあれば助かります。",
+    "concerns": []
+   },
+   "usage": {
+    "input": 859,
+    "output": 401,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "そらまめトラベル",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "SM-56350"
+    ],
+    "booking_number_text": "SM-56350",
+    "guest_name": "島田 修",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 2,
+     "weekday_text": "土",
+     "time": null,
+     "text": "2027/01/02(土)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 1,
+     "day": 3,
+     "weekday_text": "日",
+     "time": null,
+     "text": "2027/01/03(日)"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "Shio I Cottage",
+      "guess": "R5",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": 1,
+    "infants": null,
+    "people_text": "大人2名・子ども1名",
+    "breakfast": "yes",
+    "plan": "朝食付きプラン",
+    "amount": 15000,
+    "requests": "ベビーベッドがあれば助かります。",
+    "concerns": []
+   },
+   "usage": {
+    "input": 859,
+    "output": 401,
+    "thought": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "file": "003_yukemuri_invoice.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:21:12.885Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "not_booking",
+    "not_booking_type": "請求",
+    "site": "ゆけむりネット",
+    "facility": "見本の宿",
+    "booking_numbers": [],
+    "booking_number_text": null,
+    "guest_name": null,
+    "checkin": {
+     "year": null,
+     "month": null,
+     "day": null,
+     "weekday_text": null,
+     "time": null,
+     "text": null
+    },
+    "checkout": {
+     "year": null,
+     "month": null,
+     "day": null,
+     "weekday_text": null,
+     "time": null,
+     "text": null
+    },
+    "nights": null,
+    "nights_text": null,
+    "rooms": [],
+    "adults": null,
+    "children": null,
+    "infants": null,
+    "people_text": null,
+    "breakfast": "unknown",
+    "plan": null,
+    "amount": null,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 728,
+    "output": 270,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "not_booking",
+    "not_booking_type": "請求",
+    "site": "ゆけむりネット",
+    "facility": "見本の宿",
+    "booking_numbers": [],
+    "booking_number_text": null,
+    "guest_name": null,
+    "checkin": {
+     "year": null,
+     "month": null,
+     "day": null,
+     "weekday_text": null,
+     "time": null,
+     "text": null
+    },
+    "checkout": {
+     "year": null,
+     "month": null,
+     "day": null,
+     "weekday_text": null,
+     "time": null,
+     "text": null
+    },
+    "nights": null,
+    "nights_text": null,
+    "rooms": [],
+    "adults": null,
+    "children": null,
+    "infants": null,
+    "people_text": null,
+    "breakfast": "unknown",
+    "plan": null,
+    "amount": null,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 728,
+    "output": 270,
+    "thought": 0
+   }
+  }
+ ]
+}

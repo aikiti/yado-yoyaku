@@ -1,0 +1,113 @@
+{
+ "file": "050_soramame_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:26:52.355Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "そらまめトラベル",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "SM-56503"
+    ],
+    "booking_number_text": "SM-56503",
+    "guest_name": "前川 亮",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 21,
+     "weekday_text": "月",
+     "time": "19:00",
+     "text": "2026/12/21(月)"
+    },
+    "checkout": {
+     "year": 2026,
+     "month": 12,
+     "day": 22,
+     "weekday_text": "火",
+     "time": null,
+     "text": "2026/12/22(火)"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "Akatsuki House",
+      "guess": "R1",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 4,
+    "children": null,
+    "infants": null,
+    "people_text": "大人4名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 18200,
+    "requests": "駐車場を1台お願いします。",
+    "concerns": []
+   },
+   "usage": {
+    "input": 858,
+    "output": 405,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "そらまめトラベル",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "SM-56503"
+    ],
+    "booking_number_text": "SM-56503",
+    "guest_name": "前川 亮",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 21,
+     "weekday_text": "月",
+     "time": "19:00",
+     "text": "2026/12/21(月)"
+    },
+    "checkout": {
+     "year": 2026,
+     "month": 12,
+     "day": 22,
+     "weekday_text": "火",
+     "time": null,
+     "text": "2026/12/22(火)"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "Akatsuki House",
+      "guess": "R1",
+      "adults": 4,
+      "children": null
+     }
+    ],
+    "adults": 4,
+    "children": null,
+    "infants": null,
+    "people_text": "大人4名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 18200,
+    "requests": "駐車場を1台お願いします。",
+    "concerns": []
+   },
+   "usage": {
+    "input": 858,
+    "output": 406,
+    "thought": 0
+   }
+  }
+ ]
+}

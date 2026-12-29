@@ -1,0 +1,27 @@
+From: StayWagon <no-reply@staywagon.example>
+To: yoyaku@yado.example
+Date: 2027-01-06 19:40
+Subject: [StayWagon] Reservation modified - SW-87001
+Content-Type: text/plain
+
+Hello Mihon no Yado,
+
+A reservation for your property has been modified by the guest.
+Changed items are marked with *.
+
+--- Reservation ---
+Booking ref     : SW-87001
+Status          : Modified
+Guest name      : Grace Martin
+* Check-in        : Mon, 25 Jan 2027 (check-in from 15:00)
+* Check-out       : Tue, 26 Jan 2027
+Length of stay  : 1 night
+Room            : Kiri Machiya (Entire house)
+Guests          : 1 adult
+Meal plan       : Breakfast included
+Total price     : JPY 17,500
+Guest request   : Arrival around 15:30
+-------------------
+
+Please do not reply to this email.
+StayWagon Partner Desk

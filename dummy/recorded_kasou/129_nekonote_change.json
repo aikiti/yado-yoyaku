@@ -1,0 +1,113 @@
+{
+ "file": "129_nekonote_change.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:37:17.237Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "change",
+    "not_booking_type": null,
+    "site": "ねこのて予約エンジン",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "KM-10732"
+    ],
+    "booking_number_text": "KM-10732",
+    "guest_name": "安田 康介",
+    "checkin": {
+     "year": 2027,
+     "month": 4,
+     "day": 1,
+     "weekday_text": "木",
+     "time": "未定",
+     "text": "2027年4月1日(木)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 4,
+     "day": 2,
+     "weekday_text": "金",
+     "time": null,
+     "text": "4月2日(金)"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "しおII(一棟貸し・3名様まで)",
+      "guess": "R6",
+      "adults": 3,
+      "children": null
+     }
+    ],
+    "adults": 3,
+    "children": null,
+    "infants": null,
+    "people_text": "大人3名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 19500,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 881,
+    "output": 396,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "change",
+    "not_booking_type": null,
+    "site": "ねこのて予約エンジン",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "KM-10732"
+    ],
+    "booking_number_text": "KM-10732",
+    "guest_name": "安田 康介",
+    "checkin": {
+     "year": 2027,
+     "month": 4,
+     "day": 1,
+     "weekday_text": "木",
+     "time": "未定",
+     "text": "2027年4月1日(木)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 4,
+     "day": 2,
+     "weekday_text": "金",
+     "time": null,
+     "text": "4月2日(金)"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "しおII(一棟貸し・3名様まで)",
+      "guess": "R6",
+      "adults": 3,
+      "children": null
+     }
+    ],
+    "adults": 3,
+    "children": null,
+    "infants": null,
+    "people_text": "大人3名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 19500,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 881,
+    "output": 396,
+    "thought": 0
+   }
+  }
+ ]
+}

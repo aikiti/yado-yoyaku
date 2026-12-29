@@ -1,0 +1,113 @@
+{
+ "file": "096_yukemuri_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:32:42.847Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ゆけむりネット",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "YK-7947"
+    ],
+    "booking_number_text": "YK-7947",
+    "guest_name": "佐々木 康介",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 11,
+     "weekday_text": "木",
+     "time": null,
+     "text": "2027年2月11日(木)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 14,
+     "weekday_text": "日",
+     "time": null,
+     "text": "2027年2月14日(日)"
+    },
+    "nights": 3,
+    "nights_text": "3泊",
+    "rooms": [
+     {
+      "text": "暁",
+      "guess": "R1",
+      "adults": 4,
+      "children": null
+     }
+    ],
+    "adults": 4,
+    "children": null,
+    "infants": null,
+    "people_text": "大人4名",
+    "breakfast": "no",
+    "plan": null,
+    "amount": 54600,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 806,
+    "output": 388,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ゆけむりネット",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "YK-7947"
+    ],
+    "booking_number_text": "YK-7947",
+    "guest_name": "佐々木 康介",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 11,
+     "weekday_text": "木",
+     "time": null,
+     "text": "2027年2月11日(木)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 14,
+     "weekday_text": "日",
+     "time": null,
+     "text": "2027年2月14日(日)"
+    },
+    "nights": 3,
+    "nights_text": "3泊",
+    "rooms": [
+     {
+      "text": "暁",
+      "guess": "R1",
+      "adults": 4,
+      "children": null
+     }
+    ],
+    "adults": 4,
+    "children": null,
+    "infants": null,
+    "people_text": "大人4名",
+    "breakfast": "no",
+    "plan": null,
+    "amount": 54600,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 806,
+    "output": 388,
+    "thought": 0
+   }
+  }
+ ]
+}

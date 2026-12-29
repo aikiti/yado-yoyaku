@@ -1,0 +1,113 @@
+{
+ "file": "025_tabineko_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:24:07.972Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "たびねこ予約",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "TN-250136"
+    ],
+    "booking_number_text": "TN-250136",
+    "guest_name": "横山 麻衣",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 26,
+     "weekday_text": "土",
+     "time": "15:00",
+     "text": "2026年12月26日(土)15:00"
+    },
+    "checkout": {
+     "year": 2026,
+     "month": 12,
+     "day": 27,
+     "weekday_text": "日",
+     "time": "10:00",
+     "text": "2026年12月27日(日)10:00"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "一棟貸し「暁」",
+      "guess": "R1",
+      "adults": 1,
+      "children": null
+     }
+    ],
+    "adults": 1,
+    "children": null,
+    "infants": null,
+    "people_text": "大人1名",
+    "breakfast": "yes",
+    "plan": "朝食付きプラン",
+    "amount": 14000,
+    "requests": "駐車場を1台お願いします。",
+    "concerns": []
+   },
+   "usage": {
+    "input": 859,
+    "output": 430,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "たびねこ予約",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "TN-250136"
+    ],
+    "booking_number_text": "TN-250136",
+    "guest_name": "横山 麻衣",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 26,
+     "weekday_text": "土",
+     "time": "15:00",
+     "text": "2026年12月26日(土)15:00"
+    },
+    "checkout": {
+     "year": 2026,
+     "month": 12,
+     "day": 27,
+     "weekday_text": "日",
+     "time": "10:00",
+     "text": "2026年12月27日(日)10:00"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "一棟貸し「暁」",
+      "guess": "R1",
+      "adults": 1,
+      "children": null
+     }
+    ],
+    "adults": 1,
+    "children": null,
+    "infants": null,
+    "people_text": "大人1名",
+    "breakfast": "yes",
+    "plan": "朝食付きプラン",
+    "amount": 14000,
+    "requests": "駐車場を1台お願いします。",
+    "concerns": []
+   },
+   "usage": {
+    "input": 859,
+    "output": 430,
+    "thought": 0
+   }
+  }
+ ]
+}

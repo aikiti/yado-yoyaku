@@ -1,0 +1,272 @@
+{
+ "file": "09_yukemuri_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-19-11-52",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ゆけむりネット",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "YK-7781"
+    ],
+    "booking_number_text": "YK-7781",
+    "guest_name": "中村 健",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 22,
+     "weekday_text": "金",
+     "time": "16:00",
+     "text": "2027年1月22日(金) 16:00"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 1,
+     "day": 23,
+     "weekday_text": "土",
+     "time": null,
+     "text": "2027年1月23日(土)"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "しおⅡ",
+      "guess": "R6",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 3,
+    "children": null,
+    "infants": null,
+    "people_text": "大人3名",
+    "breakfast": "yes",
+    "plan": null,
+    "amount": 33000,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 835,
+    "output": 401,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ゆけむりネット",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "YK-7781"
+    ],
+    "booking_number_text": "YK-7781",
+    "guest_name": "中村 健",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 22,
+     "weekday_text": "金",
+     "time": "16:00",
+     "text": "2027年1月22日(金)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 1,
+     "day": 23,
+     "weekday_text": "土",
+     "time": null,
+     "text": "2027年1月23日(土)"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "しおⅡ",
+      "guess": "R6",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 3,
+    "children": null,
+    "infants": null,
+    "people_text": "大人3名",
+    "breakfast": "yes",
+    "plan": null,
+    "amount": 33000,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 835,
+    "output": 394,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ゆけむりネット",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "YK-7781"
+    ],
+    "booking_number_text": "YK-7781",
+    "guest_name": "中村 健",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 22,
+     "weekday_text": "金",
+     "time": "16:00",
+     "text": "2027年1月22日(金) 16:00"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 1,
+     "day": 23,
+     "weekday_text": "土",
+     "time": null,
+     "text": "2027年1月23日(土)"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "しおⅡ",
+      "guess": "R6",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 3,
+    "children": null,
+    "infants": null,
+    "people_text": "大人3名",
+    "breakfast": "yes",
+    "plan": null,
+    "amount": 33000,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 835,
+    "output": 401,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ゆけむりネット",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "YK-7781"
+    ],
+    "booking_number_text": "YK-7781",
+    "guest_name": "中村 健",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 22,
+     "weekday_text": "金",
+     "time": "16:00",
+     "text": "2027年1月22日(金) 16:00"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 1,
+     "day": 23,
+     "weekday_text": "土",
+     "time": null,
+     "text": "2027年1月23日(土)"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "しおⅡ",
+      "guess": "R6",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 3,
+    "children": null,
+    "infants": null,
+    "people_text": "大人3名",
+    "breakfast": "yes",
+    "plan": null,
+    "amount": 33000,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 835,
+    "output": 401,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ゆけむりネット",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "YK-7781"
+    ],
+    "booking_number_text": "YK-7781",
+    "guest_name": "中村 健",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 22,
+     "weekday_text": "金",
+     "time": "16:00",
+     "text": "2027年1月22日(金) 16:00"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 1,
+     "day": 23,
+     "weekday_text": "土",
+     "time": null,
+     "text": "2027年1月23日(土)"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "しおⅡ",
+      "guess": "R6",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 3,
+    "children": null,
+    "infants": null,
+    "people_text": "大人3名",
+    "breakfast": "yes",
+    "plan": null,
+    "amount": 33000,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 835,
+    "output": 401,
+    "thought": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "file": "20_tabineko_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-19-11-52",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "たびねこ予約",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "TN-241050"
+    ],
+    "booking_number_text": "TN-241050",
+    "guest_name": "井上 葵",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 26,
+     "weekday_text": "金",
+     "time": "15:00",
+     "text": "2027年2月26日(金)15:00"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 27,
+     "weekday_text": "土",
+     "time": "10:00",
+     "text": "2027年2月27日(土)10:00"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "一棟貸し「雫」",
+      "guess": "R4",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 4,
+    "children": null,
+    "infants": null,
+    "people_text": "大人4名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 30000,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 891,
+    "output": 427,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "たびねこ予約",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "TN-241050"
+    ],
+    "booking_number_text": "TN-241050",
+    "guest_name": "井上 葵",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 26,
+     "weekday_text": "金",
+     "time": "15:00",
+     "text": "2027年2月26日(金)15:00"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 27,
+     "weekday_text": "土",
+     "time": "10:00",
+     "text": "2027年2月27日(土)10:00"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "一棟貸し「雫」",
+      "guess": "R4",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 4,
+    "children": null,
+    "infants": null,
+    "people_text": "大人4名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 30000,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 891,
+    "output": 427,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "たびねこ予約",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "TN-241050"
+    ],
+    "booking_number_text": "TN-241050",
+    "guest_name": "井上 葵(イノウエ アオイ)",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 26,
+     "weekday_text": "金",
+     "time": "15:00",
+     "text": "2027年2月26日(金)15:00"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 27,
+     "weekday_text": "土",
+     "time": "10:00",
+     "text": "2027年2月27日(土)10:00"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "一棟貸し「雫」",
+      "guess": "R4",
+      "adults": 4,
+      "children": null
+     }
+    ],
+    "adults": 4,
+    "children": null,
+    "infants": null,
+    "people_text": "大人4名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 30000,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 891,
+    "output": 436,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "たびねこ予約",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "TN-241050"
+    ],
+    "booking_number_text": "TN-241050",
+    "guest_name": "井上 葵",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 26,
+     "weekday_text": "金",
+     "time": "15:00",
+     "text": "2027年2月26日(金)15:00"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 27,
+     "weekday_text": "土",
+     "time": "10:00",
+     "text": "2027年2月27日(土)10:00"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "一棟貸し「雫」",
+      "guess": "R4",
+      "adults": 4,
+      "children": null
+     }
+    ],
+    "adults": 4,
+    "children": null,
+    "infants": null,
+    "people_text": "大人4名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 30000,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 891,
+    "output": 428,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "たびねこ予約",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "TN-241050"
+    ],
+    "booking_number_text": "TN-241050",
+    "guest_name": "井上 葵",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 26,
+     "weekday_text": "金",
+     "time": "15:00",
+     "text": "2027年2月26日(金)15:00"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 27,
+     "weekday_text": "土",
+     "time": "10:00",
+     "text": "2027年2月27日(土)10:00"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "一棟貸し「雫」",
+      "guess": "R4",
+      "adults": 4,
+      "children": null
+     }
+    ],
+    "adults": 4,
+    "children": null,
+    "infants": null,
+    "people_text": "大人4名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 30000,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 891,
+    "output": 428,
+    "thought": 0
+   }
+  }
+ ]
+}

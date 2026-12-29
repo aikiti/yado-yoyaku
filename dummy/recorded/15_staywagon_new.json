@@ -1,0 +1,282 @@
+{
+ "file": "15_staywagon_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-19-11-52",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "StayWagon",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "SW-88690"
+    ],
+    "booking_number_text": "SW-88690",
+    "guest_name": "Olivia Brown",
+    "checkin": {
+     "year": 2027,
+     "month": 5,
+     "day": 3,
+     "weekday_text": null,
+     "time": "15:00",
+     "text": "05/03/2027"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 7,
+     "day": 3,
+     "weekday_text": null,
+     "time": null,
+     "text": "07/03/2027"
+    },
+    "nights": 2,
+    "nights_text": "2 nights",
+    "rooms": [
+     {
+      "text": "Shizuku House",
+      "guess": "R4",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "2 adults",
+    "breakfast": "no",
+    "plan": "Room only",
+    "amount": 52000,
+    "requests": null,
+    "concerns": [
+     "日と月の順番があいまい"
+    ]
+   },
+   "usage": {
+    "input": 854,
+    "output": 401,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "StayWagon",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "SW-88690"
+    ],
+    "booking_number_text": "SW-88690",
+    "guest_name": "Olivia Brown",
+    "checkin": {
+     "year": 2027,
+     "month": 5,
+     "day": 3,
+     "weekday_text": null,
+     "time": "15:00",
+     "text": "05/03/2027 (check-in from 15:00)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 7,
+     "day": 3,
+     "weekday_text": null,
+     "time": null,
+     "text": "07/03/2027"
+    },
+    "nights": 2,
+    "nights_text": "2 nights",
+    "rooms": [
+     {
+      "text": "Shizuku House",
+      "guess": "R4",
+      "adults": 2,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "2 adults",
+    "breakfast": "no",
+    "plan": "Room only",
+    "amount": 52000,
+    "requests": null,
+    "concerns": [
+     "日と月の順番があいまい"
+    ]
+   },
+   "usage": {
+    "input": 854,
+    "output": 413,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "StayWagon",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "SW-88690"
+    ],
+    "booking_number_text": "SW-88690",
+    "guest_name": "Olivia Brown",
+    "checkin": {
+     "year": 2027,
+     "month": 5,
+     "day": 3,
+     "weekday_text": null,
+     "time": "15:00",
+     "text": "05/03/2027"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 7,
+     "day": 3,
+     "weekday_text": null,
+     "time": null,
+     "text": "07/03/2027"
+    },
+    "nights": 2,
+    "nights_text": "2 nights",
+    "rooms": [
+     {
+      "text": "Shizuku House",
+      "guess": "R4",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "2 adults",
+    "breakfast": "no",
+    "plan": "Room only",
+    "amount": 52000,
+    "requests": null,
+    "concerns": [
+     "日と月の順番があいまい"
+    ]
+   },
+   "usage": {
+    "input": 854,
+    "output": 401,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "StayWagon",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "SW-88690"
+    ],
+    "booking_number_text": "SW-88690",
+    "guest_name": "Olivia Brown",
+    "checkin": {
+     "year": 2027,
+     "month": 5,
+     "day": 3,
+     "weekday_text": null,
+     "time": "15:00",
+     "text": "05/03/2027 (check-in from 15:00)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 5,
+     "day": 7,
+     "weekday_text": null,
+     "time": null,
+     "text": "07/03/2027"
+    },
+    "nights": 2,
+    "nights_text": "2 nights",
+    "rooms": [
+     {
+      "text": "Shizuku House",
+      "guess": "R4",
+      "adults": 2,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "2 adults",
+    "breakfast": "no",
+    "plan": "Room only",
+    "amount": 52000,
+    "requests": null,
+    "concerns": [
+     "日と月の順番があいまい"
+    ]
+   },
+   "usage": {
+    "input": 854,
+    "output": 413,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "StayWagon",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "SW-88690"
+    ],
+    "booking_number_text": "SW-88690",
+    "guest_name": "Olivia Brown",
+    "checkin": {
+     "year": 2027,
+     "month": 5,
+     "day": 3,
+     "weekday_text": null,
+     "time": "15:00",
+     "text": "05/03/2027 (check-in from 15:00)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 7,
+     "day": 3,
+     "weekday_text": null,
+     "time": null,
+     "text": "07/03/2027"
+    },
+    "nights": 2,
+    "nights_text": "2 nights",
+    "rooms": [
+     {
+      "text": "Shizuku House",
+      "guess": "R4",
+      "adults": 2,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "2 adults",
+    "breakfast": "no",
+    "plan": "Room only",
+    "amount": 52000,
+    "requests": null,
+    "concerns": [
+     "日と月の順番があいまい"
+    ]
+   },
+   "usage": {
+    "input": 854,
+    "output": 413,
+    "thought": 0
+   }
+  }
+ ]
+}

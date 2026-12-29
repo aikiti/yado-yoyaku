@@ -1,0 +1,113 @@
+{
+ "file": "163_staywagon_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:41:19.548Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "StayWagon",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "SW-89237"
+    ],
+    "booking_number_text": "SW-89237",
+    "guest_name": "Liam Silva",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 13,
+     "weekday_text": "Sat",
+     "time": "15:00",
+     "text": "Sat, 13 Feb 2027 (check-in from 15:00)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 14,
+     "weekday_text": "Sun",
+     "time": null,
+     "text": "Sun, 14 Feb 2027"
+    },
+    "nights": 1,
+    "nights_text": "1 night",
+    "rooms": [
+     {
+      "text": "Shio II Cottage (Entire house)",
+      "guess": "R6",
+      "adults": 3,
+      "children": null
+     }
+    ],
+    "adults": 3,
+    "children": null,
+    "infants": null,
+    "people_text": "3 adults",
+    "breakfast": "yes",
+    "plan": "Breakfast included",
+    "amount": 19500,
+    "requests": "Arrival around 15:00",
+    "concerns": []
+   },
+   "usage": {
+    "input": 839,
+    "output": 416,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "StayWagon",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "SW-89237"
+    ],
+    "booking_number_text": "SW-89237",
+    "guest_name": "Liam Silva",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 13,
+     "weekday_text": "Sat",
+     "time": "15:00",
+     "text": "Sat, 13 Feb 2027"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 14,
+     "weekday_text": "Sun",
+     "time": null,
+     "text": "Sun, 14 Feb 2027"
+    },
+    "nights": 1,
+    "nights_text": "1 night",
+    "rooms": [
+     {
+      "text": "Shio II Cottage (Entire house)",
+      "guess": "R6",
+      "adults": 3,
+      "children": null
+     }
+    ],
+    "adults": 3,
+    "children": null,
+    "infants": null,
+    "people_text": "3 adults",
+    "breakfast": "yes",
+    "plan": "Breakfast included",
+    "amount": 19500,
+    "requests": "Arrival around 15:00",
+    "concerns": []
+   },
+   "usage": {
+    "input": 839,
+    "output": 404,
+    "thought": 0
+   }
+  }
+ ]
+}

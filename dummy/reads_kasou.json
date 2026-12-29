@@ -1,0 +1,7505 @@
+{
+ "001_tabineko_review.txt": {
+  "kind": "not_booking",
+  "not_booking_type": "口コミ",
+  "site": "たびねこ予約",
+  "facility": null,
+  "booking_numbers": [
+   "TN-239594"
+  ],
+  "booking_number_text": null,
+  "guest_name": null,
+  "checkin": {
+   "year": null,
+   "month": null,
+   "day": null,
+   "weekday_text": null,
+   "time": null,
+   "text": null
+  },
+  "checkout": {
+   "year": null,
+   "month": null,
+   "day": null,
+   "weekday_text": null,
+   "time": null,
+   "text": null
+  },
+  "nights": null,
+  "nights_text": null,
+  "rooms": [],
+  "adults": null,
+  "children": null,
+  "infants": null,
+  "people_text": null,
+  "breakfast": "unknown",
+  "plan": null,
+  "amount": null,
+  "requests": null,
+  "concerns": []
+ },
+ "002_tabineko_review.txt": {
+  "kind": "not_booking",
+  "not_booking_type": "口コミ",
+  "site": "たびねこ予約",
+  "facility": null,
+  "booking_numbers": [
+   "TN-244953"
+  ],
+  "booking_number_text": null,
+  "guest_name": null,
+  "checkin": {
+   "year": null,
+   "month": null,
+   "day": null,
+   "weekday_text": null,
+   "time": null,
+   "text": null
+  },
+  "checkout": {
+   "year": null,
+   "month": null,
+   "day": null,
+   "weekday_text": null,
+   "time": null,
+   "text": null
+  },
+  "nights": null,
+  "nights_text": null,
+  "rooms": [],
+  "adults": null,
+  "children": null,
+  "infants": null,
+  "people_text": null,
+  "breakfast": "unknown",
+  "plan": null,
+  "amount": null,
+  "requests": null,
+  "concerns": []
+ },
+ "003_yukemuri_invoice.txt": {
+  "kind": "not_booking",
+  "not_booking_type": "お知らせ",
+  "site": "ゆけむりネット",
+  "facility": null,
+  "booking_numbers": [],
+  "booking_number_text": null,
+  "guest_name": null,
+  "checkin": {
+   "year": null,
+   "month": null,
+   "day": null,
+   "weekday_text": null,
+   "time": null,
+   "text": null
+  },
+  "checkout": {
+   "year": null,
+   "month": null,
+   "day": null,
+   "weekday_text": null,
+   "time": null,
+   "text": null
+  },
+  "nights": null,
+  "nights_text": null,
+  "rooms": [],
+  "adults": null,
+  "children": null,
+  "infants": null,
+  "people_text": null,
+  "breakfast": "unknown",
+  "plan": null,
+  "amount": null,
+  "requests": null,
+  "concerns": []
+ },
+ "004_soramame_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56184"
+  ],
+  "booking_number_text": "SM-56184",
+  "guest_name": "大野 美蘭",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 7,
+   "weekday_text": "月",
+   "time": "15:30",
+   "text": "2026/12/07(月)〜2026/12/08(火)"
+  },
+  "checkout": {
+   "year": 2026,
+   "month": 12,
+   "day": 8,
+   "weekday_text": "火",
+   "time": null,
+   "text": "2026/12/07(月)〜2026/12/08(火)"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "Wakakusa Villa",
+    "guess": "R3",
+    "adults": 3,
+    "children": 0
+   },
+   {
+    "text": "Shio I Cottage",
+    "guess": "R5",
+    "adults": 3,
+    "children": 0
+   }
+  ],
+  "adults": 6,
+  "children": 0,
+  "infants": null,
+  "people_text": "合計 大人6名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 40300,
+  "requests": null,
+  "concerns": []
+ },
+ "005_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250630"
+  ],
+  "booking_number_text": "TN-250630",
+  "guest_name": "北村 理恵",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 2,
+   "weekday_text": "火",
+   "time": "15:00",
+   "text": "2027年2月2日（火）15:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 4,
+   "weekday_text": "木",
+   "time": "10:00",
+   "text": "2027年2月4日（木）10:00"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「しおⅡ」",
+    "guess": "R6",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 3,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人3名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 39000,
+  "requests": null,
+  "concerns": []
+ },
+ "006_soramame_notice.txt": {
+  "kind": "not_booking",
+  "not_booking_type": "お知らせ",
+  "site": "そらまめトラベル",
+  "facility": null,
+  "booking_numbers": [],
+  "booking_number_text": null,
+  "guest_name": null,
+  "checkin": {
+   "year": null,
+   "month": null,
+   "day": null,
+   "weekday_text": null,
+   "time": null,
+   "text": null
+  },
+  "checkout": {
+   "year": null,
+   "month": null,
+   "day": null,
+   "weekday_text": null,
+   "time": null,
+   "text": null
+  },
+  "nights": null,
+  "nights_text": null,
+  "rooms": [],
+  "adults": null,
+  "children": null,
+  "infants": null,
+  "people_text": null,
+  "breakfast": "unknown",
+  "plan": null,
+  "amount": null,
+  "requests": null,
+  "concerns": []
+ },
+ "007_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250140"
+  ],
+  "booking_number_text": "TN-250140",
+  "guest_name": "上田 真由美",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 26,
+   "weekday_text": "土",
+   "time": "15:00",
+   "text": "2026年12月26日（土）15:00"
+  },
+  "checkout": {
+   "year": 2026,
+   "month": 12,
+   "day": 28,
+   "weekday_text": "月",
+   "time": "10:00",
+   "text": "2026年12月28日（月）10:00"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「桐」",
+    "guess": "R8",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人2名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 35000,
+  "requests": null,
+  "concerns": []
+ },
+ "008_tabineko_change.txt": {
+  "kind": "change",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250140"
+  ],
+  "booking_number_text": "TN-250140",
+  "guest_name": "上田 真由美",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 26,
+   "weekday_text": "土",
+   "time": "15:00",
+   "text": "2026年12月26日（土）15:00"
+  },
+  "checkout": {
+   "year": 2026,
+   "month": 12,
+   "day": 28,
+   "weekday_text": "月",
+   "time": "10:00",
+   "text": "2026年12月28日（月）10:00"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「しおⅡ」",
+    "guess": "R6",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人2名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 35000,
+  "requests": null,
+  "concerns": []
+ },
+ "009_soramame_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56271"
+  ],
+  "booking_number_text": "SM-56271",
+  "guest_name": "斉藤 修",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 3,
+   "weekday_text": "水",
+   "time": "15:30",
+   "text": "2027/02/03(水)〜2027/02/04(木)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 4,
+   "weekday_text": "木",
+   "time": null,
+   "text": "2027/02/03(水)〜2027/02/04(木)"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "Akatsuki House",
+    "guess": "R1",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 4,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人4名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 18200,
+  "requests": null,
+  "concerns": []
+ },
+ "010_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250727"
+  ],
+  "booking_number_text": "TN-250727",
+  "guest_name": "岡本 真由美",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 8,
+   "weekday_text": "月",
+   "time": "19:00",
+   "text": "2027年2月8日（月）19:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 10,
+   "weekday_text": "水",
+   "time": "10:00",
+   "text": "2027年2月10日（水）10:00"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「月見の間」",
+    "guess": "UNKNOWN",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 4,
+  "children": 1,
+  "infants": null,
+  "people_text": "大人4名・子ども1名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 52000,
+  "requests": null,
+  "concerns": []
+ },
+ "011_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250549"
+  ],
+  "booking_number_text": "TN-250549",
+  "guest_name": "宮本 拓也",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 13,
+   "weekday_text": "日",
+   "time": "15:30",
+   "text": "2026年12月13日（日）15:30"
+  },
+  "checkout": {
+   "year": 2026,
+   "month": 12,
+   "day": 15,
+   "weekday_text": "火",
+   "time": "10:00",
+   "text": "2026年12月15日（火）10:00"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「雫」",
+    "guess": "R4",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人2名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 24000,
+  "requests": "記念日の旅行です。",
+  "concerns": []
+ },
+ "012_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250233"
+  ],
+  "booking_number_text": "TN-250233",
+  "guest_name": "Liam Fischer",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 5,
+   "weekday_text": "土",
+   "time": "15:00",
+   "text": "2026年12月5日（土）15:00"
+  },
+  "checkout": {
+   "year": 2026,
+   "month": 12,
+   "day": 6,
+   "weekday_text": "日",
+   "time": "10:00",
+   "text": "2026年12月6日（日）10:00"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「若草」",
+    "guess": "R3",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人2名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 16000,
+  "requests": null,
+  "concerns": []
+ },
+ "013_staywagon_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "StayWagon",
+  "facility": "Mihon no Yado",
+  "booking_numbers": [
+   "SW-89037"
+  ],
+  "booking_number_text": "SW-89037",
+  "guest_name": "Lucas Silva",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 26,
+   "weekday_text": "Sat",
+   "time": "15:00",
+   "text": "Sat, 26 Dec 2026 (check-in from 15:00)"
+  },
+  "checkout": {
+   "year": 2026,
+   "month": 12,
+   "day": 27,
+   "weekday_text": "Sun",
+   "time": null,
+   "text": "Sun, 27 Dec 2026"
+  },
+  "nights": 1,
+  "nights_text": "1 night",
+  "rooms": [
+   {
+    "text": "Wakakusa Villa (Entire house)",
+    "guess": "R3",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "2 adults",
+  "breakfast": "no",
+  "plan": "Room only",
+  "amount": 16000,
+  "requests": "Arrival around 15:00",
+  "concerns": []
+ },
+ "014_tabineko_change.txt": {
+  "kind": "change",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250549"
+  ],
+  "booking_number_text": "TN-250549",
+  "guest_name": "宮本 拓也",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 13,
+   "weekday_text": "日",
+   "time": "15:30",
+   "text": "2026年12月13日（日）15:30"
+  },
+  "checkout": {
+   "year": 2026,
+   "month": 12,
+   "day": 15,
+   "weekday_text": "火",
+   "time": "10:00",
+   "text": "2026年12月15日（火）10:00"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「しおⅡ」",
+    "guess": "R6",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人2名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 24000,
+  "requests": "記念日の旅行です。",
+  "concerns": []
+ },
+ "015_nekonote_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "ねこのて予約エンジン",
+  "facility": "見本の宿 離れ・蘭",
+  "booking_numbers": [
+   "KM-10520"
+  ],
+  "booking_number_text": "KM-10520",
+  "guest_name": "渡部 修",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 26,
+   "weekday_text": "土",
+   "time": "15:30",
+   "text": "2026年12月26日（土）〜12月27日（日）"
+  },
+  "checkout": {
+   "year": null,
+   "month": 12,
+   "day": 27,
+   "weekday_text": "日",
+   "time": null,
+   "text": "2026年12月26日（土）〜12月27日（日）"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "一棟貸し（6名様まで）",
+    "guess": "R7",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 3,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人3名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 23400,
+  "requests": null,
+  "concerns": []
+ },
+ "016_nekonote_change.txt": {
+  "kind": "change",
+  "not_booking_type": null,
+  "site": "ねこのて予約エンジン",
+  "facility": "見本の宿 離れ・蘭",
+  "booking_numbers": [
+   "KM-10520"
+  ],
+  "booking_number_text": "KM-10520",
+  "guest_name": "渡部 修",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 24,
+   "weekday_text": "木",
+   "time": "15:30",
+   "text": "2026年12月24日（木）〜12月25日（金）"
+  },
+  "checkout": {
+   "year": null,
+   "month": 12,
+   "day": 25,
+   "weekday_text": "金",
+   "time": null,
+   "text": "2026年12月24日（木）〜12月25日（金）"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "一棟貸し（6名様まで）",
+    "guess": "R7",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 3,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人3名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 23400,
+  "requests": null,
+  "concerns": []
+ },
+ "017_staywagon_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "StayWagon",
+  "facility": "Mihon no Yado",
+  "booking_numbers": [
+   "SW-89408"
+  ],
+  "booking_number_text": "SW-89408",
+  "guest_name": "Leo Martin",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 9,
+   "weekday_text": null,
+   "time": "15:00",
+   "text": "09/01/2027 (check-in from 15:00)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 11,
+   "weekday_text": null,
+   "time": null,
+   "text": "11/01/2027"
+  },
+  "nights": 2,
+  "nights_text": "2 nights",
+  "rooms": [
+   {
+    "text": "Asagiri House (Entire house)",
+    "guess": "R2",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 1,
+  "infants": null,
+  "people_text": "2 adults, 1 child",
+  "breakfast": "no",
+  "plan": "Room only",
+  "amount": 26000,
+  "requests": null,
+  "concerns": [
+   "日と月の順番があいまい"
+  ]
+ },
+ "018_soramame_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56012"
+  ],
+  "booking_number_text": "SM-56012",
+  "guest_name": "岡本 浩二",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 26,
+   "weekday_text": "土",
+   "time": "18:00",
+   "text": "2026/12/26(土)〜2026/12/27(日)"
+  },
+  "checkout": {
+   "year": 2026,
+   "month": 12,
+   "day": 27,
+   "weekday_text": "日",
+   "time": null,
+   "text": "2026/12/26(土)〜2026/12/27(日)"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "Hinata House",
+    "guess": "R9",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 4,
+  "infants": null,
+  "people_text": "大人2名・子ども4名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 20000,
+  "requests": null,
+  "concerns": []
+ },
+ "019_soramame_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56324"
+  ],
+  "booking_number_text": "SM-56324",
+  "guest_name": "平野 浩二",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 14,
+   "weekday_text": "日",
+   "time": "18:00",
+   "text": "2027/02/14(日)〜2027/02/16(火)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 16,
+   "weekday_text": "火",
+   "time": null,
+   "text": "2027/02/14(日)〜2027/02/16(火)"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "Shizuku House",
+    "guess": "R4",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人2名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 24000,
+  "requests": null,
+  "concerns": []
+ },
+ "020_soramame_new_dup.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56324"
+  ],
+  "booking_number_text": "SM-56324",
+  "guest_name": "平野 浩二",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 14,
+   "weekday_text": "日",
+   "time": "18:00",
+   "text": "2027/02/14(日)〜2027/02/16(火)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 16,
+   "weekday_text": "火",
+   "time": null,
+   "text": "2027/02/14(日)〜2027/02/16(火)"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "Shizuku House",
+    "guess": "R4",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人2名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 24000,
+  "requests": null,
+  "concerns": []
+ },
+ "021_staywagon_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "StayWagon",
+  "facility": "Mihon no Yado",
+  "booking_numbers": [
+   "SW-89067"
+  ],
+  "booking_number_text": "SW-89067",
+  "guest_name": "Mia Fischer",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 9,
+   "weekday_text": "Wed",
+   "time": "15:00",
+   "text": "Wed, 9 Dec 2026 (check-in from 15:00)"
+  },
+  "checkout": {
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "weekday_text": "Fri",
+   "time": null,
+   "text": "Fri, 11 Dec 2026"
+  },
+  "nights": 2,
+  "nights_text": "2 nights",
+  "rooms": [
+   {
+    "text": "Shizuku House (Entire house)",
+    "guess": "R4",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "2 adults",
+  "breakfast": "no",
+  "plan": "Room only",
+  "amount": 24000,
+  "requests": "Arrival around 15:00",
+  "concerns": []
+ },
+ "022_form_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "見本の宿 公式 予約フォーム",
+  "facility": "見本の宿",
+  "booking_numbers": [],
+  "booking_number_text": null,
+  "guest_name": "青木 美穂",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 17,
+   "weekday_text": null,
+   "time": null,
+   "text": "2026/12/17 〜 2026/12/18"
+  },
+  "checkout": {
+   "year": 2026,
+   "month": 12,
+   "day": 18,
+   "weekday_text": null,
+   "time": null,
+   "text": "2026/12/17 〜 2026/12/18"
+  },
+  "nights": null,
+  "nights_text": null,
+  "rooms": [
+   {
+    "text": "若草",
+    "guess": "R3",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 4,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人4名",
+  "breakfast": "yes",
+  "plan": null,
+  "amount": null,
+  "requests": "ベビーベッドがあれば助かります。",
+  "concerns": []
+ },
+ "023_nekonote_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "ねこのて予約エンジン",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "KM-10569"
+  ],
+  "booking_number_text": "KM-10569",
+  "guest_name": "松井 恵子",
+  "checkin": {
+   "year": null,
+   "month": 12,
+   "day": 30,
+   "weekday_text": "水",
+   "time": "15:30",
+   "text": "12月30日（水）〜1月2日（土）"
+  },
+  "checkout": {
+   "year": null,
+   "month": 1,
+   "day": 2,
+   "weekday_text": "土",
+   "time": null,
+   "text": "12月30日（水）〜1月2日（土）"
+  },
+  "nights": 3,
+  "nights_text": "3泊",
+  "rooms": [
+   {
+    "text": "しおⅡ（一棟貸し・3名様まで）",
+    "guess": "R6",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 45000,
+  "requests": null,
+  "concerns": []
+ },
+ "024_tabineko_change.txt": {
+  "kind": "change",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-238000"
+  ],
+  "booking_number_text": "TN-238000",
+  "guest_name": "斉藤 麻衣",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 7,
+   "weekday_text": "木",
+   "time": "16:00",
+   "text": "2027年1月7日（木）16:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 8,
+   "weekday_text": "金",
+   "time": "10:00",
+   "text": "2027年1月8日（金）10:00"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「桐」",
+    "guess": "R8",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 17500,
+  "requests": null,
+  "concerns": []
+ },
+ "025_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250136"
+  ],
+  "booking_number_text": "TN-250136",
+  "guest_name": "横山 麻衣",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 26,
+   "weekday_text": "土",
+   "time": "15:00",
+   "text": "2026年12月26日（土）15:00"
+  },
+  "checkout": {
+   "year": 2026,
+   "month": 12,
+   "day": 27,
+   "weekday_text": "日",
+   "time": "10:00",
+   "text": "2026年12月27日（日）10:00"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「暁」",
+    "guess": "R1",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 14000,
+  "requests": "駐車場を1台お願いします。",
+  "concerns": []
+ },
+ "026_staywagon_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "StayWagon",
+  "facility": "Mihon no Yado",
+  "booking_numbers": [
+   "SW-89085"
+  ],
+  "booking_number_text": "SW-89085",
+  "guest_name": "Lucas Taylor",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 20,
+   "weekday_text": "Wed",
+   "time": "15:00",
+   "text": "Wed, 20 Jan 2027 (check-in from 15:00)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 22,
+   "weekday_text": "Fri",
+   "time": null,
+   "text": "Fri, 22 Jan 2027"
+  },
+  "nights": 2,
+  "nights_text": "2 nights",
+  "rooms": [
+   {
+    "text": "Asagiri House (Entire house)",
+    "guess": "R2",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "1 adult",
+  "breakfast": "no",
+  "plan": "Room only",
+  "amount": 26000,
+  "requests": null,
+  "concerns": []
+ },
+ "027_staywagon_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "StayWagon",
+  "facility": "Mihon no Yado",
+  "booking_numbers": [
+   "SW-89043"
+  ],
+  "booking_number_text": "SW-89043",
+  "guest_name": "Chloe Walker",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 31,
+   "weekday_text": "Thu",
+   "time": "17:00",
+   "text": "Thu, 31 Dec 2026 (check-in from 15:00)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 3,
+   "weekday_text": "Sun",
+   "time": null,
+   "text": "Sun, 3 Jan 2027"
+  },
+  "nights": 3,
+  "nights_text": "3 nights",
+  "rooms": [
+   {
+    "text": "Asagiri House (Entire house)",
+    "guess": "R2",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "2 adults",
+  "breakfast": "yes",
+  "plan": "Breakfast included",
+  "amount": 39000,
+  "requests": "Arrival around 17:00",
+  "concerns": []
+ },
+ "028_soramame_change.txt": {
+  "kind": "change",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56271"
+  ],
+  "booking_number_text": "SM-56271",
+  "guest_name": "斉藤 修",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 1,
+   "weekday_text": "月",
+   "time": "15:30",
+   "text": "2027/02/01(月)〜2027/02/02(火)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 2,
+   "weekday_text": "火",
+   "time": null,
+   "text": "2027/02/01(月)〜2027/02/02(火)"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "Akatsuki House",
+    "guess": "R1",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 4,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人4名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 18200,
+  "requests": null,
+  "concerns": []
+ },
+ "029_nekonote_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "ねこのて予約エンジン",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "KM-10545"
+  ],
+  "booking_number_text": "KM-10545",
+  "guest_name": "宮本 理恵",
+  "checkin": {
+   "year": null,
+   "month": 12,
+   "day": 30,
+   "weekday_text": "水",
+   "time": "17:00",
+   "text": "12月30日（水）〜1月2日（土）"
+  },
+  "checkout": {
+   "year": null,
+   "month": 1,
+   "day": 2,
+   "weekday_text": "土",
+   "time": null,
+   "text": "12月30日（水）〜1月2日（土）"
+  },
+  "nights": 3,
+  "nights_text": "3泊",
+  "rooms": [
+   {
+    "text": "しおⅠ（一棟貸し・3名様まで）",
+    "guess": "R5",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 45000,
+  "requests": null,
+  "concerns": []
+ },
+ "030_nekonote_new_dup.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "ねこのて予約エンジン",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "KM-10545"
+  ],
+  "booking_number_text": "KM-10545",
+  "guest_name": "宮本 理恵",
+  "checkin": {
+   "year": null,
+   "month": 12,
+   "day": 30,
+   "weekday_text": "水",
+   "time": "17:00",
+   "text": "12月30日（水）〜1月2日（土）"
+  },
+  "checkout": {
+   "year": null,
+   "month": 1,
+   "day": 2,
+   "weekday_text": "土",
+   "time": null,
+   "text": "12月30日（水）〜1月2日（土）"
+  },
+  "nights": 3,
+  "nights_text": "3泊",
+  "rooms": [
+   {
+    "text": "しおⅠ（一棟貸し・3名様まで）",
+    "guess": "R5",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 45000,
+  "requests": null,
+  "concerns": []
+ },
+ "031_soramame_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56091"
+  ],
+  "booking_number_text": "SM-56091",
+  "guest_name": "坂口 誠",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 11,
+   "weekday_text": "金",
+   "time": "15:00",
+   "text": "2026/12/11(金)〜2026/12/12(土)"
+  },
+  "checkout": {
+   "year": 2026,
+   "month": 12,
+   "day": 12,
+   "weekday_text": "土",
+   "time": null,
+   "text": "2026/12/11(金)〜2026/12/12(土)"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "Shizuku House",
+    "guess": "R4",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人2名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 12000,
+  "requests": null,
+  "concerns": []
+ },
+ "032_staywagon_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "StayWagon",
+  "facility": "Mihon no Yado",
+  "booking_numbers": [
+   "SW-89054"
+  ],
+  "booking_number_text": "SW-89054",
+  "guest_name": "Leo Wilson",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 30,
+   "weekday_text": "Wed",
+   "time": "15:00",
+   "text": "Wed, 30 Dec 2026 (check-in from 15:00)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 2,
+   "weekday_text": "Sat",
+   "time": null,
+   "text": "Sat, 2 Jan 2027"
+  },
+  "nights": 3,
+  "nights_text": "3 nights",
+  "rooms": [
+   {
+    "text": "Kiri Machiya (Entire house)",
+    "guess": "R8",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 4,
+  "children": 2,
+  "infants": null,
+  "people_text": "4 adults, 2 children",
+  "breakfast": "no",
+  "plan": "Room only",
+  "amount": 68300,
+  "requests": null,
+  "concerns": []
+ },
+ "033_tabineko_review.txt": {
+  "kind": "not_booking",
+  "not_booking_type": "口コミ",
+  "site": "たびねこ予約",
+  "facility": null,
+  "booking_numbers": [
+   "TN-248113"
+  ],
+  "booking_number_text": null,
+  "guest_name": null,
+  "checkin": {
+   "year": null,
+   "month": null,
+   "day": null,
+   "weekday_text": null,
+   "time": null,
+   "text": null
+  },
+  "checkout": {
+   "year": null,
+   "month": null,
+   "day": null,
+   "weekday_text": null,
+   "time": null,
+   "text": null
+  },
+  "nights": null,
+  "nights_text": null,
+  "rooms": [],
+  "adults": null,
+  "children": null,
+  "infants": null,
+  "people_text": null,
+  "breakfast": "unknown",
+  "plan": null,
+  "amount": null,
+  "requests": null,
+  "concerns": []
+ },
+ "034_soramame_change.txt": {
+  "kind": "change",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56324"
+  ],
+  "booking_number_text": "SM-56324",
+  "guest_name": "平野 浩二",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 15,
+   "weekday_text": "月",
+   "time": "18:00",
+   "text": "2027/02/15(月)〜2027/02/17(水)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 17,
+   "weekday_text": "水",
+   "time": null,
+   "text": "2027/02/15(月)〜2027/02/17(水)"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "Shizuku House",
+    "guess": "R4",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人2名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 24000,
+  "requests": null,
+  "concerns": []
+ },
+ "035_staywagon_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "StayWagon",
+  "facility": "Mihon no Yado",
+  "booking_numbers": [
+   "SW-89380"
+  ],
+  "booking_number_text": "SW-89380",
+  "guest_name": "Olivia Taylor",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 31,
+   "weekday_text": "Thu",
+   "time": "16:00",
+   "text": "Thu, 31 Dec 2026 (check-in from 15:00)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 1,
+   "weekday_text": "Fri",
+   "time": null,
+   "text": "Fri, 1 Jan 2027"
+  },
+  "nights": 1,
+  "nights_text": "1 night",
+  "rooms": [
+   {
+    "text": "Shio I Cottage (Entire house)",
+    "guess": "R5",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "2 adults",
+  "breakfast": "no",
+  "plan": "Room only",
+  "amount": 15000,
+  "requests": "Arrival around 16:00",
+  "concerns": []
+ },
+ "036_yukemuri_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "ゆけむりネット",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "YK-7963"
+  ],
+  "booking_number_text": "YK-7963",
+  "guest_name": "安田 和也",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 5,
+   "weekday_text": "火",
+   "time": "19:00",
+   "text": "2027年1月5日(火) 19:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 6,
+   "weekday_text": "水",
+   "time": null,
+   "text": "2027年1月6日(水)"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "若草",
+    "guess": "R3",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 3,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人3名",
+  "breakfast": "yes",
+  "plan": "朝食付き",
+  "amount": 20800,
+  "requests": null,
+  "concerns": []
+ },
+ "037_yukemuri_new_dup.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "ゆけむりネット",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "YK-7963"
+  ],
+  "booking_number_text": "YK-7963",
+  "guest_name": "安田 和也",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 5,
+   "weekday_text": "火",
+   "time": "19:00",
+   "text": "2027年1月5日(火) 19:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 6,
+   "weekday_text": "水",
+   "time": null,
+   "text": "2027年1月6日(水)"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "若草",
+    "guess": "R3",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 3,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人3名",
+  "breakfast": "yes",
+  "plan": "朝食付き",
+  "amount": 20800,
+  "requests": null,
+  "concerns": []
+ },
+ "038_yukemuri_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "ゆけむりネット",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "YK-7915"
+  ],
+  "booking_number_text": "YK-7915",
+  "guest_name": "浜田 美穂",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 26,
+   "weekday_text": "土",
+   "time": "17:00",
+   "text": "2026年12月26日(土) 17:00"
+  },
+  "checkout": {
+   "year": 2026,
+   "month": 12,
+   "day": 29,
+   "weekday_text": "火",
+   "time": null,
+   "text": "2026年12月29日(火)"
+  },
+  "nights": 3,
+  "nights_text": "3泊",
+  "rooms": [
+   {
+    "text": "雫",
+    "guess": "R4",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "no",
+  "plan": "食事なし",
+  "amount": 36000,
+  "requests": null,
+  "concerns": []
+ },
+ "039_soramame_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56005"
+  ],
+  "booking_number_text": "SM-56005",
+  "guest_name": "岡本 恵子",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 26,
+   "weekday_text": "土",
+   "time": "16:00",
+   "text": "2026/12/26(土)〜2026/12/28(月)"
+  },
+  "checkout": {
+   "year": 2026,
+   "month": 12,
+   "day": 28,
+   "weekday_text": "月",
+   "time": null,
+   "text": "2026/12/26(土)〜2026/12/28(月)"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "Asagiri House",
+    "guess": "R2",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 26000,
+  "requests": null,
+  "concerns": []
+ },
+ "040_soramame_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56156"
+  ],
+  "booking_number_text": "SM-56156",
+  "guest_name": "山内 友美",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 2,
+   "weekday_text": "火",
+   "time": "17:00",
+   "text": "2027/02/02(火)〜2027/02/04(木)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 4,
+   "weekday_text": "木",
+   "time": null,
+   "text": "2027/02/02(火)〜2027/02/04(木)"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "Wakakusa Villa",
+    "guess": "R3",
+    "adults": 2,
+    "children": 0
+   },
+   {
+    "text": "Ran House",
+    "guess": "R7",
+    "adults": 2,
+    "children": 1
+   }
+  ],
+  "adults": 4,
+  "children": 1,
+  "infants": null,
+  "people_text": "合計 大人4名・子ども1名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 68000,
+  "requests": "到着が遅くなるかもしれません。",
+  "concerns": []
+ },
+ "041_yukemuri_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "ゆけむりネット",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "YK-7928"
+  ],
+  "booking_number_text": "YK-7928",
+  "guest_name": "上田 和也",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 14,
+   "weekday_text": "月",
+   "time": null,
+   "text": "2026年12月14日(月)"
+  },
+  "checkout": {
+   "year": 2026,
+   "month": 12,
+   "day": 15,
+   "weekday_text": "火",
+   "time": null,
+   "text": "2026年12月15日(火)"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "蘭",
+    "guess": "R7",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "no",
+  "plan": "食事なし",
+  "amount": 18000,
+  "requests": null,
+  "concerns": []
+ },
+ "042_soramame_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56046"
+  ],
+  "booking_number_text": "SM-56046",
+  "guest_name": "野口 拓也",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 31,
+   "weekday_text": "木",
+   "time": "19:00",
+   "text": "2026/12/31(木)〜2027/01/03(日)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 3,
+   "weekday_text": "日",
+   "time": null,
+   "text": "2026/12/31(木)〜2027/01/03(日)"
+  },
+  "nights": 3,
+  "nights_text": "3泊",
+  "rooms": [
+   {
+    "text": "Akatsuki House",
+    "guess": "R1",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 42000,
+  "requests": null,
+  "concerns": []
+ },
+ "043_staywagon_cancel.txt": {
+  "kind": "cancel",
+  "not_booking_type": null,
+  "site": "StayWagon",
+  "facility": "Mihon no Yado",
+  "booking_numbers": [
+   "SW-89037"
+  ],
+  "booking_number_text": "SW-89037",
+  "guest_name": "Lucas Silva",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 26,
+   "weekday_text": "Sat",
+   "time": "15:00",
+   "text": "Sat, 26 Dec 2026 (check-in from 15:00)"
+  },
+  "checkout": {
+   "year": 2026,
+   "month": 12,
+   "day": 27,
+   "weekday_text": "Sun",
+   "time": null,
+   "text": "Sun, 27 Dec 2026"
+  },
+  "nights": 1,
+  "nights_text": "1 night",
+  "rooms": [
+   {
+    "text": "Wakakusa Villa (Entire house)",
+    "guess": "R3",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "2 adults",
+  "breakfast": "no",
+  "plan": "Room only",
+  "amount": 16000,
+  "requests": null,
+  "concerns": []
+ },
+ "044_nekonote_en_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "Nekonote Booking Engine",
+  "facility": "Mihon no Yado",
+  "booking_numbers": [
+   "KM-10774"
+  ],
+  "booking_number_text": "KM-10774",
+  "guest_name": "Mia Dubois",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 11,
+   "weekday_text": "Mon",
+   "time": "16:00",
+   "text": "11 Jan 2027 (Mon)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 12,
+   "weekday_text": "Tue",
+   "time": null,
+   "text": "12 Jan 2027 (Tue)"
+  },
+  "nights": 1,
+  "nights_text": "Nights: 1",
+  "rooms": [
+   {
+    "text": "Asagiri House (Entire house)",
+    "guess": "R2",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "Adults: 1",
+  "breakfast": "no",
+  "plan": "Room only",
+  "amount": 13000,
+  "requests": null,
+  "concerns": []
+ },
+ "045_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250323"
+  ],
+  "booking_number_text": "TN-250323",
+  "guest_name": "竹内 麻衣",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 24,
+   "weekday_text": "木",
+   "time": "15:00",
+   "text": "2026年12月24日（木）15:00"
+  },
+  "checkout": {
+   "year": 2026,
+   "month": 12,
+   "day": 26,
+   "weekday_text": "土",
+   "time": "10:00",
+   "text": "2026年12月26日（土）10:00"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「桐」",
+    "guess": "R8",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 6,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人6名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 45500,
+  "requests": null,
+  "concerns": []
+ },
+ "046_nekonote_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "ねこのて予約エンジン",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "KM-10695"
+  ],
+  "booking_number_text": "KM-10695",
+  "guest_name": "橋本 誠",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 23,
+   "weekday_text": "水",
+   "time": "18:00",
+   "text": "2026年12月23日（水）〜12月24日（木）"
+  },
+  "checkout": {
+   "year": null,
+   "month": 12,
+   "day": 24,
+   "weekday_text": "木",
+   "time": null,
+   "text": "2026年12月23日（水）〜12月24日（木）"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "ひなた（一棟貸し・7名様まで）",
+    "guess": "R9",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 4,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人4名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 26000,
+  "requests": null,
+  "concerns": []
+ },
+ "047_soramame_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56350"
+  ],
+  "booking_number_text": "SM-56350",
+  "guest_name": "島田 修",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 2,
+   "weekday_text": "土",
+   "time": null,
+   "text": "2027/01/02(土)〜2027/01/03(日)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 3,
+   "weekday_text": "日",
+   "time": null,
+   "text": "2027/01/02(土)〜2027/01/03(日)"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "Shio I Cottage",
+    "guess": "R5",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 1,
+  "infants": null,
+  "people_text": "大人2名・子ども1名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 15000,
+  "requests": "ベビーベッドがあれば助かります。",
+  "concerns": []
+ },
+ "048_tabineko_cancel.txt": {
+  "kind": "cancel",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250323"
+  ],
+  "booking_number_text": "TN-250323",
+  "guest_name": "竹内 麻衣",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 24,
+   "weekday_text": "木",
+   "time": "15:00",
+   "text": "2026年12月24日（木）15:00"
+  },
+  "checkout": {
+   "year": 2026,
+   "month": 12,
+   "day": 26,
+   "weekday_text": "土",
+   "time": "10:00",
+   "text": "2026年12月26日（土）10:00"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「桐」",
+    "guess": "R8",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 6,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人6名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 45500,
+  "requests": null,
+  "concerns": []
+ },
+ "049_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250164"
+  ],
+  "booking_number_text": "TN-250164",
+  "guest_name": "平野 大樹",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 29,
+   "weekday_text": "火",
+   "time": "15:00",
+   "text": "2026年12月29日（火）15:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 1,
+   "weekday_text": "金",
+   "time": "10:00",
+   "text": "2027年1月1日（金）10:00"
+  },
+  "nights": 3,
+  "nights_text": "3泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「雫」",
+    "guess": "R4",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 36000,
+  "requests": null,
+  "concerns": []
+ },
+ "050_soramame_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56503"
+  ],
+  "booking_number_text": "SM-56503",
+  "guest_name": "前川 亮",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 21,
+   "weekday_text": "月",
+   "time": "19:00",
+   "text": "2026/12/21(月)〜2026/12/22(火)"
+  },
+  "checkout": {
+   "year": 2026,
+   "month": 12,
+   "day": 22,
+   "weekday_text": "火",
+   "time": null,
+   "text": "2026/12/21(月)〜2026/12/22(火)"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "Akatsuki House",
+    "guess": "R1",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 4,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人4名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 18200,
+  "requests": "駐車場を1台お願いします。",
+  "concerns": []
+ },
+ "051_soramame_change.txt": {
+  "kind": "change",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56046"
+  ],
+  "booking_number_text": "SM-56046",
+  "guest_name": "野口 拓也",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 1,
+   "weekday_text": "金",
+   "time": "19:00",
+   "text": "2027/01/01(金)〜2027/01/04(月)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 4,
+   "weekday_text": "月",
+   "time": null,
+   "text": "2027/01/01(金)〜2027/01/04(月)"
+  },
+  "nights": 3,
+  "nights_text": "3泊",
+  "rooms": [
+   {
+    "text": "Akatsuki House",
+    "guess": "R1",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 42000,
+  "requests": null,
+  "concerns": []
+ },
+ "052_staywagon_cancel.txt": {
+  "kind": "cancel",
+  "not_booking_type": null,
+  "site": "StayWagon",
+  "facility": "Mihon no Yado",
+  "booking_numbers": [
+   "SW-89043"
+  ],
+  "booking_number_text": "SW-89043",
+  "guest_name": "Chloe Walker",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 31,
+   "weekday_text": "Thu",
+   "time": "17:00",
+   "text": "Thu, 31 Dec 2026 (check-in from 15:00)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 3,
+   "weekday_text": "Sun",
+   "time": null,
+   "text": "Sun, 3 Jan 2027"
+  },
+  "nights": 3,
+  "nights_text": "3 nights",
+  "rooms": [
+   {
+    "text": "Asagiri House (Entire house)",
+    "guess": "R2",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "2 adults",
+  "breakfast": "yes",
+  "plan": "Breakfast included",
+  "amount": 39000,
+  "requests": null,
+  "concerns": []
+ },
+ "053_nekonote_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "ねこのて予約エンジン",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "KM-10650"
+  ],
+  "booking_number_text": "KM-10650",
+  "guest_name": "片山 早紀",
+  "checkin": {
+   "year": null,
+   "month": 1,
+   "day": 15,
+   "weekday_text": "金",
+   "time": "16:00",
+   "text": "1月15日（金）〜1月17日（日）"
+  },
+  "checkout": {
+   "year": null,
+   "month": 1,
+   "day": 17,
+   "weekday_text": "日",
+   "time": null,
+   "text": "1月15日（金）〜1月17日（日）"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "しおⅠ（一棟貸し・3名様まで）",
+    "guess": "R5",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 3,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人3名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 39000,
+  "requests": null,
+  "concerns": []
+ },
+ "054_staywagon_change.txt": {
+  "kind": "change",
+  "not_booking_type": null,
+  "site": "StayWagon",
+  "facility": "Mihon no Yado",
+  "booking_numbers": [
+   "SW-89054"
+  ],
+  "booking_number_text": "SW-89054",
+  "guest_name": "Leo Wilson",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 31,
+   "weekday_text": "Thu",
+   "time": "15:00",
+   "text": "Thu, 31 Dec 2026 (check-in from 15:00)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 3,
+   "weekday_text": "Sun",
+   "time": null,
+   "text": "Sun, 3 Jan 2027"
+  },
+  "nights": 3,
+  "nights_text": "3 nights",
+  "rooms": [
+   {
+    "text": "Kiri Machiya (Entire house)",
+    "guess": "R8",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 4,
+  "children": 2,
+  "infants": null,
+  "people_text": "4 adults, 2 children",
+  "breakfast": "no",
+  "plan": "Room only",
+  "amount": 68300,
+  "requests": null,
+  "concerns": []
+ },
+ "055_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250740"
+  ],
+  "booking_number_text": "TN-250740",
+  "guest_name": "中島 誠",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 6,
+   "weekday_text": "水",
+   "time": "15:00",
+   "text": "2027年1月6日（水）15:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 7,
+   "weekday_text": "木",
+   "time": "10:00",
+   "text": "2027年1月7日（木）10:00"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「暁」",
+    "guess": "R1",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人2名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 14000,
+  "requests": null,
+  "concerns": []
+ },
+ "056_yukemuri_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "ゆけむりネット",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "YK-7934"
+  ],
+  "booking_number_text": "YK-7934",
+  "guest_name": "橋本 和也",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 24,
+   "weekday_text": "水",
+   "time": "15:00",
+   "text": "2027年2月24日(水) 15:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 25,
+   "weekday_text": "木",
+   "time": null,
+   "text": "2027年2月25日(木)"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "しおⅠ",
+    "guess": "R5",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "yes",
+  "plan": "朝食付き",
+  "amount": 15000,
+  "requests": null,
+  "concerns": []
+ },
+ "057_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250179"
+  ],
+  "booking_number_text": "TN-250179",
+  "guest_name": "横山 陽子",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 31,
+   "weekday_text": "木",
+   "time": "15:00",
+   "text": "2026年12月31日（木）15:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 3,
+   "weekday_text": "日",
+   "time": "10:00",
+   "text": "2027年1月3日（日）10:00"
+  },
+  "nights": 3,
+  "nights_text": "3泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「蘭」",
+    "guess": "R7",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 5,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人5名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 70200,
+  "requests": null,
+  "concerns": []
+ },
+ "058_yukemuri_cancel.txt": {
+  "kind": "cancel",
+  "not_booking_type": null,
+  "site": "ゆけむりネット",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "YK-7934"
+  ],
+  "booking_number_text": "YK-7934",
+  "guest_name": "橋本 和也",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 24,
+   "weekday_text": "水",
+   "time": "15:00",
+   "text": "2027年2月24日(水) 15:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 25,
+   "weekday_text": "木",
+   "time": null,
+   "text": "2027年2月25日(木)"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "しおⅠ",
+    "guess": "R5",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "yes",
+  "plan": "朝食付き",
+  "amount": 15000,
+  "requests": null,
+  "concerns": []
+ },
+ "059_tabineko_change.txt": {
+  "kind": "change",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250136"
+  ],
+  "booking_number_text": "TN-250136",
+  "guest_name": "横山 麻衣",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 24,
+   "weekday_text": "木",
+   "time": "15:00",
+   "text": "2026年12月24日（木）15:00"
+  },
+  "checkout": {
+   "year": 2026,
+   "month": 12,
+   "day": 25,
+   "weekday_text": "金",
+   "time": "10:00",
+   "text": "2026年12月25日（金）10:00"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「暁」",
+    "guess": "R1",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 14000,
+  "requests": "駐車場を1台お願いします。",
+  "concerns": []
+ },
+ "060_staywagon_change.txt": {
+  "kind": "change",
+  "not_booking_type": null,
+  "site": "StayWagon",
+  "facility": "Mihon no Yado",
+  "booking_numbers": [
+   "SW-89085"
+  ],
+  "booking_number_text": "SW-89085",
+  "guest_name": "Lucas Taylor",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 21,
+   "weekday_text": "Thu",
+   "time": "15:00",
+   "text": "Thu, 21 Jan 2027 (check-in from 15:00)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 23,
+   "weekday_text": "Sat",
+   "time": null,
+   "text": "Sat, 23 Jan 2027"
+  },
+  "nights": 2,
+  "nights_text": "2 nights",
+  "rooms": [
+   {
+    "text": "Asagiri House (Entire house)",
+    "guess": "R2",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "1 adult",
+  "breakfast": "no",
+  "plan": "Room only",
+  "amount": 26000,
+  "requests": null,
+  "concerns": []
+ },
+ "061_tabineko_review.txt": {
+  "kind": "not_booking",
+  "not_booking_type": "口コミ",
+  "site": "たびねこ予約",
+  "facility": null,
+  "booking_numbers": [
+   "TN-240761"
+  ],
+  "booking_number_text": null,
+  "guest_name": null,
+  "checkin": {
+   "year": null,
+   "month": null,
+   "day": null,
+   "weekday_text": null,
+   "time": null,
+   "text": null
+  },
+  "checkout": {
+   "year": null,
+   "month": null,
+   "day": null,
+   "weekday_text": null,
+   "time": null,
+   "text": null
+  },
+  "nights": null,
+  "nights_text": null,
+  "rooms": [],
+  "adults": null,
+  "children": null,
+  "infants": null,
+  "people_text": null,
+  "breakfast": "unknown",
+  "plan": null,
+  "amount": null,
+  "requests": null,
+  "concerns": []
+ },
+ "062_yukemuri_cancel.txt": {
+  "kind": "cancel",
+  "not_booking_type": null,
+  "site": "ゆけむりネット",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "YK-7915"
+  ],
+  "booking_number_text": "YK-7915",
+  "guest_name": "浜田 美穂",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 26,
+   "weekday_text": "土",
+   "time": "17:00",
+   "text": "2026年12月26日(土) 17:00"
+  },
+  "checkout": {
+   "year": 2026,
+   "month": 12,
+   "day": 29,
+   "weekday_text": "火",
+   "time": null,
+   "text": "2026年12月29日(火)"
+  },
+  "nights": 3,
+  "nights_text": "3泊",
+  "rooms": [
+   {
+    "text": "雫",
+    "guess": "R4",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "no",
+  "plan": "食事なし",
+  "amount": 36000,
+  "requests": null,
+  "concerns": []
+ },
+ "063_soramame_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56407"
+  ],
+  "booking_number_text": "SM-56407",
+  "guest_name": "渡部 隆之",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 27,
+   "weekday_text": "日",
+   "time": "19:00",
+   "text": "2026/12/27(日)〜2026/12/31(木)"
+  },
+  "checkout": {
+   "year": 2026,
+   "month": 12,
+   "day": 31,
+   "weekday_text": "木",
+   "time": null,
+   "text": "2026/12/27(日)〜2026/12/31(木)"
+  },
+  "nights": 4,
+  "nights_text": "4泊",
+  "rooms": [
+   {
+    "text": "Akatsuki House",
+    "guess": "R1",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 1,
+  "infants": null,
+  "people_text": "大人2名・子ども1名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 56000,
+  "requests": null,
+  "concerns": []
+ },
+ "064_soramame_new_dup.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56407"
+  ],
+  "booking_number_text": "SM-56407",
+  "guest_name": "渡部 隆之",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 27,
+   "weekday_text": "日",
+   "time": "19:00",
+   "text": "2026/12/27(日)〜2026/12/31(木)"
+  },
+  "checkout": {
+   "year": 2026,
+   "month": 12,
+   "day": 31,
+   "weekday_text": "木",
+   "time": null,
+   "text": "2026/12/27(日)〜2026/12/31(木)"
+  },
+  "nights": 4,
+  "nights_text": "4泊",
+  "rooms": [
+   {
+    "text": "Akatsuki House",
+    "guess": "R1",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 1,
+  "infants": null,
+  "people_text": "大人2名・子ども1名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 56000,
+  "requests": null,
+  "concerns": []
+ },
+ "065_tabineko_cancel.txt": {
+  "kind": "cancel",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250164"
+  ],
+  "booking_number_text": "TN-250164",
+  "guest_name": "平野 大樹",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 29,
+   "weekday_text": "火",
+   "time": "15:00",
+   "text": "2026年12月29日（火）15:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 1,
+   "weekday_text": "金",
+   "time": "10:00",
+   "text": "2027年1月1日（金）10:00"
+  },
+  "nights": 3,
+  "nights_text": "3泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「雫」",
+    "guess": "R4",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 36000,
+  "requests": null,
+  "concerns": []
+ },
+ "066_soramame_cancel.txt": {
+  "kind": "cancel",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56503"
+  ],
+  "booking_number_text": "SM-56503",
+  "guest_name": "前川 亮",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 21,
+   "weekday_text": "月",
+   "time": "19:00",
+   "text": "2026/12/21(月)〜2026/12/22(火)"
+  },
+  "checkout": {
+   "year": 2026,
+   "month": 12,
+   "day": 22,
+   "weekday_text": "火",
+   "time": null,
+   "text": "2026/12/21(月)〜2026/12/22(火)"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "Akatsuki House",
+    "guess": "R1",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 4,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人4名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 18200,
+  "requests": null,
+  "concerns": []
+ },
+ "067_nekonote_cancel.txt": {
+  "kind": "cancel",
+  "not_booking_type": null,
+  "site": "ねこのて予約エンジン",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "KM-10569"
+  ],
+  "booking_number_text": "KM-10569",
+  "guest_name": "松井 恵子",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 30,
+   "weekday_text": "水",
+   "time": "15:30",
+   "text": "2026年12月30日（水）〜1月2日（土）"
+  },
+  "checkout": {
+   "year": null,
+   "month": 1,
+   "day": 2,
+   "weekday_text": "土",
+   "time": null,
+   "text": "2026年12月30日（水）〜1月2日（土）"
+  },
+  "nights": 3,
+  "nights_text": "3泊",
+  "rooms": [
+   {
+    "text": "しおⅡ（一棟貸し・3名様まで）",
+    "guess": "R6",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 45000,
+  "requests": null,
+  "concerns": []
+ },
+ "068_staywagon_cancel.txt": {
+  "kind": "cancel",
+  "not_booking_type": null,
+  "site": "StayWagon",
+  "facility": "Mihon no Yado",
+  "booking_numbers": [
+   "SW-89085"
+  ],
+  "booking_number_text": "SW-89085",
+  "guest_name": "Lucas Taylor",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 21,
+   "weekday_text": "Thu",
+   "time": "15:00",
+   "text": "Thu, 21 Jan 2027 (check-in from 15:00)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 23,
+   "weekday_text": "Sat",
+   "time": null,
+   "text": "Sat, 23 Jan 2027"
+  },
+  "nights": 2,
+  "nights_text": "2 nights",
+  "rooms": [
+   {
+    "text": "Asagiri House (Entire house)",
+    "guess": "R2",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "1 adult",
+  "breakfast": "no",
+  "plan": "Room only",
+  "amount": 26000,
+  "requests": null,
+  "concerns": []
+ },
+ "069_soramame_cancel.txt": {
+  "kind": "cancel",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56156"
+  ],
+  "booking_number_text": "SM-56156",
+  "guest_name": "山内 友美",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 2,
+   "weekday_text": "火",
+   "time": "17:00",
+   "text": "2027/02/02(火)〜2027/02/04(木)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 4,
+   "weekday_text": "木",
+   "time": null,
+   "text": "2027/02/02(火)〜2027/02/04(木)"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "Wakakusa Villa",
+    "guess": "R3",
+    "adults": 2,
+    "children": 0
+   },
+   {
+    "text": "Ran House",
+    "guess": "R7",
+    "adults": 2,
+    "children": 1
+   }
+  ],
+  "adults": 4,
+  "children": 1,
+  "infants": null,
+  "people_text": "合計 大人4名・子ども1名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 68000,
+  "requests": null,
+  "concerns": []
+ },
+ "070_nekonote_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "ねこのて予約エンジン",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "KM-10678"
+  ],
+  "booking_number_text": "KM-10678",
+  "guest_name": "川口 由香",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 17,
+   "weekday_text": "日",
+   "time": "18:00",
+   "text": "2027年1月17日（日）〜1月18日（月）"
+  },
+  "checkout": {
+   "year": null,
+   "month": 1,
+   "day": 18,
+   "weekday_text": "月",
+   "time": null,
+   "text": "2027年1月17日（日）〜1月18日（月）"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "若草（一棟貸し・5名様まで）",
+    "guess": "R3",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 1,
+  "infants": null,
+  "people_text": "大人2名・子ども1名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 16000,
+  "requests": null,
+  "concerns": []
+ },
+ "071_soramame_change.txt": {
+  "kind": "change",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56551"
+  ],
+  "booking_number_text": "SM-56551",
+  "guest_name": "山内 理恵",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 12,
+   "weekday_text": "火",
+   "time": null,
+   "text": "2027/01/12(火)〜2027/01/15(金)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 15,
+   "weekday_text": "金",
+   "time": null,
+   "text": "2027/01/12(火)〜2027/01/15(金)"
+  },
+  "nights": 3,
+  "nights_text": "3泊",
+  "rooms": [
+   {
+    "text": "Kiri Machiya",
+    "guess": "R8",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 3,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人3名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 68300,
+  "requests": null,
+  "concerns": []
+ },
+ "072_soramame_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56551"
+  ],
+  "booking_number_text": "SM-56551",
+  "guest_name": "山内 理恵",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 11,
+   "weekday_text": "月",
+   "time": null,
+   "text": "2027/01/11(月)〜2027/01/14(木)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 14,
+   "weekday_text": "木",
+   "time": null,
+   "text": "2027/01/11(月)〜2027/01/14(木)"
+  },
+  "nights": 3,
+  "nights_text": "3泊",
+  "rooms": [
+   {
+    "text": "Kiri Machiya",
+    "guess": "R8",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 3,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人3名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 68300,
+  "requests": null,
+  "concerns": []
+ },
+ "073_soramame_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56074"
+  ],
+  "booking_number_text": "SM-56074",
+  "guest_name": "野口 真由美",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 2,
+   "weekday_text": "土",
+   "time": "17:00",
+   "text": "2027/01/02(土)〜2027/01/04(月)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 4,
+   "weekday_text": "月",
+   "time": null,
+   "text": "2027/01/02(土)〜2027/01/04(月)"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "Shio II Cottage",
+    "guess": "R6",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 3,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人3名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 39000,
+  "requests": null,
+  "concerns": []
+ },
+ "074_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250680"
+  ],
+  "booking_number_text": "TN-250680",
+  "guest_name": "山内 浩二",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 18,
+   "weekday_text": "月",
+   "time": "15:00",
+   "text": "2027年1月18日（月）15:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 19,
+   "weekday_text": "火",
+   "time": "10:00",
+   "text": "2027年1月19日（火）10:00"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「桐」",
+    "guess": "R8",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人2名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 20100,
+  "requests": null,
+  "concerns": []
+ },
+ "075_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250436"
+  ],
+  "booking_number_text": "TN-250436",
+  "guest_name": "北村 拓也",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 21,
+   "weekday_text": "日",
+   "time": "15:00",
+   "text": "2027年2月21日（日）15:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 23,
+   "weekday_text": "火",
+   "time": "10:00",
+   "text": "2027年2月23日（火）10:00"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「しおⅡ」",
+    "guess": "R6",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 3,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人3名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 39000,
+  "requests": null,
+  "concerns": []
+ },
+ "076_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250204"
+  ],
+  "booking_number_text": "TN-250204",
+  "guest_name": "中島 陽子",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 31,
+   "weekday_text": "木",
+   "time": "15:00",
+   "text": "2026年12月31日（木）15:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 3,
+   "weekday_text": "日",
+   "time": "10:00",
+   "text": "2027年1月3日（日）10:00"
+  },
+  "nights": 3,
+  "nights_text": "3泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「ひなた」",
+    "guess": "R9",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 3,
+  "children": 4,
+  "infants": null,
+  "people_text": "大人3名・子ども4名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 78000,
+  "requests": null,
+  "concerns": []
+ },
+ "077_nekonote_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "ねこのて予約エンジン",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "KM-10854"
+  ],
+  "booking_number_text": "KM-10854",
+  "guest_name": "横山 千尋",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 12,
+   "weekday_text": "金",
+   "time": "16:00",
+   "text": "2027年2月12日（金）〜2月14日（日）"
+  },
+  "checkout": {
+   "year": null,
+   "month": 2,
+   "day": 14,
+   "weekday_text": "日",
+   "time": null,
+   "text": "2027年2月12日（金）〜2月14日（日）"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "若草（一棟貸し・5名様まで）",
+    "guess": "R3",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 4,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人4名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 41600,
+  "requests": null,
+  "concerns": []
+ },
+ "078_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250716"
+  ],
+  "booking_number_text": "TN-250716",
+  "guest_name": "石井 恵子",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 28,
+   "weekday_text": "月",
+   "time": "18:00",
+   "text": "2026年12月28日（月）18:00"
+  },
+  "checkout": {
+   "year": 2026,
+   "month": 12,
+   "day": 29,
+   "weekday_text": "火",
+   "time": "10:00",
+   "text": "2026年12月29日（火）10:00"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「暁」",
+    "guess": "R1",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人2名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 14000,
+  "requests": null,
+  "concerns": []
+ },
+ "079_staywagon_cancel.txt": {
+  "kind": "cancel",
+  "not_booking_type": null,
+  "site": "StayWagon",
+  "facility": "Mihon no Yado",
+  "booking_numbers": [
+   "SW-89054"
+  ],
+  "booking_number_text": "SW-89054",
+  "guest_name": "Leo Wilson",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 31,
+   "weekday_text": "Thu",
+   "time": "15:00",
+   "text": "Thu, 31 Dec 2026 (check-in from 15:00)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 3,
+   "weekday_text": "Sun",
+   "time": null,
+   "text": "Sun, 3 Jan 2027"
+  },
+  "nights": 3,
+  "nights_text": "3 nights",
+  "rooms": [
+   {
+    "text": "Kiri Machiya (Entire house)",
+    "guess": "R8",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 4,
+  "children": 2,
+  "infants": null,
+  "people_text": "4 adults, 2 children",
+  "breakfast": "no",
+  "plan": "Room only",
+  "amount": 68300,
+  "requests": null,
+  "concerns": []
+ },
+ "080_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250145"
+  ],
+  "booking_number_text": "TN-250145",
+  "guest_name": "島田 直樹",
+  "checkin": {
+   "year": 2026,
+   "month": 12,
+   "day": 29,
+   "weekday_text": "火",
+   "time": "15:00",
+   "text": "2026年12月29日（火）15:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 1,
+   "weekday_text": "金",
+   "time": "10:00",
+   "text": "2027年1月1日（金）10:00"
+  },
+  "nights": 3,
+  "nights_text": "3泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「若草」",
+    "guess": "R3",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人2名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 48000,
+  "requests": null,
+  "concerns": []
+ },
+ "081_soramame_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56164"
+  ],
+  "booking_number_text": "SM-56164",
+  "guest_name": "堀 拓也",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 10,
+   "weekday_text": "日",
+   "time": "15:00",
+   "text": "2027/01/10(日)〜2027/01/13(水)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 13,
+   "weekday_text": "水",
+   "time": null,
+   "text": "2027/01/10(日)〜2027/01/13(水)"
+  },
+  "nights": 3,
+  "nights_text": "3泊",
+  "rooms": [
+   {
+    "text": "Shizuku House",
+    "guess": "R4",
+    "adults": 1,
+    "children": 0
+   },
+   {
+    "text": "Hinata House",
+    "guess": "R9",
+    "adults": 6,
+    "children": 0
+   }
+  ],
+  "adults": 7,
+  "children": 0,
+  "infants": null,
+  "people_text": "合計 大人7名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 114000,
+  "requests": null,
+  "concerns": []
+ },
+ "082_nekonote_cancel.txt": {
+  "kind": "cancel",
+  "not_booking_type": null,
+  "site": "ねこのて予約エンジン",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "KM-10650"
+  ],
+  "booking_number_text": "KM-10650",
+  "guest_name": "片山 早紀",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 15,
+   "weekday_text": "金",
+   "time": "16:00",
+   "text": "2027年1月15日（金）〜1月17日（日）"
+  },
+  "checkout": {
+   "year": null,
+   "month": 1,
+   "day": 17,
+   "weekday_text": "日",
+   "time": null,
+   "text": "2027年1月15日（金）〜1月17日（日）"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "しおⅠ（一棟貸し・3名様まで）",
+    "guess": "R5",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 3,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人3名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 39000,
+  "requests": null,
+  "concerns": []
+ },
+ "083_soramame_change.txt": {
+  "kind": "change",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56074"
+  ],
+  "booking_number_text": "SM-56074",
+  "guest_name": "野口 真由美",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 5,
+   "weekday_text": "火",
+   "time": "17:00",
+   "text": "2027/01/05(火)〜2027/01/08(金)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 8,
+   "weekday_text": "金",
+   "time": null,
+   "text": "2027/01/05(火)〜2027/01/08(金)"
+  },
+  "nights": 3,
+  "nights_text": "3泊",
+  "rooms": [
+   {
+    "text": "Shio II Cottage",
+    "guess": "R6",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 3,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人3名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 39000,
+  "requests": null,
+  "concerns": []
+ },
+ "084_tabineko_review.txt": {
+  "kind": "not_booking",
+  "not_booking_type": "口コミ",
+  "site": "たびねこ予約",
+  "facility": null,
+  "booking_numbers": [
+   "TN-240397"
+  ],
+  "booking_number_text": null,
+  "guest_name": null,
+  "checkin": {
+   "year": null,
+   "month": null,
+   "day": null,
+   "weekday_text": null,
+   "time": null,
+   "text": null
+  },
+  "checkout": {
+   "year": null,
+   "month": null,
+   "day": null,
+   "weekday_text": null,
+   "time": null,
+   "text": null
+  },
+  "nights": null,
+  "nights_text": null,
+  "rooms": [],
+  "adults": null,
+  "children": null,
+  "infants": null,
+  "people_text": null,
+  "breakfast": "unknown",
+  "plan": null,
+  "amount": null,
+  "requests": null,
+  "concerns": []
+ },
+ "085_nekonote_en_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "Nekonote Booking Engine",
+  "facility": "Mihon no Yado",
+  "booking_numbers": [
+   "KM-10844"
+  ],
+  "booking_number_text": "KM-10844",
+  "guest_name": "Emma Kim",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 12,
+   "weekday_text": "Fri",
+   "time": "18:00",
+   "text": "12 Feb 2027 (Fri)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 14,
+   "weekday_text": "Sun",
+   "time": null,
+   "text": "14 Feb 2027 (Sun)"
+  },
+  "nights": 2,
+  "nights_text": "Nights: 2",
+  "rooms": [
+   {
+    "text": "Ran House (Entire house)",
+    "guess": "R7",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "Adults: 1",
+  "breakfast": "no",
+  "plan": "Room only",
+  "amount": 36000,
+  "requests": null,
+  "concerns": []
+ },
+ "086_form_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "見本の宿 公式 予約フォーム",
+  "facility": "見本の宿",
+  "booking_numbers": [],
+  "booking_number_text": null,
+  "guest_name": "福田 誠",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 4,
+   "weekday_text": null,
+   "time": "19:00ごろ",
+   "text": "2027/01/04 〜 2027/01/08"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 8,
+   "weekday_text": null,
+   "time": null,
+   "text": "2027/01/04 〜 2027/01/08"
+  },
+  "nights": null,
+  "nights_text": null,
+  "rooms": [
+   {
+    "text": "ひなた",
+    "guess": "R9",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 4,
+  "infants": null,
+  "people_text": "大人2名・子ども4名",
+  "breakfast": "no",
+  "plan": null,
+  "amount": null,
+  "requests": null,
+  "concerns": []
+ },
+ "087_staywagon_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "StayWagon",
+  "facility": "Mihon no Yado",
+  "booking_numbers": [
+   "SW-89355"
+  ],
+  "booking_number_text": "SW-89355",
+  "guest_name": "Felix Silva",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 28,
+   "weekday_text": "Sun",
+   "time": "15:00",
+   "text": "Sun, 28 Feb 2027 (check-in from 15:00)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 3,
+   "day": 3,
+   "weekday_text": "Wed",
+   "time": null,
+   "text": "Wed, 3 Mar 2027"
+  },
+  "nights": 3,
+  "nights_text": "3 nights",
+  "rooms": [
+   {
+    "text": "Asagiri House (Entire house)",
+    "guess": "R2",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "2 adults",
+  "breakfast": "no",
+  "plan": "Room only",
+  "amount": 39000,
+  "requests": null,
+  "concerns": []
+ },
+ "088_tabineko_change.txt": {
+  "kind": "change",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250680"
+  ],
+  "booking_number_text": "TN-250680",
+  "guest_name": "山内 浩二",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 18,
+   "weekday_text": "月",
+   "time": "15:00",
+   "text": "2027年1月18日（月）15:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 19,
+   "weekday_text": "火",
+   "time": "10:00",
+   "text": "2027年1月19日（火）10:00"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「桐」",
+    "guess": "R8",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 3,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人3名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 20100,
+  "requests": null,
+  "concerns": []
+ },
+ "089_nekonote_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "ねこのて予約エンジン",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "KM-10599"
+  ],
+  "booking_number_text": "KM-10599",
+  "guest_name": "Felix Novak",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 3,
+   "weekday_text": "日",
+   "time": "15:30",
+   "text": "2027年1月3日（日）〜1月5日（火）"
+  },
+  "checkout": {
+   "year": null,
+   "month": 1,
+   "day": 5,
+   "weekday_text": "火",
+   "time": null,
+   "text": "2027年1月3日（日）〜1月5日（火）"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "朝霧（一棟貸し・3名様まで）",
+    "guess": "R2",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 26000,
+  "requests": null,
+  "concerns": []
+ },
+ "090_staywagon_reminder.txt": {
+  "kind": "not_booking",
+  "not_booking_type": "リマインド",
+  "site": "StayWagon",
+  "facility": null,
+  "booking_numbers": [
+   "SW-89380"
+  ],
+  "booking_number_text": null,
+  "guest_name": null,
+  "checkin": {
+   "year": null,
+   "month": null,
+   "day": null,
+   "weekday_text": null,
+   "time": null,
+   "text": null
+  },
+  "checkout": {
+   "year": null,
+   "month": null,
+   "day": null,
+   "weekday_text": null,
+   "time": null,
+   "text": null
+  },
+  "nights": null,
+  "nights_text": null,
+  "rooms": [],
+  "adults": null,
+  "children": null,
+  "infants": null,
+  "people_text": null,
+  "breakfast": "unknown",
+  "plan": null,
+  "amount": null,
+  "requests": null,
+  "concerns": []
+ },
+ "091_tabineko_review.txt": {
+  "kind": "not_booking",
+  "not_booking_type": "口コミ",
+  "site": "たびねこ予約",
+  "facility": null,
+  "booking_numbers": [
+   "TN-241509"
+  ],
+  "booking_number_text": null,
+  "guest_name": null,
+  "checkin": {
+   "year": null,
+   "month": null,
+   "day": null,
+   "weekday_text": null,
+   "time": null,
+   "text": null
+  },
+  "checkout": {
+   "year": null,
+   "month": null,
+   "day": null,
+   "weekday_text": null,
+   "time": null,
+   "text": null
+  },
+  "nights": null,
+  "nights_text": null,
+  "rooms": [],
+  "adults": null,
+  "children": null,
+  "infants": null,
+  "people_text": null,
+  "breakfast": "unknown",
+  "plan": null,
+  "amount": null,
+  "requests": null,
+  "concerns": []
+ },
+ "092_nekonote_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "ねこのて予約エンジン",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "KM-10628"
+  ],
+  "booking_number_text": "KM-10628",
+  "guest_name": "山内 翔",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 4,
+   "weekday_text": "月",
+   "time": "15:30",
+   "text": "2027年1月4日（月）〜1月5日（火）"
+  },
+  "checkout": {
+   "year": null,
+   "month": 1,
+   "day": 5,
+   "weekday_text": "火",
+   "time": null,
+   "text": "2027年1月4日（月）〜1月5日（火）"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "しおⅡ（一棟貸し・3名様まで）",
+    "guess": "R6",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人2名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 15000,
+  "requests": "記念日の旅行です。",
+  "concerns": []
+ },
+ "093_nekonote_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "ねこのて予約エンジン",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "KM-10761"
+  ],
+  "booking_number_text": "KM-10761",
+  "guest_name": "若林 健一",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 15,
+   "weekday_text": "月",
+   "time": null,
+   "text": "2027年2月15日（月）〜2月16日（火）"
+  },
+  "checkout": {
+   "year": null,
+   "month": 2,
+   "day": 16,
+   "weekday_text": "火",
+   "time": null,
+   "text": "2027年2月15日（月）〜2月16日（火）"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "しおⅡ（一棟貸し・3名様まで）",
+    "guess": "R6",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 1,
+  "infants": null,
+  "people_text": "大人2名・子ども1名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 15000,
+  "requests": null,
+  "concerns": []
+ },
+ "094_nekonote_en_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "Nekonote Booking Engine",
+  "facility": "Mihon no Yado",
+  "booking_numbers": [
+   "KM-10851"
+  ],
+  "booking_number_text": "KM-10851",
+  "guest_name": "Felix Kim",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 16,
+   "weekday_text": "Tue",
+   "time": null,
+   "text": "16 Feb 2027 (Tue)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 18,
+   "weekday_text": "Thu",
+   "time": null,
+   "text": "18 Feb 2027 (Thu)"
+  },
+  "nights": 2,
+  "nights_text": "Nights: 2",
+  "rooms": [
+   {
+    "text": "Asagiri House (Entire house)",
+    "guess": "R2",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 3,
+  "children": 0,
+  "infants": null,
+  "people_text": "Adults: 3",
+  "breakfast": "no",
+  "plan": "Room only",
+  "amount": 33800,
+  "requests": null,
+  "concerns": []
+ },
+ "095_nekonote_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "ねこのて予約エンジン",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "KM-10804"
+  ],
+  "booking_number_text": "KM-10804",
+  "guest_name": "竹内 奈々",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 24,
+   "weekday_text": "水",
+   "time": null,
+   "text": "2027年2月24日（水）〜2月25日（木）"
+  },
+  "checkout": {
+   "year": null,
+   "month": 2,
+   "day": 25,
+   "weekday_text": "木",
+   "time": null,
+   "text": "2027年2月24日（水）〜2月25日（木）"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "暁（一棟貸し・4名様まで）",
+    "guess": "R1",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 14000,
+  "requests": null,
+  "concerns": []
+ },
+ "096_yukemuri_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "ゆけむりネット",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "YK-7947"
+  ],
+  "booking_number_text": "YK-7947",
+  "guest_name": "佐々木 康介",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 11,
+   "weekday_text": "木",
+   "time": null,
+   "text": "2027年2月11日(木)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 14,
+   "weekday_text": "日",
+   "time": null,
+   "text": "2027年2月14日(日)"
+  },
+  "nights": 3,
+  "nights_text": "3泊",
+  "rooms": [
+   {
+    "text": "暁",
+    "guess": "R1",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 4,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人4名",
+  "breakfast": "no",
+  "plan": "食事なし",
+  "amount": 54600,
+  "requests": null,
+  "concerns": []
+ },
+ "097_nekonote_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "ねこのて予約エンジン",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "KM-10646"
+  ],
+  "booking_number_text": "KM-10646",
+  "guest_name": "Emma Schmidt",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 1,
+   "weekday_text": "金",
+   "time": null,
+   "text": "2027年1月1日（金）〜1月2日（土）"
+  },
+  "checkout": {
+   "year": null,
+   "month": 1,
+   "day": 2,
+   "weekday_text": "土",
+   "time": null,
+   "text": "2027年1月1日（金）〜1月2日（土）"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "若草（一棟貸し・5名様まで）",
+    "guess": "R3",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 5,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人5名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 20800,
+  "requests": null,
+  "concerns": []
+ },
+ "098_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250267"
+  ],
+  "booking_number_text": "TN-250267",
+  "guest_name": "坂口 直樹",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 2,
+   "weekday_text": "土",
+   "time": "17:00",
+   "text": "2027年1月2日（土）17:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 3,
+   "weekday_text": "日",
+   "time": "10:00",
+   "text": "2027年1月3日（日）10:00"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「雫」",
+    "guess": "R4",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人2名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 12000,
+  "requests": "到着が遅くなるかもしれません。",
+  "concerns": []
+ },
+ "099_staywagon_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "StayWagon",
+  "facility": "Mihon no Yado",
+  "booking_numbers": [
+   "SW-89101"
+  ],
+  "booking_number_text": "SW-89101",
+  "guest_name": "Hannah Novak",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 30,
+   "weekday_text": "Sat",
+   "time": "15:30",
+   "text": "Sat, 30 Jan 2027 (check-in from 15:00)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 31,
+   "weekday_text": "Sun",
+   "time": null,
+   "text": "Sun, 31 Jan 2027"
+  },
+  "nights": 1,
+  "nights_text": "1 night",
+  "rooms": [
+   {
+    "text": "Hinata House (Entire house)",
+    "guess": "R9",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 1,
+  "infants": null,
+  "people_text": "2 adults, 1 child",
+  "breakfast": "yes",
+  "plan": "Breakfast included",
+  "amount": 20000,
+  "requests": "Arrival around 15:30",
+  "concerns": []
+ },
+ "100_nekonote_change.txt": {
+  "kind": "change",
+  "not_booking_type": null,
+  "site": "ねこのて予約エンジン",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "KM-10678"
+  ],
+  "booking_number_text": "KM-10678",
+  "guest_name": "川口 由香",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 10,
+   "weekday_text": "日",
+   "time": "18:00",
+   "text": "2027年1月10日（日）〜1月11日（月）"
+  },
+  "checkout": {
+   "year": null,
+   "month": 1,
+   "day": 11,
+   "weekday_text": "月",
+   "time": null,
+   "text": "2027年1月10日（日）〜1月11日（月）"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "若草（一棟貸し・5名様まで）",
+    "guess": "R3",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 1,
+  "infants": null,
+  "people_text": "大人2名・子ども1名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 16000,
+  "requests": null,
+  "concerns": []
+ },
+ "101_soramame_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56181"
+  ],
+  "booking_number_text": "SM-56181",
+  "guest_name": "大野 友美",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 17,
+   "weekday_text": "水",
+   "time": null,
+   "text": "2027/02/17(水)〜2027/02/20(土)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 20,
+   "weekday_text": "土",
+   "time": null,
+   "text": "2027/02/17(水)〜2027/02/20(土)"
+  },
+  "nights": 3,
+  "nights_text": "3泊",
+  "rooms": [
+   {
+    "text": "Wakakusa Villa",
+    "guess": "R3",
+    "adults": 2,
+    "children": 2
+   },
+   {
+    "text": "Shizuku House",
+    "guess": "R4",
+    "adults": 2,
+    "children": 0
+   }
+  ],
+  "adults": 4,
+  "children": 2,
+  "infants": null,
+  "people_text": "合計 大人4名・子ども2名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 84000,
+  "requests": "記念日の旅行です。",
+  "concerns": []
+ },
+ "102_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250388"
+  ],
+  "booking_number_text": "TN-250388",
+  "guest_name": "安田 陽子",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 9,
+   "weekday_text": "土",
+   "time": "15:00",
+   "text": "2027年1月9日（土）15:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 11,
+   "weekday_text": "月",
+   "time": "10:00",
+   "text": "2027年1月11日（月）10:00"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「桐」",
+    "guess": "R8",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人2名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 35000,
+  "requests": null,
+  "concerns": []
+ },
+ "103_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250774"
+  ],
+  "booking_number_text": "TN-250774",
+  "guest_name": "Felix Garcia",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 16,
+   "weekday_text": "土",
+   "time": "15:00",
+   "text": "2027年1月16日（土）15:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 17,
+   "weekday_text": "日",
+   "time": "10:00",
+   "text": "2027年1月17日（日）10:00"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「雫」",
+    "guess": "R4",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 3,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人3名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 15600,
+  "requests": null,
+  "concerns": []
+ },
+ "104_staywagon_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "StayWagon",
+  "facility": "Mihon no Yado",
+  "booking_numbers": [
+   "SW-89359"
+  ],
+  "booking_number_text": "SW-89359",
+  "guest_name": "Ethan Martin",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 16,
+   "weekday_text": "Tue",
+   "time": "15:00",
+   "text": "Tue, 16 Feb 2027 (check-in from 15:00)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 17,
+   "weekday_text": "Wed",
+   "time": null,
+   "text": "Wed, 17 Feb 2027"
+  },
+  "nights": 1,
+  "nights_text": "1 night",
+  "rooms": [
+   {
+    "text": "Asagiri House (Entire house)",
+    "guess": "R2",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "2 adults",
+  "breakfast": "yes",
+  "plan": "Breakfast included",
+  "amount": 13000,
+  "requests": null,
+  "concerns": []
+ },
+ "105_nekonote_change.txt": {
+  "kind": "change",
+  "not_booking_type": null,
+  "site": "ねこのて予約エンジン",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "KM-10854"
+  ],
+  "booking_number_text": "KM-10854",
+  "guest_name": "横山 千尋",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 11,
+   "weekday_text": "木",
+   "time": "16:00",
+   "text": "2027年2月11日（木）〜2月14日（日）"
+  },
+  "checkout": {
+   "year": null,
+   "month": 2,
+   "day": 14,
+   "weekday_text": "日",
+   "time": null,
+   "text": "2027年2月11日（木）〜2月14日（日）"
+  },
+  "nights": 3,
+  "nights_text": "3泊",
+  "rooms": [
+   {
+    "text": "若草（一棟貸し・5名様まで）",
+    "guess": "R3",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 4,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人4名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 41600,
+  "requests": null,
+  "concerns": []
+ },
+ "106_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250702"
+  ],
+  "booking_number_text": "TN-250702",
+  "guest_name": "石井 康介",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 11,
+   "weekday_text": "木",
+   "time": "15:00",
+   "text": "2027年2月11日（木）15:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 13,
+   "weekday_text": "土",
+   "time": "10:00",
+   "text": "2027年2月13日（土）10:00"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「しおⅡ」",
+    "guess": "R6",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人2名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 30000,
+  "requests": null,
+  "concerns": []
+ },
+ "107_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250663"
+  ],
+  "booking_number_text": "TN-250663",
+  "guest_name": "高田 早紀",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 10,
+   "weekday_text": "日",
+   "time": "15:30",
+   "text": "2027年1月10日（日）15:30"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 12,
+   "weekday_text": "火",
+   "time": "10:00",
+   "text": "2027年1月12日（火）10:00"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「しおⅡ」",
+    "guess": "R6",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人2名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 30000,
+  "requests": "駐車場を1台お願いします。",
+  "concerns": []
+ },
+ "108_soramame_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56472"
+  ],
+  "booking_number_text": "SM-56472",
+  "guest_name": "平野 隆之",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 12,
+   "weekday_text": "金",
+   "time": "15:00",
+   "text": "2027/02/12(金)〜2027/02/14(日)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 14,
+   "weekday_text": "日",
+   "time": null,
+   "text": "2027/02/12(金)〜2027/02/14(日)"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "Shio II Cottage",
+    "guess": "R6",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人2名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 30000,
+  "requests": null,
+  "concerns": []
+ },
+ "109_nekonote_cancel.txt": {
+  "kind": "cancel",
+  "not_booking_type": null,
+  "site": "ねこのて予約エンジン",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "KM-10804"
+  ],
+  "booking_number_text": "KM-10804",
+  "guest_name": "竹内 奈々",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 24,
+   "weekday_text": "水",
+   "time": null,
+   "text": "2027年2月24日（水）〜2月25日（木）"
+  },
+  "checkout": {
+   "year": null,
+   "month": 2,
+   "day": 25,
+   "weekday_text": "木",
+   "time": null,
+   "text": "2027年2月24日（水）〜2月25日（木）"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "暁（一棟貸し・4名様まで）",
+    "guess": "R1",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 14000,
+  "requests": null,
+  "concerns": []
+ },
+ "110_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250585"
+  ],
+  "booking_number_text": "TN-250585",
+  "guest_name": "吉川 淳",
+  "checkin": {
+   "year": 2027,
+   "month": 3,
+   "day": 10,
+   "weekday_text": "水",
+   "time": "19:00",
+   "text": "2027年3月10日（水）19:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 3,
+   "day": 12,
+   "weekday_text": "金",
+   "time": "10:00",
+   "text": "2027年3月12日（金）10:00"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「若草」",
+    "guess": "R3",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 5,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人5名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 41600,
+  "requests": null,
+  "concerns": []
+ },
+ "111_soramame_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56231"
+  ],
+  "booking_number_text": "SM-56231",
+  "guest_name": "片山 陽子",
+  "checkin": {
+   "year": 2027,
+   "month": 3,
+   "day": 12,
+   "weekday_text": "金",
+   "time": "17:00",
+   "text": "2027/03/12(金)〜2027/03/13(土)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 3,
+   "day": 13,
+   "weekday_text": "土",
+   "time": null,
+   "text": "2027/03/12(金)〜2027/03/13(土)"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "Asagiri House",
+    "guess": "R2",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 13000,
+  "requests": "ベビーベッドがあれば助かります。",
+  "concerns": []
+ },
+ "112_yukemuri_invoice.txt": {
+  "kind": "not_booking",
+  "not_booking_type": "お知らせ",
+  "site": "ゆけむりネット",
+  "facility": null,
+  "booking_numbers": [],
+  "booking_number_text": null,
+  "guest_name": null,
+  "checkin": {
+   "year": null,
+   "month": null,
+   "day": null,
+   "weekday_text": null,
+   "time": null,
+   "text": null
+  },
+  "checkout": {
+   "year": null,
+   "month": null,
+   "day": null,
+   "weekday_text": null,
+   "time": null,
+   "text": null
+  },
+  "nights": null,
+  "nights_text": null,
+  "rooms": [],
+  "adults": null,
+  "children": null,
+  "infants": null,
+  "people_text": null,
+  "breakfast": "unknown",
+  "plan": null,
+  "amount": null,
+  "requests": null,
+  "concerns": []
+ },
+ "113_staywagon_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "StayWagon",
+  "facility": "Mihon no Yado",
+  "booking_numbers": [
+   "SW-89255"
+  ],
+  "booking_number_text": "SW-89255",
+  "guest_name": "Leo Kim",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 13,
+   "weekday_text": "Sat",
+   "time": "15:00",
+   "text": "Sat, 13 Feb 2027 (check-in from 15:00)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 15,
+   "weekday_text": "Mon",
+   "time": null,
+   "text": "Mon, 15 Feb 2027"
+  },
+  "nights": 2,
+  "nights_text": "2 nights",
+  "rooms": [
+   {
+    "text": "Kiri Machiya (Entire house)",
+    "guess": "R8",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 1,
+  "infants": null,
+  "people_text": "2 adults, 1 child",
+  "breakfast": "no",
+  "plan": "Room only",
+  "amount": 35000,
+  "requests": "Arrival around 15:00",
+  "concerns": []
+ },
+ "114_tabineko_change.txt": {
+  "kind": "change",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250585"
+  ],
+  "booking_number_text": "TN-250585",
+  "guest_name": "吉川 淳",
+  "checkin": {
+   "year": 2027,
+   "month": 3,
+   "day": 24,
+   "weekday_text": "水",
+   "time": "19:00",
+   "text": "2027年3月24日（水）19:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 3,
+   "day": 25,
+   "weekday_text": "木",
+   "time": "10:00",
+   "text": "2027年3月25日（木）10:00"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「若草」",
+    "guess": "R3",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 5,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人5名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 41600,
+  "requests": null,
+  "concerns": []
+ },
+ "115_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250794"
+  ],
+  "booking_number_text": "TN-250794",
+  "guest_name": "竹内 大樹",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 31,
+   "weekday_text": "日",
+   "time": "17:00",
+   "text": "2027年1月31日（日）17:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 1,
+   "weekday_text": "月",
+   "time": "10:00",
+   "text": "2027年2月1日（月）10:00"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「朝霧」",
+    "guess": "R2",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 4,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人4名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 16900,
+  "requests": "ベビーベッドがあれば助かります。",
+  "concerns": []
+ },
+ "116_soramame_notice.txt": {
+  "kind": "not_booking",
+  "not_booking_type": "お知らせ",
+  "site": "そらまめトラベル",
+  "facility": null,
+  "booking_numbers": [],
+  "booking_number_text": null,
+  "guest_name": null,
+  "checkin": {
+   "year": null,
+   "month": null,
+   "day": null,
+   "weekday_text": null,
+   "time": null,
+   "text": null
+  },
+  "checkout": {
+   "year": null,
+   "month": null,
+   "day": null,
+   "weekday_text": null,
+   "time": null,
+   "text": null
+  },
+  "nights": null,
+  "nights_text": null,
+  "rooms": [],
+  "adults": null,
+  "children": null,
+  "infants": null,
+  "people_text": null,
+  "breakfast": "unknown",
+  "plan": null,
+  "amount": null,
+  "requests": null,
+  "concerns": []
+ },
+ "117_tabineko_cancel.txt": {
+  "kind": "cancel",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250388"
+  ],
+  "booking_number_text": "TN-250388",
+  "guest_name": "安田 陽子",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 9,
+   "weekday_text": "土",
+   "time": "15:00",
+   "text": "2027年1月9日（土）15:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 11,
+   "weekday_text": "月",
+   "time": "10:00",
+   "text": "2027年1月11日（月）10:00"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「桐」",
+    "guess": "R8",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人2名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 35000,
+  "requests": null,
+  "concerns": []
+ },
+ "118_staywagon_change.txt": {
+  "kind": "change",
+  "not_booking_type": null,
+  "site": "StayWagon",
+  "facility": "Mihon no Yado",
+  "booking_numbers": [
+   "SW-87001"
+  ],
+  "booking_number_text": "SW-87001",
+  "guest_name": "Grace Martin",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 25,
+   "weekday_text": "Mon",
+   "time": "15:30",
+   "text": "Mon, 25 Jan 2027 (check-in from 15:00)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 26,
+   "weekday_text": "Tue",
+   "time": null,
+   "text": "Tue, 26 Jan 2027"
+  },
+  "nights": 1,
+  "nights_text": "1 night",
+  "rooms": [
+   {
+    "text": "Kiri Machiya (Entire house)",
+    "guess": "R8",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "1 adult",
+  "breakfast": "yes",
+  "plan": "Breakfast included",
+  "amount": 17500,
+  "requests": "Arrival around 15:30",
+  "concerns": []
+ },
+ "119_soramame_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56460"
+  ],
+  "booking_number_text": "SM-56460",
+  "guest_name": "前川 恵子",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 9,
+   "weekday_text": "土",
+   "time": null,
+   "text": "2027/01/09(土)〜2027/01/14(木)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 14,
+   "weekday_text": "木",
+   "time": null,
+   "text": "2027/01/09(土)〜2027/01/14(木)"
+  },
+  "nights": 5,
+  "nights_text": "5泊",
+  "rooms": [
+   {
+    "text": "Akatsuki House",
+    "guess": "R1",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 2,
+  "infants": null,
+  "people_text": "大人2名・子ども2名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 70000,
+  "requests": "ベビーベッドがあれば助かります。",
+  "concerns": []
+ },
+ "120_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250294"
+  ],
+  "booking_number_text": "TN-250294",
+  "guest_name": "Olivia Silva",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 30,
+   "weekday_text": "土",
+   "time": "18:00",
+   "text": "2027年1月30日（土）18:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 31,
+   "weekday_text": "日",
+   "time": "10:00",
+   "text": "2027年1月31日（日）10:00"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「朝霧」",
+    "guess": "R2",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 13000,
+  "requests": null,
+  "concerns": []
+ },
+ "121_soramame_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56427"
+  ],
+  "booking_number_text": "SM-56427",
+  "guest_name": "大野 早紀",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 11,
+   "weekday_text": "月",
+   "time": null,
+   "text": "2027/01/11(月)〜2027/01/12(火)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 12,
+   "weekday_text": "火",
+   "time": null,
+   "text": "2027/01/11(月)〜2027/01/12(火)"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "Shio I Cottage",
+    "guess": "R5",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 3,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人3名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 19500,
+  "requests": "駐車場を1台お願いします。",
+  "concerns": []
+ },
+ "122_soramame_change.txt": {
+  "kind": "change",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56231"
+  ],
+  "booking_number_text": "SM-56231",
+  "guest_name": "片山 陽子",
+  "checkin": {
+   "year": 2027,
+   "month": 3,
+   "day": 10,
+   "weekday_text": "水",
+   "time": "17:00",
+   "text": "2027/03/10(水)〜2027/03/11(木)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 3,
+   "day": 11,
+   "weekday_text": "木",
+   "time": null,
+   "text": "2027/03/10(水)〜2027/03/11(木)"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "Asagiri House",
+    "guess": "R2",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 13000,
+  "requests": "ベビーベッドがあれば助かります。",
+  "concerns": []
+ },
+ "123_staywagon_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "StayWagon",
+  "facility": "Mihon no Yado",
+  "booking_numbers": [
+   "SW-89183"
+  ],
+  "booking_number_text": "SW-89183",
+  "guest_name": "Mateo Fischer",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 3,
+   "weekday_text": "Wed",
+   "time": "15:00",
+   "text": "Wed, 3 Feb 2027 (check-in from 15:00)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 9,
+   "weekday_text": "Tue",
+   "time": null,
+   "text": "Tue, 9 Feb 2027"
+  },
+  "nights": 6,
+  "nights_text": "6 nights",
+  "rooms": [
+   {
+    "text": "Shizuku House (Entire house)",
+    "guess": "R4",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "2 adults",
+  "breakfast": "no",
+  "plan": "Room only",
+  "amount": 72000,
+  "requests": null,
+  "concerns": []
+ },
+ "124_tabineko_cancel.txt": {
+  "kind": "cancel",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250294"
+  ],
+  "booking_number_text": "TN-250294",
+  "guest_name": "Olivia Silva",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 30,
+   "weekday_text": "土",
+   "time": "18:00",
+   "text": "2027年1月30日（土）18:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 31,
+   "weekday_text": "日",
+   "time": "10:00",
+   "text": "2027年1月31日（日）10:00"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「朝霧」",
+    "guess": "R2",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 13000,
+  "requests": null,
+  "concerns": []
+ },
+ "125_nekonote_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "ねこのて予約エンジン",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "KM-10732"
+  ],
+  "booking_number_text": "KM-10732",
+  "guest_name": "安田 康介",
+  "checkin": {
+   "year": 2027,
+   "month": 3,
+   "day": 18,
+   "weekday_text": "木",
+   "time": null,
+   "text": "2027年3月18日（木）〜3月19日（金）"
+  },
+  "checkout": {
+   "year": null,
+   "month": 3,
+   "day": 19,
+   "weekday_text": "金",
+   "time": null,
+   "text": "2027年3月18日（木）〜3月19日（金）"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "しおⅡ（一棟貸し・3名様まで）",
+    "guess": "R6",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 3,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人3名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 19500,
+  "requests": null,
+  "concerns": []
+ },
+ "126_nekonote_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "ねこのて予約エンジン",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "KM-10863"
+  ],
+  "booking_number_text": "KM-10863",
+  "guest_name": "Lucas Moreau",
+  "checkin": {
+   "year": 2027,
+   "month": 3,
+   "day": 14,
+   "weekday_text": "日",
+   "time": "15:00",
+   "text": "2027年3月14日（日）〜3月17日（水）"
+  },
+  "checkout": {
+   "year": null,
+   "month": 3,
+   "day": 17,
+   "weekday_text": "水",
+   "time": null,
+   "text": "2027年3月14日（日）〜3月17日（水）"
+  },
+  "nights": 3,
+  "nights_text": "3泊",
+  "rooms": [
+   {
+    "text": "若草（一棟貸し・5名様まで）",
+    "guess": "R3",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 5,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人5名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 62400,
+  "requests": null,
+  "concerns": []
+ },
+ "127_staywagon_change.txt": {
+  "kind": "change",
+  "not_booking_type": null,
+  "site": "StayWagon",
+  "facility": "Mihon no Yado",
+  "booking_numbers": [
+   "SW-89255"
+  ],
+  "booking_number_text": "SW-89255",
+  "guest_name": "Leo Kim",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 15,
+   "weekday_text": "Mon",
+   "time": "15:00",
+   "text": "Mon, 15 Feb 2027 (check-in from 15:00)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 17,
+   "weekday_text": "Wed",
+   "time": null,
+   "text": "Wed, 17 Feb 2027"
+  },
+  "nights": 2,
+  "nights_text": "2 nights",
+  "rooms": [
+   {
+    "text": "Kiri Machiya (Entire house)",
+    "guess": "R8",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 1,
+  "infants": null,
+  "people_text": "2 adults, 1 child",
+  "breakfast": "no",
+  "plan": "Room only",
+  "amount": 35000,
+  "requests": "Arrival around 15:00",
+  "concerns": []
+ },
+ "128_soramame_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56530"
+  ],
+  "booking_number_text": "SM-56530",
+  "guest_name": "Emma Martin",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 22,
+   "weekday_text": "金",
+   "time": "17:00",
+   "text": "2027/01/22(金)〜2027/01/25(月)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 25,
+   "weekday_text": "月",
+   "time": null,
+   "text": "2027/01/22(金)〜2027/01/25(月)"
+  },
+  "nights": 3,
+  "nights_text": "3泊",
+  "rooms": [
+   {
+    "text": "Hanare Suite",
+    "guess": "UNKNOWN",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人2名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 60000,
+  "requests": null,
+  "concerns": []
+ },
+ "129_nekonote_change.txt": {
+  "kind": "change",
+  "not_booking_type": null,
+  "site": "ねこのて予約エンジン",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "KM-10732"
+  ],
+  "booking_number_text": "KM-10732",
+  "guest_name": "安田 康介",
+  "checkin": {
+   "year": 2027,
+   "month": 4,
+   "day": 1,
+   "weekday_text": "木",
+   "time": null,
+   "text": "2027年4月1日（木）〜4月2日（金）"
+  },
+  "checkout": {
+   "year": null,
+   "month": 4,
+   "day": 2,
+   "weekday_text": "金",
+   "time": null,
+   "text": "2027年4月1日（木）〜4月2日（金）"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "しおⅡ（一棟貸し・3名様まで）",
+    "guess": "R6",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 3,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人3名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 19500,
+  "requests": null,
+  "concerns": []
+ },
+ "130_staywagon_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "StayWagon",
+  "facility": "Mihon no Yado",
+  "booking_numbers": [
+   "SW-89325"
+  ],
+  "booking_number_text": "SW-89325",
+  "guest_name": "Olivia Novak",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 29,
+   "weekday_text": "Fri",
+   "time": "15:00",
+   "text": "Fri, 29 Jan 2027 (check-in from 15:00)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 30,
+   "weekday_text": "Sat",
+   "time": null,
+   "text": "Sat, 30 Jan 2027"
+  },
+  "nights": 1,
+  "nights_text": "1 night",
+  "rooms": [
+   {
+    "text": "Wakakusa Villa (Entire house)",
+    "guess": "R3",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "1 adult",
+  "breakfast": "yes",
+  "plan": "Breakfast included",
+  "amount": 16000,
+  "requests": "Arrival around 15:00",
+  "concerns": []
+ },
+ "131_soramame_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56452"
+  ],
+  "booking_number_text": "SM-56452",
+  "guest_name": "平野 恵子",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 5,
+   "weekday_text": "金",
+   "time": null,
+   "text": "2027/02/05(金)〜2027/02/07(日)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 7,
+   "weekday_text": "日",
+   "time": null,
+   "text": "2027/02/05(金)〜2027/02/07(日)"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "Akatsuki House",
+    "guess": "R1",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 28000,
+  "requests": null,
+  "concerns": []
+ },
+ "132_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250522"
+  ],
+  "booking_number_text": "TN-250522",
+  "guest_name": "高田 彩",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 12,
+   "weekday_text": "金",
+   "time": "15:00",
+   "text": "2027年2月12日（金）15:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 14,
+   "weekday_text": "日",
+   "time": "10:00",
+   "text": "2027年2月14日（日）10:00"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「しおⅠ」",
+    "guess": "R5",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 1,
+  "infants": null,
+  "people_text": "大人2名・子ども1名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 30000,
+  "requests": null,
+  "concerns": []
+ },
+ "133_soramame_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56331"
+  ],
+  "booking_number_text": "SM-56331",
+  "guest_name": "前川 浩二",
+  "checkin": {
+   "year": 2027,
+   "month": 3,
+   "day": 18,
+   "weekday_text": "木",
+   "time": null,
+   "text": "2027/03/18(木)〜2027/03/20(土)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 3,
+   "day": 20,
+   "weekday_text": "土",
+   "time": null,
+   "text": "2027/03/18(木)〜2027/03/20(土)"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "Akatsuki House",
+    "guess": "R1",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 28000,
+  "requests": null,
+  "concerns": []
+ },
+ "134_staywagon_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "StayWagon",
+  "facility": "Mihon no Yado",
+  "booking_numbers": [
+   "SW-89291"
+  ],
+  "booking_number_text": "SW-89291",
+  "guest_name": "Liam Park",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 23,
+   "weekday_text": "Tue",
+   "time": "17:00",
+   "text": "Tue, 23 Feb 2027 (check-in from 15:00)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 25,
+   "weekday_text": "Thu",
+   "time": null,
+   "text": "Thu, 25 Feb 2027"
+  },
+  "nights": 2,
+  "nights_text": "2 nights",
+  "rooms": [
+   {
+    "text": "Shizuku House (Entire house)",
+    "guess": "R4",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "1 adult",
+  "breakfast": "no",
+  "plan": "Room only",
+  "amount": 24000,
+  "requests": "Arrival around 17:00",
+  "concerns": []
+ },
+ "135_staywagon_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "StayWagon",
+  "facility": "Mihon no Yado",
+  "booking_numbers": [
+   "SW-89200"
+  ],
+  "booking_number_text": "SW-89200",
+  "guest_name": "Mia Jensen",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 26,
+   "weekday_text": "Tue",
+   "time": "15:00",
+   "text": "Tue, 26 Jan 2027 (check-in from 15:00)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 31,
+   "weekday_text": "Sun",
+   "time": null,
+   "text": "Sun, 31 Jan 2027"
+  },
+  "nights": 5,
+  "nights_text": "5 nights",
+  "rooms": [
+   {
+    "text": "Kiri Machiya (Entire house)",
+    "guess": "R8",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 4,
+  "children": 0,
+  "infants": null,
+  "people_text": "4 adults",
+  "breakfast": "no",
+  "plan": "Room only",
+  "amount": 113800,
+  "requests": null,
+  "concerns": []
+ },
+ "136_staywagon_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "StayWagon",
+  "facility": "Mihon no Yado",
+  "booking_numbers": [
+   "SW-89146"
+  ],
+  "booking_number_text": "SW-89146",
+  "guest_name": "Mia Garcia",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 11,
+   "weekday_text": "Thu",
+   "time": "19:00",
+   "text": "Thu, 11 Feb 2027 (check-in from 15:00)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 12,
+   "weekday_text": "Fri",
+   "time": null,
+   "text": "Fri, 12 Feb 2027"
+  },
+  "nights": 1,
+  "nights_text": "1 night",
+  "rooms": [
+   {
+    "text": "Shizuku House (Entire house)",
+    "guess": "R4",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "1 adult",
+  "breakfast": "yes",
+  "plan": "Breakfast included",
+  "amount": 12000,
+  "requests": "Arrival around 19:00",
+  "concerns": []
+ },
+ "137_soramame_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56306"
+  ],
+  "booking_number_text": "SM-56306",
+  "guest_name": "竹内 蘭子",
+  "checkin": {
+   "year": 2027,
+   "month": 3,
+   "day": 16,
+   "weekday_text": "火",
+   "time": "18:00",
+   "text": "2027/03/16(火)〜2027/03/18(木)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 3,
+   "day": 18,
+   "weekday_text": "木",
+   "time": null,
+   "text": "2027/03/16(火)〜2027/03/18(木)"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "Shio I Cottage",
+    "guess": "R5",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 3,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人3名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 39000,
+  "requests": null,
+  "concerns": []
+ },
+ "138_soramame_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56264"
+  ],
+  "booking_number_text": "SM-56264",
+  "guest_name": "Mia Novak",
+  "checkin": {
+   "year": 2027,
+   "month": 3,
+   "day": 4,
+   "weekday_text": "木",
+   "time": "19:00",
+   "text": "2027/03/04(木)〜2027/03/06(土)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 3,
+   "day": 6,
+   "weekday_text": "土",
+   "time": null,
+   "text": "2027/03/04(木)〜2027/03/06(土)"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "Wakakusa Villa",
+    "guess": "R3",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 32000,
+  "requests": null,
+  "concerns": []
+ },
+ "139_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250751"
+  ],
+  "booking_number_text": "TN-250751",
+  "guest_name": "若林 和也",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 23,
+   "weekday_text": "土",
+   "time": "15:00",
+   "text": "2027年1月23日（土）15:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 1,
+   "day": 25,
+   "weekday_text": "月",
+   "time": "10:00",
+   "text": "2027年1月25日（月）10:00"
+  },
+  "nights": 3,
+  "nights_text": "3泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「蘭」",
+    "guess": "R7",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 1,
+  "infants": null,
+  "people_text": "大人2名・子ども1名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 36000,
+  "requests": null,
+  "concerns": []
+ },
+ "140_form_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "見本の宿 公式 予約フォーム",
+  "facility": "見本の宿",
+  "booking_numbers": [],
+  "booking_number_text": null,
+  "guest_name": "平野 真由美",
+  "checkin": {
+   "year": 2027,
+   "month": 3,
+   "day": 15,
+   "weekday_text": null,
+   "time": null,
+   "text": "2027/03/15 〜 2027/03/16"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 3,
+   "day": 16,
+   "weekday_text": null,
+   "time": null,
+   "text": "2027/03/15 〜 2027/03/16"
+  },
+  "nights": null,
+  "nights_text": null,
+  "rooms": [
+   {
+    "text": "しおⅡ",
+    "guess": "R6",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人2名",
+  "breakfast": "no",
+  "plan": null,
+  "amount": null,
+  "requests": null,
+  "concerns": []
+ },
+ "141_soramame_change.txt": {
+  "kind": "change",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56331"
+  ],
+  "booking_number_text": "SM-56331",
+  "guest_name": "前川 浩二",
+  "checkin": {
+   "year": 2027,
+   "month": 3,
+   "day": 19,
+   "weekday_text": "金",
+   "time": null,
+   "text": "2027/03/19(金)〜2027/03/21(日)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 3,
+   "day": 21,
+   "weekday_text": "日",
+   "time": null,
+   "text": "2027/03/19(金)〜2027/03/21(日)"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "Akatsuki House",
+    "guess": "R1",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 28000,
+  "requests": null,
+  "concerns": []
+ },
+ "142_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250464"
+  ],
+  "booking_number_text": "TN-250464",
+  "guest_name": "安田 淳",
+  "checkin": {
+   "year": 2027,
+   "month": 3,
+   "day": 11,
+   "weekday_text": "木",
+   "time": "16:00",
+   "text": "2027年3月11日（木）16:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 3,
+   "day": 12,
+   "weekday_text": "金",
+   "time": "10:00",
+   "text": "2027年3月12日（金）10:00"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「朝霧」",
+    "guess": "R2",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 13000,
+  "requests": null,
+  "concerns": []
+ },
+ "143_tabineko_new_dup.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250464"
+  ],
+  "booking_number_text": "TN-250464",
+  "guest_name": "安田 淳",
+  "checkin": {
+   "year": 2027,
+   "month": 3,
+   "day": 11,
+   "weekday_text": "木",
+   "time": "16:00",
+   "text": "2027年3月11日（木）16:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 3,
+   "day": 12,
+   "weekday_text": "金",
+   "time": "10:00",
+   "text": "2027年3月12日（金）10:00"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「朝霧」",
+    "guess": "R2",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 13000,
+  "requests": null,
+  "concerns": []
+ },
+ "144_staywagon_reminder.txt": {
+  "kind": "not_booking",
+  "not_booking_type": "リマインド",
+  "site": "StayWagon",
+  "facility": null,
+  "booking_numbers": [
+   "SW-89200"
+  ],
+  "booking_number_text": null,
+  "guest_name": null,
+  "checkin": {
+   "year": null,
+   "month": null,
+   "day": null,
+   "weekday_text": null,
+   "time": null,
+   "text": null
+  },
+  "checkout": {
+   "year": null,
+   "month": null,
+   "day": null,
+   "weekday_text": null,
+   "time": null,
+   "text": null
+  },
+  "nights": null,
+  "nights_text": null,
+  "rooms": [],
+  "adults": null,
+  "children": null,
+  "infants": null,
+  "people_text": null,
+  "breakfast": "unknown",
+  "plan": null,
+  "amount": null,
+  "requests": null,
+  "concerns": []
+ },
+ "145_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250408"
+  ],
+  "booking_number_text": "TN-250408",
+  "guest_name": "西川 悠斗",
+  "checkin": {
+   "year": 2027,
+   "month": 3,
+   "day": 25,
+   "weekday_text": "木",
+   "time": "19:00",
+   "text": "2027年3月25日（木）19:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 3,
+   "day": 26,
+   "weekday_text": "金",
+   "time": "10:00",
+   "text": "2027年3月26日（金）10:00"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「朝霧」",
+    "guess": "R2",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 13000,
+  "requests": "ベビーベッドがあれば助かります。",
+  "concerns": []
+ },
+ "146_soramame_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56202"
+  ],
+  "booking_number_text": "SM-56202",
+  "guest_name": "千葉 早紀",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 13,
+   "weekday_text": "土",
+   "time": "15:00",
+   "text": "2027/02/13(土)〜2027/02/14(日)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 14,
+   "weekday_text": "日",
+   "time": null,
+   "text": "2027/02/13(土)〜2027/02/14(日)"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "Hinata House",
+    "guess": "R9",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 3,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人3名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 26000,
+  "requests": "駐車場を1台お願いします。",
+  "concerns": []
+ },
+ "147_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250461"
+  ],
+  "booking_number_text": "TN-250461",
+  "guest_name": "北村 由香",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 25,
+   "weekday_text": "木",
+   "time": "19:00",
+   "text": "2027年2月25日（木）19:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 27,
+   "weekday_text": "土",
+   "time": "10:00",
+   "text": "2027年2月27日（土）10:00"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「朝霧」",
+    "guess": "R2",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人2名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 26000,
+  "requests": null,
+  "concerns": []
+ },
+ "148_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250597"
+  ],
+  "booking_number_text": "TN-250597",
+  "guest_name": "松井 淳",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 19,
+   "weekday_text": "金",
+   "time": "15:30",
+   "text": "2027年2月19日（金）15:30"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 24,
+   "weekday_text": "水",
+   "time": "10:00",
+   "text": "2027年2月24日（水）10:00"
+  },
+  "nights": 5,
+  "nights_text": "5泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「朝霧」",
+    "guess": "R2",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人2名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 65000,
+  "requests": null,
+  "concerns": []
+ },
+ "149_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250474"
+  ],
+  "booking_number_text": "TN-250474",
+  "guest_name": "渡部 友美",
+  "checkin": {
+   "year": 2027,
+   "month": 3,
+   "day": 8,
+   "weekday_text": "月",
+   "time": "15:00",
+   "text": "2027年3月8日（月）15:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 3,
+   "day": 10,
+   "weekday_text": "水",
+   "time": "10:00",
+   "text": "2027年3月10日（水）10:00"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「若草」",
+    "guess": "R3",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 3,
+  "children": 1,
+  "infants": null,
+  "people_text": "大人3名・子ども1名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 41600,
+  "requests": "到着が遅くなるかもしれません。",
+  "concerns": []
+ },
+ "150_soramame_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56381"
+  ],
+  "booking_number_text": "SM-56381",
+  "guest_name": "杉山 真由美",
+  "checkin": {
+   "year": 2027,
+   "month": 3,
+   "day": 17,
+   "weekday_text": "水",
+   "time": "15:00",
+   "text": "2027/03/17(水)〜2027/03/19(金)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 3,
+   "day": 19,
+   "weekday_text": "金",
+   "time": null,
+   "text": "2027/03/17(水)〜2027/03/19(金)"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "Kiri Machiya",
+    "guess": "R8",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "yes",
+  "plan": "朝食付きプラン",
+  "amount": 35000,
+  "requests": null,
+  "concerns": []
+ },
+ "151_staywagon_reminder.txt": {
+  "kind": "not_booking",
+  "not_booking_type": "リマインド",
+  "site": "StayWagon",
+  "facility": null,
+  "booking_numbers": [
+   "SW-89325"
+  ],
+  "booking_number_text": null,
+  "guest_name": null,
+  "checkin": {
+   "year": null,
+   "month": null,
+   "day": null,
+   "weekday_text": null,
+   "time": null,
+   "text": null
+  },
+  "checkout": {
+   "year": null,
+   "month": null,
+   "day": null,
+   "weekday_text": null,
+   "time": null,
+   "text": null
+  },
+  "nights": null,
+  "nights_text": null,
+  "rooms": [],
+  "adults": null,
+  "children": null,
+  "infants": null,
+  "people_text": null,
+  "breakfast": "unknown",
+  "plan": null,
+  "amount": null,
+  "requests": null,
+  "concerns": []
+ },
+ "152_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250622"
+  ],
+  "booking_number_text": "TN-250622",
+  "guest_name": "堀 舞",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 15,
+   "weekday_text": "月",
+   "time": "15:30",
+   "text": "2027年2月15日（月）15:30"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 16,
+   "weekday_text": "火",
+   "time": "10:00",
+   "text": "2027年2月16日（火）10:00"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「朝霧」",
+    "guess": "R2",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 14900,
+  "requests": "駐車場を1台お願いします。",
+  "concerns": []
+ },
+ "153_staywagon_reminder.txt": {
+  "kind": "not_booking",
+  "not_booking_type": "リマインド",
+  "site": "StayWagon",
+  "facility": null,
+  "booking_numbers": [
+   "SW-89101"
+  ],
+  "booking_number_text": null,
+  "guest_name": null,
+  "checkin": {
+   "year": null,
+   "month": null,
+   "day": null,
+   "weekday_text": null,
+   "time": null,
+   "text": null
+  },
+  "checkout": {
+   "year": null,
+   "month": null,
+   "day": null,
+   "weekday_text": null,
+   "time": null,
+   "text": null
+  },
+  "nights": null,
+  "nights_text": null,
+  "rooms": [],
+  "adults": null,
+  "children": null,
+  "infants": null,
+  "people_text": null,
+  "breakfast": "unknown",
+  "plan": null,
+  "amount": null,
+  "requests": null,
+  "concerns": []
+ },
+ "154_nekonote_en_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "Nekonote Booking Engine",
+  "facility": "Mihon no Yado",
+  "booking_numbers": [
+   "KM-10838"
+  ],
+  "booking_number_text": "KM-10838",
+  "guest_name": "Nora Silva",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 25,
+   "weekday_text": "Thu",
+   "time": "15:30",
+   "text": "25 Feb 2027 (Thu)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 3,
+   "day": 1,
+   "weekday_text": "Mon",
+   "time": null,
+   "text": "1 Mar 2027 (Mon)"
+  },
+  "nights": 4,
+  "nights_text": "Nights: 4",
+  "rooms": [
+   {
+    "text": "Shio II Cottage (Entire house)",
+    "guess": "R6",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 3,
+  "children": 0,
+  "infants": null,
+  "people_text": "Adults: 3",
+  "breakfast": "yes",
+  "plan": "Breakfast included",
+  "amount": 78000,
+  "requests": null,
+  "concerns": []
+ },
+ "155_tabineko_cancel.txt": {
+  "kind": "cancel",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250408"
+  ],
+  "booking_number_text": "TN-250408",
+  "guest_name": "西川 悠斗",
+  "checkin": {
+   "year": 2027,
+   "month": 3,
+   "day": 25,
+   "weekday_text": "木",
+   "time": "19:00",
+   "text": "2027年3月25日（木）19:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 3,
+   "day": 26,
+   "weekday_text": "金",
+   "time": "10:00",
+   "text": "2027年3月26日（金）10:00"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「朝霧」",
+    "guess": "R2",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 13000,
+  "requests": null,
+  "concerns": []
+ },
+ "156_tabineko_cancel.txt": {
+  "kind": "cancel",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250461"
+  ],
+  "booking_number_text": "TN-250461",
+  "guest_name": "北村 由香",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 25,
+   "weekday_text": "木",
+   "time": "19:00",
+   "text": "2027年2月25日（木）19:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 27,
+   "weekday_text": "土",
+   "time": "10:00",
+   "text": "2027年2月27日（土）10:00"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「朝霧」",
+    "guess": "R2",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人2名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 26000,
+  "requests": null,
+  "concerns": []
+ },
+ "157_staywagon_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "StayWagon",
+  "facility": "Mihon no Yado",
+  "booking_numbers": [
+   "SW-89126"
+  ],
+  "booking_number_text": "SW-89126",
+  "guest_name": "Nora Kim",
+  "checkin": {
+   "year": 2027,
+   "month": 3,
+   "day": 6,
+   "weekday_text": "Sat",
+   "time": "15:00",
+   "text": "Sat, 6 Mar 2027 (check-in from 15:00)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 3,
+   "day": 7,
+   "weekday_text": "Sun",
+   "time": null,
+   "text": "Sun, 7 Mar 2027"
+  },
+  "nights": 1,
+  "nights_text": "1 night",
+  "rooms": [
+   {
+    "text": "Shio I Cottage (Entire house)",
+    "guess": "R5",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 3,
+  "children": 0,
+  "infants": null,
+  "people_text": "3 adults",
+  "breakfast": "yes",
+  "plan": "Breakfast included",
+  "amount": 19500,
+  "requests": null,
+  "concerns": []
+ },
+ "158_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250497"
+  ],
+  "booking_number_text": "TN-250497",
+  "guest_name": "中島 淳",
+  "checkin": {
+   "year": 2027,
+   "month": 3,
+   "day": 4,
+   "weekday_text": "木",
+   "time": "15:00",
+   "text": "2027年3月4日（木）15:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 3,
+   "day": 7,
+   "weekday_text": "日",
+   "time": "10:00",
+   "text": "2027年3月7日（日）10:00"
+  },
+  "nights": 3,
+  "nights_text": "3泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「雫」",
+    "guess": "R4",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 1,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人1名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 36000,
+  "requests": "駐車場を1台お願いします。",
+  "concerns": []
+ },
+ "159_tabineko_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250351"
+  ],
+  "booking_number_text": "TN-250351",
+  "guest_name": "桐野 美蘭",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 16,
+   "weekday_text": "火",
+   "time": "15:00",
+   "text": "2027年2月16日（火）15:00"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 18,
+   "weekday_text": "木",
+   "time": "10:00",
+   "text": "2027年2月18日（木）10:00"
+  },
+  "nights": 2,
+  "nights_text": "2泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「暁」",
+    "guess": "R1",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 3,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人3名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 36400,
+  "requests": null,
+  "concerns": []
+ },
+ "160_staywagon_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "StayWagon",
+  "facility": "Mihon no Yado",
+  "booking_numbers": [
+   "SW-89070"
+  ],
+  "booking_number_text": "SW-89070",
+  "guest_name": "Ava Dubois",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 31,
+   "weekday_text": "Sun",
+   "time": "16:00",
+   "text": "Sun, 31 Jan 2027 (check-in from 15:00)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 2,
+   "weekday_text": "Tue",
+   "time": null,
+   "text": "Tue, 2 Feb 2027"
+  },
+  "nights": 2,
+  "nights_text": "2 nights",
+  "rooms": [
+   {
+    "text": "Kiri Machiya (Entire house)",
+    "guess": "R8",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "2 adults",
+  "breakfast": "yes",
+  "plan": "Breakfast included",
+  "amount": 35000,
+  "requests": "Arrival around 16:00",
+  "concerns": []
+ },
+ "161_tabineko_change.txt": {
+  "kind": "change",
+  "not_booking_type": null,
+  "site": "たびねこ予約",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "TN-250622"
+  ],
+  "booking_number_text": "TN-250622",
+  "guest_name": "堀 舞",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 15,
+   "weekday_text": "月",
+   "time": "15:30",
+   "text": "2027年2月15日（月）15:30"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 16,
+   "weekday_text": "火",
+   "time": "10:00",
+   "text": "2027年2月16日（火）10:00"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "一棟貸し「朝霧」",
+    "guess": "R2",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 2,
+  "children": 0,
+  "infants": null,
+  "people_text": "大人2名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 14900,
+  "requests": "駐車場を1台お願いします。",
+  "concerns": []
+ },
+ "162_staywagon_reminder.txt": {
+  "kind": "not_booking",
+  "not_booking_type": "リマインド",
+  "site": "StayWagon",
+  "facility": null,
+  "booking_numbers": [
+   "SW-89183"
+  ],
+  "booking_number_text": null,
+  "guest_name": null,
+  "checkin": {
+   "year": null,
+   "month": null,
+   "day": null,
+   "weekday_text": null,
+   "time": null,
+   "text": null
+  },
+  "checkout": {
+   "year": null,
+   "month": null,
+   "day": null,
+   "weekday_text": null,
+   "time": null,
+   "text": null
+  },
+  "nights": null,
+  "nights_text": null,
+  "rooms": [],
+  "adults": null,
+  "children": null,
+  "infants": null,
+  "people_text": null,
+  "breakfast": "unknown",
+  "plan": null,
+  "amount": null,
+  "requests": null,
+  "concerns": []
+ },
+ "163_staywagon_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "StayWagon",
+  "facility": "Mihon no Yado",
+  "booking_numbers": [
+   "SW-89237"
+  ],
+  "booking_number_text": "SW-89237",
+  "guest_name": "Liam Silva",
+  "checkin": {
+   "year": 2027,
+   "month": 2,
+   "day": 13,
+   "weekday_text": "Sat",
+   "time": "15:00",
+   "text": "Sat, 13 Feb 2027 (check-in from 15:00)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 14,
+   "weekday_text": "Sun",
+   "time": null,
+   "text": "Sun, 14 Feb 2027"
+  },
+  "nights": 1,
+  "nights_text": "1 night",
+  "rooms": [
+   {
+    "text": "Shio II Cottage (Entire house)",
+    "guess": "R6",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 3,
+  "children": 0,
+  "infants": null,
+  "people_text": "3 adults",
+  "breakfast": "yes",
+  "plan": "Breakfast included",
+  "amount": 19500,
+  "requests": "Arrival around 15:00",
+  "concerns": []
+ },
+ "164_staywagon_change.txt": {
+  "kind": "change",
+  "not_booking_type": null,
+  "site": "StayWagon",
+  "facility": "Mihon no Yado",
+  "booking_numbers": [
+   "SW-89126"
+  ],
+  "booking_number_text": "SW-89126",
+  "guest_name": "Nora Kim",
+  "checkin": {
+   "year": 2027,
+   "month": 3,
+   "day": 20,
+   "weekday_text": "Sat",
+   "time": "15:00",
+   "text": "Sat, 20 Mar 2027 (check-in from 15:00)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 3,
+   "day": 21,
+   "weekday_text": "Sun",
+   "time": null,
+   "text": "Sun, 21 Mar 2027"
+  },
+  "nights": 1,
+  "nights_text": "1 night",
+  "rooms": [
+   {
+    "text": "Shio I Cottage (Entire house)",
+    "guess": "R5",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 3,
+  "children": 0,
+  "infants": null,
+  "people_text": "3 adults",
+  "breakfast": "yes",
+  "plan": "Breakfast included",
+  "amount": 19500,
+  "requests": null,
+  "concerns": []
+ },
+ "165_soramame_new.txt": {
+  "kind": "new",
+  "not_booking_type": null,
+  "site": "そらまめトラベル",
+  "facility": "見本の宿",
+  "booking_numbers": [
+   "SM-56128"
+  ],
+  "booking_number_text": "SM-56128",
+  "guest_name": "西川 健一",
+  "checkin": {
+   "year": 2027,
+   "month": 1,
+   "day": 31,
+   "weekday_text": "日",
+   "time": null,
+   "text": "2027/01/31(日)〜2027/02/01(月)"
+  },
+  "checkout": {
+   "year": 2027,
+   "month": 2,
+   "day": 1,
+   "weekday_text": "月",
+   "time": null,
+   "text": "2027/01/31(日)〜2027/02/01(月)"
+  },
+  "nights": 1,
+  "nights_text": "1泊",
+  "rooms": [
+   {
+    "text": "Wakakusa Villa",
+    "guess": "R3",
+    "adults": null,
+    "children": null
+   }
+  ],
+  "adults": 3,
+  "children": 2,
+  "infants": null,
+  "people_text": "大人3名・子ども2名",
+  "breakfast": "no",
+  "plan": "素泊まり",
+  "amount": 20800,
+  "requests": null,
+  "concerns": []
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "file": "078_tabineko_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:30:23.647Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "たびねこ予約",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "TN-250716"
+    ],
+    "booking_number_text": "TN-250716",
+    "guest_name": "石井 恵子",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 28,
+     "weekday_text": "月",
+     "time": "18:00",
+     "text": "2026年12月28日(月)18:00"
+    },
+    "checkout": {
+     "year": 2026,
+     "month": 12,
+     "day": 29,
+     "weekday_text": "火",
+     "time": "10:00",
+     "text": "2026年12月29日(火)10:00"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "一棟貸し「暁」",
+      "guess": "R1",
+      "adults": 2,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "大人2名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 14000,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 847,
+    "output": 425,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "たびねこ予約",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "TN-250716"
+    ],
+    "booking_number_text": "TN-250716",
+    "guest_name": "石井 恵子",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 28,
+     "weekday_text": "月",
+     "time": "18:00",
+     "text": "2026年12月28日(月)18:00"
+    },
+    "checkout": {
+     "year": 2026,
+     "month": 12,
+     "day": 29,
+     "weekday_text": "火",
+     "time": "10:00",
+     "text": "2026年12月29日(火)10:00"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "一棟貸し「暁」",
+      "guess": "R1",
+      "adults": 2,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "大人2名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 14000,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 847,
+    "output": 425,
+    "thought": 0
+   }
+  }
+ ]
+}

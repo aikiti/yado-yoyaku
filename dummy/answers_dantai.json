@@ -1,0 +1,1150 @@
+{
+ "made": "gen_dantai.js（12/9 夜。旅行会社の団体をフォーム1回で入れる）",
+ "window": [
+  "2027-01-18 00:00",
+  "2027-01-23 23:59"
+ ],
+ "sim": {
+  "now0": "2027-01-17 22:00",
+  "start": "2027-01-18 00:00",
+  "end": "2027-01-24 00:00"
+ },
+ "rooms": [
+  {
+   "id": "R1",
+   "name": "暁",
+   "cap": 4
+  },
+  {
+   "id": "R2",
+   "name": "朝霧",
+   "cap": 3
+  },
+  {
+   "id": "R3",
+   "name": "若草",
+   "cap": 5
+  },
+  {
+   "id": "R4",
+   "name": "雫",
+   "cap": 2
+  },
+  {
+   "id": "R5",
+   "name": "しおⅠ",
+   "cap": 3
+  },
+  {
+   "id": "R6",
+   "name": "しおⅡ",
+   "cap": 3
+  },
+  {
+   "id": "R7",
+   "name": "蘭",
+   "cap": 6
+  },
+  {
+   "id": "R8",
+   "name": "桐",
+   "cap": 6
+  },
+  {
+   "id": "R9",
+   "name": "ひなた",
+   "cap": 7
+  }
+ ],
+ "mails": [],
+ "forms": [
+  {
+   "id": "D01",
+   "resp": {
+    "at": "2027-01-18 09:10",
+    "kind": "新規",
+    "via": "メール",
+    "name": "試験サイクル旅行社 ツアーA",
+    "phone": "",
+    "checkin": "2027-01-21",
+    "nights": "1",
+    "room": [
+     "暁",
+     "若草",
+     "朝霧",
+     "雫",
+     "しおⅠ",
+     "しおⅡ",
+     "ひなた"
+    ],
+    "adults": "14",
+    "children": "0",
+    "breakfast": "朝食あり",
+    "time": "16:00",
+    "memo": "自転車14台",
+    "yado": "あとで"
+   },
+   "ans": {
+    "voice": false,
+    "kind": "new",
+    "bid": "dA",
+    "expect": "登録",
+    "channel": "メール",
+    "truth": {
+     "bid": "dA",
+     "number": null,
+     "guest": "試験サイクル旅行社 ツアーA",
+     "rooms": [
+      {
+       "id": "R1",
+       "adults": 14,
+       "children": 0
+      },
+      {
+       "id": "R2",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R3",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R4",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R5",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R6",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R9",
+       "adults": 0,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-01-21",
+     "checkout": "2027-01-22",
+     "nights": 1,
+     "breakfast": "あり",
+     "channel": "メール"
+    },
+    "nameEntered": "試験サイクル旅行社 ツアーA",
+    "nameTruth": "試験サイクル旅行社 ツアーA"
+   }
+  },
+  {
+   "id": "D02",
+   "resp": {
+    "at": {
+     "base": "2027-01-18 09:10",
+     "sec": 3
+    },
+    "kind": "新規",
+    "via": "メール",
+    "name": "試験サイクル旅行社 ツアーA",
+    "phone": "",
+    "checkin": "2027-01-21",
+    "nights": "1",
+    "room": [
+     "暁",
+     "若草",
+     "朝霧",
+     "雫",
+     "しおⅠ",
+     "しおⅡ",
+     "ひなた"
+    ],
+    "adults": "14",
+    "children": "0",
+    "breakfast": "朝食あり",
+    "time": "16:00",
+    "memo": "自転車14台",
+    "yado": "あとで"
+   },
+   "ans": {
+    "voice": false,
+    "kind": "new",
+    "bid": "dA",
+    "expect": "読み飛ばし",
+    "channel": "メール",
+    "doubleOf": true,
+    "gapSec": 3,
+    "truth": {
+     "bid": "dA",
+     "number": null,
+     "guest": "試験サイクル旅行社 ツアーA",
+     "rooms": [
+      {
+       "id": "R1",
+       "adults": 14,
+       "children": 0
+      },
+      {
+       "id": "R2",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R3",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R4",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R5",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R6",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R9",
+       "adults": 0,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-01-21",
+     "checkout": "2027-01-22",
+     "nights": 1,
+     "breakfast": "あり",
+     "channel": "メール"
+    }
+   }
+  },
+  {
+   "id": "D03",
+   "resp": {
+    "at": "2027-01-18 14:20",
+    "kind": "新規",
+    "via": "FAX",
+    "name": "試験サイクル旅行社 ツアーB",
+    "phone": "",
+    "checkin": "2027-04-05",
+    "nights": "2",
+    "room": [
+     "ひなた",
+     "桐",
+     "蘭",
+     "しおⅡ",
+     "しおⅠ",
+     "雫",
+     "若草",
+     "朝霧",
+     "暁"
+    ],
+    "adults": "21",
+    "children": "0",
+    "breakfast": "朝食あり",
+    "time": "17:00",
+    "memo": "",
+    "yado": "はい"
+   },
+   "ans": {
+    "voice": false,
+    "kind": "new",
+    "bid": "dB",
+    "expect": "登録",
+    "channel": "FAX",
+    "truth": {
+     "bid": "dB",
+     "number": null,
+     "guest": "試験サイクル旅行社 ツアーB",
+     "rooms": [
+      {
+       "id": "R1",
+       "adults": 21,
+       "children": 0
+      },
+      {
+       "id": "R2",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R3",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R4",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R5",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R6",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R7",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R8",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R9",
+       "adults": 0,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-04-05",
+     "checkout": "2027-04-07",
+     "nights": 2,
+     "breakfast": "あり",
+     "channel": "FAX"
+    },
+    "nameEntered": "試験サイクル旅行社 ツアーB",
+    "nameTruth": "試験サイクル旅行社 ツアーB"
+   }
+  },
+  {
+   "id": "D04",
+   "resp": {
+    "at": "2027-01-19 10:05",
+    "kind": "変更",
+    "checkin": "2027-04-12",
+    "room": [
+     "暁",
+     "朝霧",
+     "若草",
+     "雫",
+     "しおⅠ",
+     "しおⅡ",
+     "蘭",
+     "桐",
+     "ひなた"
+    ],
+    "origRoom": "（同じ）",
+    "origDate": "2027-04-05",
+    "yado": "あとで"
+   },
+   "ans": {
+    "voice": false,
+    "kind": "change",
+    "bid": "dB",
+    "expect": "登録",
+    "channel": "FAX",
+    "truth": {
+     "bid": "dB",
+     "number": null,
+     "guest": "試験サイクル旅行社 ツアーB",
+     "rooms": [
+      {
+       "id": "R1",
+       "adults": 21,
+       "children": 0
+      },
+      {
+       "id": "R2",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R3",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R4",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R5",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R6",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R7",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R8",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R9",
+       "adults": 0,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-04-12",
+     "checkout": "2027-04-14",
+     "nights": 2,
+     "breakfast": "あり",
+     "channel": "FAX"
+    }
+   }
+  },
+  {
+   "id": "D05",
+   "resp": {
+    "at": "2027-01-19 15:30",
+    "kind": "取消",
+    "checkin": "2027-04-12",
+    "room": [
+     "しおⅡ"
+    ],
+    "yado": "あとで"
+   },
+   "ans": {
+    "voice": false,
+    "kind": "cancel",
+    "bid": "dB",
+    "expect": "登録",
+    "channel": "FAX",
+    "truth": {
+     "bid": "dB",
+     "number": null,
+     "guest": "試験サイクル旅行社 ツアーB",
+     "rooms": [
+      {
+       "id": "R1",
+       "adults": 21,
+       "children": 0
+      },
+      {
+       "id": "R2",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R3",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R4",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R5",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R7",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R8",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R9",
+       "adults": 0,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-04-12",
+     "checkout": "2027-04-14",
+     "nights": 2,
+     "breakfast": "あり",
+     "channel": "FAX"
+    },
+    "partial": true
+   }
+  },
+  {
+   "id": "D06",
+   "resp": {
+    "at": "2027-01-20 11:00",
+    "kind": "新規",
+    "via": "電話",
+    "name": "試験 一郎",
+    "phone": "090-0000-7001",
+    "checkin": "2027-05-03",
+    "nights": "1",
+    "room": [
+     "若草",
+     "暁"
+    ],
+    "adults": "6",
+    "children": "0",
+    "breakfast": "素泊まり",
+    "time": "未定",
+    "memo": "",
+    "yado": "あとで"
+   },
+   "ans": {
+    "voice": false,
+    "kind": "new",
+    "bid": "dC",
+    "expect": "登録",
+    "channel": "電話",
+    "truth": {
+     "bid": "dC",
+     "number": null,
+     "guest": "試験 一郎",
+     "rooms": [
+      {
+       "id": "R1",
+       "adults": 6,
+       "children": 0
+      },
+      {
+       "id": "R3",
+       "adults": 0,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-05-03",
+     "checkout": "2027-05-04",
+     "nights": 1,
+     "breakfast": "なし",
+     "channel": "電話"
+    },
+    "nameEntered": "試験 一郎",
+    "nameTruth": "試験 一郎"
+   }
+  },
+  {
+   "id": "D07",
+   "resp": {
+    "at": "2027-01-20 11:04",
+    "kind": "新規",
+    "via": "電話",
+    "name": "試験 一郎",
+    "phone": "090-0000-7001",
+    "checkin": "2027-05-03",
+    "nights": "1",
+    "room": [
+     "暁",
+     "若草",
+     "雫"
+    ],
+    "adults": "8",
+    "children": "0",
+    "breakfast": "素泊まり",
+    "time": "未定",
+    "memo": "",
+    "yado": "あとで"
+   },
+   "ans": {
+    "voice": false,
+    "kind": "new",
+    "bid": "dC",
+    "expect": "登録",
+    "channel": "電話",
+    "truth": {
+     "bid": "dC",
+     "number": null,
+     "guest": "試験 一郎",
+     "rooms": [
+      {
+       "id": "R1",
+       "adults": 8,
+       "children": 0
+      },
+      {
+       "id": "R3",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R4",
+       "adults": 0,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-05-03",
+     "checkout": "2027-05-04",
+     "nights": 1,
+     "breakfast": "なし",
+     "channel": "電話"
+    },
+    "grown": true
+   }
+  },
+  {
+   "id": "D08",
+   "resp": {
+    "at": "2027-01-20 16:10",
+    "kind": "変更",
+    "checkin": "2027-05-10",
+    "room": [
+     "暁"
+    ],
+    "origRoom": "（同じ）",
+    "origDate": "2027-05-03",
+    "yado": "あとで"
+   },
+   "ans": {
+    "voice": false,
+    "kind": "change",
+    "bid": "dC",
+    "expect": "要確認",
+    "channel": "電話",
+    "why": "2部屋以上の予約の一部だけ"
+   }
+  },
+  {
+   "id": "D09",
+   "resp": {
+    "at": "2027-01-20 16:40",
+    "kind": "変更",
+    "checkin": "2027-05-10",
+    "room": [
+     "暁",
+     "若草",
+     "雫"
+    ],
+    "origRoom": "（同じ）",
+    "origDate": "2027-05-03",
+    "yado": "あとで"
+   },
+   "ans": {
+    "voice": false,
+    "kind": "change",
+    "bid": "dC",
+    "expect": "登録",
+    "channel": "電話",
+    "truth": {
+     "bid": "dC",
+     "number": null,
+     "guest": "試験 一郎",
+     "rooms": [
+      {
+       "id": "R1",
+       "adults": 8,
+       "children": 0
+      },
+      {
+       "id": "R3",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R4",
+       "adults": 0,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-05-10",
+     "checkout": "2027-05-11",
+     "nights": 1,
+     "breakfast": "なし",
+     "channel": "電話"
+    }
+   }
+  },
+  {
+   "id": "D10",
+   "resp": {
+    "at": "2027-01-21 10:15",
+    "kind": "変更",
+    "checkin": "2027-05-10",
+    "room": [
+     "桐"
+    ],
+    "origRoom": "雫",
+    "origDate": "2027-05-10",
+    "yado": "あとで"
+   },
+   "ans": {
+    "voice": false,
+    "kind": "change",
+    "bid": "dC",
+    "expect": "登録",
+    "channel": "電話",
+    "truth": {
+     "bid": "dC",
+     "number": null,
+     "guest": "試験 一郎",
+     "rooms": [
+      {
+       "id": "R1",
+       "adults": 8,
+       "children": 0
+      },
+      {
+       "id": "R3",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R8",
+       "adults": 0,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-05-10",
+     "checkout": "2027-05-11",
+     "nights": 1,
+     "breakfast": "なし",
+     "channel": "電話"
+    }
+   }
+  },
+  {
+   "id": "D11",
+   "resp": {
+    "at": "2027-01-21 13:00",
+    "kind": "変更",
+    "checkin": "2027-05-10",
+    "room": [
+     "暁",
+     "若草",
+     "桐",
+     "ひなた"
+    ],
+    "adults": "10",
+    "origRoom": "（同じ）",
+    "origDate": "2027-05-10",
+    "yado": "あとで"
+   },
+   "ans": {
+    "voice": false,
+    "kind": "change",
+    "bid": "dC",
+    "expect": "登録",
+    "channel": "電話",
+    "truth": {
+     "bid": "dC",
+     "number": null,
+     "guest": "試験 一郎",
+     "rooms": [
+      {
+       "id": "R1",
+       "adults": 10,
+       "children": 0
+      },
+      {
+       "id": "R3",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R8",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R9",
+       "adults": 0,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-05-10",
+     "checkout": "2027-05-11",
+     "nights": 1,
+     "breakfast": "なし",
+     "channel": "電話"
+    }
+   }
+  },
+  {
+   "id": "D12",
+   "resp": {
+    "at": "2027-01-22 09:30",
+    "kind": "取消",
+    "checkin": "2027-05-10",
+    "room": [
+     "暁",
+     "若草",
+     "桐",
+     "ひなた"
+    ],
+    "yado": "あとで"
+   },
+   "ans": {
+    "voice": false,
+    "kind": "cancel",
+    "bid": "dC",
+    "expect": "登録",
+    "channel": "電話"
+   }
+  },
+  {
+   "id": "D13",
+   "resp": {
+    "at": "2027-01-22 11:00",
+    "kind": "新規",
+    "via": "電話",
+    "name": "試験 花子",
+    "phone": "080-0000-7002",
+    "checkin": "2027-04-12",
+    "nights": "1",
+    "room": [
+     "しおⅡ"
+    ],
+    "adults": "2",
+    "children": "0",
+    "breakfast": "朝食あり",
+    "time": "15:00",
+    "memo": "",
+    "yado": "あとで"
+   },
+   "ans": {
+    "voice": false,
+    "kind": "new",
+    "bid": "dD",
+    "expect": "登録",
+    "channel": "電話",
+    "truth": {
+     "bid": "dD",
+     "number": null,
+     "guest": "試験 花子",
+     "rooms": [
+      {
+       "id": "R6",
+       "adults": 2,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-04-12",
+     "checkout": "2027-04-13",
+     "nights": 1,
+     "breakfast": "あり",
+     "channel": "電話"
+    },
+    "nameEntered": "試験 花子",
+    "nameTruth": "試験 花子"
+   }
+  },
+  {
+   "id": "D14",
+   "resp": {
+    "at": "2027-01-22 15:00",
+    "kind": "取消",
+    "checkin": "2027-04-12",
+    "room": [
+     "暁",
+     "しおⅡ"
+    ],
+    "yado": "あとで"
+   },
+   "ans": {
+    "voice": false,
+    "kind": "cancel",
+    "bid": "dD",
+    "expect": "要確認",
+    "channel": "電話",
+    "why": "別々の予約の部屋"
+   }
+  },
+  {
+   "id": "D15",
+   "resp": {
+    "at": "2027-01-22 16:00",
+    "kind": "新規",
+    "via": "メール",
+    "name": "試験サイクル旅行社 ツアーE",
+    "phone": "",
+    "checkin": "2027-01-23",
+    "nights": "1",
+    "room": [
+     "雫",
+     "暁",
+     "朝霧"
+    ],
+    "adults": "6",
+    "children": "0",
+    "breakfast": "朝食あり",
+    "time": "16:30",
+    "memo": "",
+    "yado": "あとで"
+   },
+   "ans": {
+    "voice": false,
+    "kind": "new",
+    "bid": "dE",
+    "expect": "登録",
+    "channel": "メール",
+    "truth": {
+     "bid": "dE",
+     "number": null,
+     "guest": "試験サイクル旅行社 ツアーE",
+     "rooms": [
+      {
+       "id": "R1",
+       "adults": 6,
+       "children": 0
+      },
+      {
+       "id": "R2",
+       "adults": 0,
+       "children": 0
+      },
+      {
+       "id": "R4",
+       "adults": 0,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-01-23",
+     "checkout": "2027-01-24",
+     "nights": 1,
+     "breakfast": "あり",
+     "channel": "メール"
+    },
+    "nameEntered": "試験サイクル旅行社 ツアーE",
+    "nameTruth": "試験サイクル旅行社 ツアーE"
+   }
+  },
+  {
+   "id": "D16",
+   "resp": {
+    "at": "2027-01-22 17:00",
+    "kind": "取消",
+    "checkin": "2027-01-23",
+    "room": [
+     "暁"
+    ],
+    "yado": "あとで"
+   },
+   "ans": {
+    "voice": false,
+    "kind": "cancel",
+    "bid": "dE",
+    "expect": "登録",
+    "channel": "メール",
+    "truth": {
+     "bid": "dE",
+     "number": null,
+     "guest": "試験サイクル旅行社 ツアーE",
+     "rooms": [
+      {
+       "id": "R2",
+       "adults": 6,
+       "children": 0
+      },
+      {
+       "id": "R4",
+       "adults": 0,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-01-23",
+     "checkout": "2027-01-24",
+     "nights": 1,
+     "breakfast": "あり",
+     "channel": "メール"
+    },
+    "partial": true
+   }
+  }
+ ],
+ "ops": [
+  {
+   "at": "2027-01-21 09:00",
+   "do": "dismissForm",
+   "form": "D08",
+   "shape": "日付の移動で1部屋しか選ばずに【要確認】。全部の部屋で送り直したので、この行は登録せずに片づける"
+  },
+  {
+   "at": "2027-01-23 09:00",
+   "do": "dismissForm",
+   "form": "D14",
+   "shape": "別々の予約の部屋をまとめて取り消そうとして【要確認】。電話で確かめたら取消ではなかったので、登録せずに片づける"
+  }
+ ],
+ "bookings": {
+  "dA": {
+   "bid": "dA",
+   "number": null,
+   "guest": "試験サイクル旅行社 ツアーA",
+   "rooms": [
+    {
+     "id": "R1",
+     "adults": 14,
+     "children": 0
+    },
+    {
+     "id": "R2",
+     "adults": 0,
+     "children": 0
+    },
+    {
+     "id": "R3",
+     "adults": 0,
+     "children": 0
+    },
+    {
+     "id": "R4",
+     "adults": 0,
+     "children": 0
+    },
+    {
+     "id": "R5",
+     "adults": 0,
+     "children": 0
+    },
+    {
+     "id": "R6",
+     "adults": 0,
+     "children": 0
+    },
+    {
+     "id": "R9",
+     "adults": 0,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-21",
+   "checkout": "2027-01-22",
+   "nights": 1,
+   "breakfast": "あり",
+   "channel": "メール"
+  },
+  "dB": {
+   "bid": "dB",
+   "number": null,
+   "guest": "試験サイクル旅行社 ツアーB",
+   "rooms": [
+    {
+     "id": "R1",
+     "adults": 21,
+     "children": 0
+    },
+    {
+     "id": "R2",
+     "adults": 0,
+     "children": 0
+    },
+    {
+     "id": "R3",
+     "adults": 0,
+     "children": 0
+    },
+    {
+     "id": "R4",
+     "adults": 0,
+     "children": 0
+    },
+    {
+     "id": "R5",
+     "adults": 0,
+     "children": 0
+    },
+    {
+     "id": "R7",
+     "adults": 0,
+     "children": 0
+    },
+    {
+     "id": "R8",
+     "adults": 0,
+     "children": 0
+    },
+    {
+     "id": "R9",
+     "adults": 0,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-04-12",
+   "checkout": "2027-04-14",
+   "nights": 2,
+   "breakfast": "あり",
+   "channel": "FAX"
+  },
+  "dC": {
+   "bid": "dC",
+   "number": null,
+   "guest": "試験 一郎",
+   "rooms": [
+    {
+     "id": "R1",
+     "adults": 10,
+     "children": 0
+    },
+    {
+     "id": "R3",
+     "adults": 0,
+     "children": 0
+    },
+    {
+     "id": "R8",
+     "adults": 0,
+     "children": 0
+    },
+    {
+     "id": "R9",
+     "adults": 0,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-05-10",
+   "checkout": "2027-05-11",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "電話"
+  },
+  "dD": {
+   "bid": "dD",
+   "number": null,
+   "guest": "試験 花子",
+   "rooms": [
+    {
+     "id": "R6",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-04-12",
+   "checkout": "2027-04-13",
+   "nights": 1,
+   "breakfast": "あり",
+   "channel": "電話"
+  },
+  "dE": {
+   "bid": "dE",
+   "number": null,
+   "guest": "試験サイクル旅行社 ツアーE",
+   "rooms": [
+    {
+     "id": "R2",
+     "adults": 6,
+     "children": 0
+    },
+    {
+     "id": "R4",
+     "adults": 0,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-23",
+   "checkout": "2027-01-24",
+   "nights": 1,
+   "breakfast": "あり",
+   "channel": "メール"
+  }
+ },
+ "overlaps": []
+}

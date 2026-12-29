@@ -1,0 +1,30 @@
+From: Mihon no Yado Official Booking (Nekonote Engine) <system@nekonote-engine.example>
+To: yoyaku@yado.example
+Date: 2026-12-15 14:05
+Subject: [Nekonote Booking Engine] New reservation KM-10774 (Mihon no Yado)
+Content-Type: text/plain
+
+To the reservations team,
+
+A new reservation was made on the English page of your official website.
+
+Reservation details
+- Reservation No.: KM-10774
+- Received: 2026-12-15 14:05 (JST)
+- Property: Mihon no Yado
+- Room: Asagiri House (Entire house)
+- Guest: Mia Dubois
+- Arrival: 11 Jan 2027 (Mon)
+- Departure: 12 Jan 2027 (Tue)
+- Nights: 1
+- Adults: 1
+- Children: 0
+- Plan: Room only
+- Total: JPY 13,000 (tax included, pay at the property)
+- Arrival time: 16:00
+- Requests: none
+
+You can view or cancel this reservation in the admin screen.
+--
+Nekonote Booking Engine
+system@nekonote-engine.example

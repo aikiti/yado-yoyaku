@@ -1,0 +1,113 @@
+{
+ "file": "162_staywagon_reminder.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:41:13.978Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "not_booking",
+    "not_booking_type": "リマインド",
+    "site": "StayWagon",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "SW-89183"
+    ],
+    "booking_number_text": "SW-89183",
+    "guest_name": "Mateo Fischer",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 3,
+     "weekday_text": "Wed",
+     "time": "15:00",
+     "text": "Wed, 3 Feb 2027"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 9,
+     "weekday_text": "Tue",
+     "time": null,
+     "text": "Tue, 9 Feb 2027"
+    },
+    "nights": 6,
+    "nights_text": "6 nights",
+    "rooms": [
+     {
+      "text": "Shizuku House (Entire house)",
+      "guess": "R4",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "2 adults",
+    "breakfast": "unknown",
+    "plan": null,
+    "amount": null,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 818,
+    "output": 389,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "not_booking",
+    "not_booking_type": "リマインド",
+    "site": "StayWagon",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "SW-89183"
+    ],
+    "booking_number_text": "SW-89183",
+    "guest_name": "Mateo Fischer",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 3,
+     "weekday_text": "Wed",
+     "time": "15:00",
+     "text": "Wed, 3 Feb 2027"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 9,
+     "weekday_text": "Tue",
+     "time": null,
+     "text": "Tue, 9 Feb 2027"
+    },
+    "nights": 6,
+    "nights_text": "6 nights",
+    "rooms": [
+     {
+      "text": "Shizuku House (Entire house)",
+      "guess": "R4",
+      "adults": 2,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "2 adults",
+    "breakfast": "unknown",
+    "plan": null,
+    "amount": null,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 818,
+    "output": 391,
+    "thought": 0
+   }
+  }
+ ]
+}

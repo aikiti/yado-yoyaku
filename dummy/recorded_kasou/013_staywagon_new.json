@@ -1,0 +1,113 @@
+{
+ "file": "013_staywagon_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:22:29.957Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "StayWagon",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "SW-89037"
+    ],
+    "booking_number_text": "SW-89037",
+    "guest_name": "Lucas Silva",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 26,
+     "weekday_text": "Sat",
+     "time": "15:00",
+     "text": "Sat, 26 Dec 2026 (check-in from 15:00)"
+    },
+    "checkout": {
+     "year": 2026,
+     "month": 12,
+     "day": 27,
+     "weekday_text": "Sun",
+     "time": null,
+     "text": "Sun, 27 Dec 2026"
+    },
+    "nights": 1,
+    "nights_text": "1 night",
+    "rooms": [
+     {
+      "text": "Wakakusa Villa (Entire house)",
+      "guess": "R3",
+      "adults": 2,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "2 adults",
+    "breakfast": "no",
+    "plan": "Room only",
+    "amount": 16000,
+    "requests": "Arrival around 15:00",
+    "concerns": []
+   },
+   "usage": {
+    "input": 838,
+    "output": 416,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "StayWagon",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "SW-89037"
+    ],
+    "booking_number_text": "SW-89037",
+    "guest_name": "Lucas Silva",
+    "checkin": {
+     "year": 2026,
+     "month": 12,
+     "day": 26,
+     "weekday_text": "Sat",
+     "time": "15:00",
+     "text": "Sat, 26 Dec 2026"
+    },
+    "checkout": {
+     "year": 2026,
+     "month": 12,
+     "day": 27,
+     "weekday_text": "Sun",
+     "time": null,
+     "text": "Sun, 27 Dec 2026"
+    },
+    "nights": 1,
+    "nights_text": "1 night",
+    "rooms": [
+     {
+      "text": "Wakakusa Villa (Entire house)",
+      "guess": "R3",
+      "adults": 2,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "2 adults",
+    "breakfast": "no",
+    "plan": "Room only",
+    "amount": 16000,
+    "requests": "Arrival around 15:00",
+    "concerns": []
+   },
+   "usage": {
+    "input": 838,
+    "output": 405,
+    "thought": 0
+   }
+  }
+ ]
+}

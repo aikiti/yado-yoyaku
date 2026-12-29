@@ -1,0 +1,8351 @@
+{
+ "made": "gen_dummy.js SET=kasou SEED=20261201",
+ "window": [
+  "2026-12-01 00:00",
+  "2027-01-31 23:59"
+ ],
+ "rooms": [
+  {
+   "id": "R1",
+   "name": "暁",
+   "cap": 4
+  },
+  {
+   "id": "R2",
+   "name": "朝霧",
+   "cap": 3
+  },
+  {
+   "id": "R3",
+   "name": "若草",
+   "cap": 5
+  },
+  {
+   "id": "R4",
+   "name": "雫",
+   "cap": 2
+  },
+  {
+   "id": "R5",
+   "name": "しおⅠ",
+   "cap": 3
+  },
+  {
+   "id": "R6",
+   "name": "しおⅡ",
+   "cap": 3
+  },
+  {
+   "id": "R7",
+   "name": "蘭",
+   "cap": 6
+  },
+  {
+   "id": "R8",
+   "name": "桐",
+   "cap": 6
+  },
+  {
+   "id": "R9",
+   "name": "ひなた",
+   "cap": 7
+  }
+ ],
+ "mails": [
+  {
+   "file": "001_tabineko_review.txt",
+   "at": "2026-12-01 10:19",
+   "kind": "not_booking",
+   "expect": "対象外"
+  },
+  {
+   "file": "002_tabineko_review.txt",
+   "at": "2026-12-01 11:34",
+   "kind": "not_booking",
+   "expect": "対象外"
+  },
+  {
+   "file": "003_yukemuri_invoice.txt",
+   "at": "2026-12-02 09:00",
+   "kind": "not_booking",
+   "expect": "対象外"
+  },
+  {
+   "file": "004_soramame_new.txt",
+   "at": "2026-12-02 09:33",
+   "kind": "new",
+   "bid": "b032",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b032",
+    "number": "SM-56184",
+    "guest": "大野 美蘭",
+    "rooms": [
+     {
+      "id": "R3",
+      "adults": 3,
+      "children": 0
+     },
+     {
+      "id": "R5",
+      "adults": 3,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-07",
+    "checkout": "2026-12-08",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "そらまめトラベル"
+   }
+  },
+  {
+   "file": "005_tabineko_new.txt",
+   "at": "2026-12-02 12:26",
+   "kind": "new",
+   "bid": "b074",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b074",
+    "number": "TN-250630",
+    "guest": "北村 理恵",
+    "rooms": [
+     {
+      "id": "R6",
+      "adults": 3,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-02",
+    "checkout": "2027-02-04",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "006_soramame_notice.txt",
+   "at": "2026-12-03 11:00",
+   "kind": "not_booking",
+   "expect": "対象外"
+  },
+  {
+   "file": "007_tabineko_new.txt",
+   "at": "2026-12-03 12:17",
+   "kind": "new",
+   "bid": "b006",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b006",
+    "number": "TN-250140",
+    "guest": "上田 真由美",
+    "rooms": [
+     {
+      "id": "R8",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-26",
+    "checkout": "2026-12-28",
+    "nights": 2,
+    "breakfast": "あり",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "008_tabineko_change.txt",
+   "at": "2026-12-04 00:24",
+   "kind": "change",
+   "bid": "b006",
+   "site": "tabineko",
+   "expect": "要確認",
+   "truth": {
+    "bid": "b006",
+    "number": "TN-250140",
+    "guest": "上田 真由美",
+    "rooms": [
+     {
+      "id": "R6",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-26",
+    "checkout": "2026-12-28",
+    "nights": 2,
+    "breakfast": "あり",
+    "channel": "たびねこ予約"
+   },
+   "changed": [
+    "room"
+   ],
+   "fix": {
+    "set": {},
+    "why": "部屋の組が変わる変更"
+   },
+   "provisional": {
+    "room": "R6",
+    "checkin": "2026-12-26",
+    "checkout": "2026-12-28"
+   },
+   "prevRoom": "R8"
+  },
+  {
+   "file": "009_soramame_new.txt",
+   "at": "2026-12-04 10:32",
+   "kind": "new",
+   "bid": "b045",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b045",
+    "number": "SM-56271",
+    "guest": "斉藤 修",
+    "rooms": [
+     {
+      "id": "R1",
+      "adults": 4,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-03",
+    "checkout": "2027-02-04",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "そらまめトラベル"
+   }
+  },
+  {
+   "file": "010_tabineko_new.txt",
+   "at": "2026-12-04 10:40",
+   "kind": "new",
+   "bid": "b098",
+   "site": "tabineko",
+   "expect": "要確認",
+   "truth": {
+    "bid": "b098",
+    "number": "TN-250727",
+    "guest": "岡本 真由美",
+    "rooms": [
+     {
+      "id": "R9",
+      "adults": 4,
+      "children": 1
+     }
+    ],
+    "checkin": "2027-02-08",
+    "checkout": "2027-02-10",
+    "nights": 2,
+    "breakfast": "あり",
+    "channel": "たびねこ予約"
+   },
+   "fix": {
+    "set": {
+     "部屋番号": "R9"
+    },
+    "why": "別名にない部屋の名前"
+   },
+   "provisional": {
+    "floating": true,
+    "checkin": "2027-02-08",
+    "checkout": "2027-02-10"
+   }
+  },
+  {
+   "file": "011_tabineko_new.txt",
+   "at": "2026-12-04 11:23",
+   "kind": "new",
+   "bid": "b068",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b068",
+    "number": "TN-250549",
+    "guest": "宮本 拓也",
+    "rooms": [
+     {
+      "id": "R4",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-13",
+    "checkout": "2026-12-15",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "012_tabineko_new.txt",
+   "at": "2026-12-05 00:03",
+   "kind": "new",
+   "bid": "b020",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b020",
+    "number": "TN-250233",
+    "guest": "Liam Fischer",
+    "rooms": [
+     {
+      "id": "R3",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-05",
+    "checkout": "2026-12-06",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "013_staywagon_new.txt",
+   "at": "2026-12-05 08:36",
+   "kind": "new",
+   "bid": "b003",
+   "site": "staywagon",
+   "expect": "登録",
+   "truth": {
+    "bid": "b003",
+    "number": "SW-89037",
+    "guest": "Lucas Silva",
+    "rooms": [
+     {
+      "id": "R3",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-26",
+    "checkout": "2026-12-27",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "StayWagon"
+   }
+  },
+  {
+   "file": "014_tabineko_change.txt",
+   "at": "2026-12-05 13:57",
+   "kind": "change",
+   "bid": "b068",
+   "site": "tabineko",
+   "expect": "要確認",
+   "truth": {
+    "bid": "b068",
+    "number": "TN-250549",
+    "guest": "宮本 拓也",
+    "rooms": [
+     {
+      "id": "R6",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-13",
+    "checkout": "2026-12-15",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   },
+   "changed": [
+    "room"
+   ],
+   "fix": {
+    "set": {},
+    "why": "部屋の組が変わる変更"
+   },
+   "provisional": {
+    "room": "R6",
+    "checkin": "2026-12-13",
+    "checkout": "2026-12-15"
+   },
+   "prevRoom": "R4"
+  },
+  {
+   "file": "015_nekonote_new.txt",
+   "at": "2026-12-05 22:58",
+   "kind": "new",
+   "bid": "b005",
+   "site": "nekonote",
+   "expect": "要確認",
+   "truth": {
+    "bid": "b005",
+    "number": "KM-10520",
+    "guest": "渡部 修",
+    "rooms": [
+     {
+      "id": "R7",
+      "adults": 3,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-26",
+    "checkout": "2026-12-27",
+    "nights": 1,
+    "breakfast": "あり",
+    "channel": "ねこのて予約エンジン"
+   },
+   "fix": {
+    "set": {
+     "部屋番号": "R7"
+    },
+    "why": "施設名だけでは部屋を決めない"
+   },
+   "provisional": {
+    "floating": true,
+    "checkin": "2026-12-26",
+    "checkout": "2026-12-27"
+   }
+  },
+  {
+   "file": "016_nekonote_change.txt",
+   "at": "2026-12-06 01:01",
+   "kind": "change",
+   "bid": "b005",
+   "site": "nekonote",
+   "expect": "要確認",
+   "truth": {
+    "bid": "b005",
+    "number": "KM-10520",
+    "guest": "渡部 修",
+    "rooms": [
+     {
+      "id": "R7",
+      "adults": 3,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-24",
+    "checkout": "2026-12-25",
+    "nights": 1,
+    "breakfast": "あり",
+    "channel": "ねこのて予約エンジン"
+   },
+   "changed": [
+    "dates"
+   ],
+   "fix": {
+    "set": {
+     "部屋番号": "R7"
+    },
+    "why": "施設名だけでは部屋を決めない"
+   },
+   "provisional": {
+    "floating": true,
+    "checkin": "2026-12-24",
+    "checkout": "2026-12-25"
+   }
+  },
+  {
+   "file": "017_staywagon_new.txt",
+   "at": "2026-12-07 08:20",
+   "kind": "new",
+   "bid": "b102",
+   "site": "staywagon",
+   "expect": "要確認",
+   "truth": {
+    "bid": "b102",
+    "number": "SW-89408",
+    "guest": "Leo Martin",
+    "rooms": [
+     {
+      "id": "R2",
+      "adults": 2,
+      "children": 1
+     }
+    ],
+    "checkin": "2027-01-09",
+    "checkout": "2027-01-11",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "StayWagon"
+   },
+   "fix": {
+    "set": {
+     "チェックイン日": "2027-01-09",
+     "チェックアウト日": "2027-01-11"
+    },
+    "why": "日と月の順番があいまい"
+   },
+   "provisional": {
+    "room": "R2",
+    "checkin": "2027-01-09",
+    "checkout": "2027-01-11"
+   }
+  },
+  {
+   "file": "018_soramame_new.txt",
+   "at": "2026-12-07 10:06",
+   "kind": "new",
+   "bid": "b007",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b007",
+    "number": "SM-56012",
+    "guest": "岡本 浩二",
+    "rooms": [
+     {
+      "id": "R9",
+      "adults": 2,
+      "children": 4
+     }
+    ],
+    "checkin": "2026-12-26",
+    "checkout": "2026-12-27",
+    "nights": 1,
+    "breakfast": "あり",
+    "channel": "そらまめトラベル"
+   }
+  },
+  {
+   "file": "019_soramame_new.txt",
+   "at": "2026-12-08 10:42",
+   "kind": "new",
+   "bid": "b049",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b049",
+    "number": "SM-56324",
+    "guest": "平野 浩二",
+    "rooms": [
+     {
+      "id": "R4",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-14",
+    "checkout": "2027-02-16",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "そらまめトラベル"
+   }
+  },
+  {
+   "file": "020_soramame_new_dup.txt",
+   "at": "2026-12-08 11:02",
+   "kind": "new",
+   "bid": "b049",
+   "site": "soramame",
+   "expect": "読み飛ばし",
+   "duplicateOf": "019_soramame_new.txt",
+   "truth": {
+    "bid": "b049",
+    "number": "SM-56324",
+    "guest": "平野 浩二",
+    "rooms": [
+     {
+      "id": "R4",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-14",
+    "checkout": "2027-02-16",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "そらまめトラベル"
+   }
+  },
+  {
+   "file": "021_staywagon_new.txt",
+   "at": "2026-12-08 23:58",
+   "kind": "new",
+   "bid": "b021",
+   "site": "staywagon",
+   "expect": "登録",
+   "truth": {
+    "bid": "b021",
+    "number": "SW-89067",
+    "guest": "Mia Fischer",
+    "rooms": [
+     {
+      "id": "R4",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-09",
+    "checkout": "2026-12-11",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "StayWagon"
+   }
+  },
+  {
+   "file": "022_form_new.txt",
+   "at": "2026-12-09 01:21",
+   "kind": "new",
+   "bid": "b081",
+   "site": "form",
+   "expect": "登録",
+   "truth": {
+    "bid": "b081",
+    "number": null,
+    "guest": "青木 美穂",
+    "rooms": [
+     {
+      "id": "R3",
+      "adults": 4,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-17",
+    "checkout": "2026-12-18",
+    "nights": 1,
+    "breakfast": "あり",
+    "channel": "見本の宿 公式 予約フォーム"
+   }
+  },
+  {
+   "file": "023_nekonote_new.txt",
+   "at": "2026-12-09 08:29",
+   "kind": "new",
+   "bid": "b009",
+   "site": "nekonote",
+   "expect": "登録",
+   "truth": {
+    "bid": "b009",
+    "number": "KM-10569",
+    "guest": "松井 恵子",
+    "rooms": [
+     {
+      "id": "R6",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-30",
+    "checkout": "2027-01-02",
+    "nights": 3,
+    "breakfast": "なし",
+    "channel": "ねこのて予約エンジン"
+   }
+  },
+  {
+   "file": "024_tabineko_change.txt",
+   "at": "2026-12-09 14:25",
+   "kind": "change",
+   "bid": "b103",
+   "site": "tabineko",
+   "expect": "要確認",
+   "truth": {
+    "bid": "b103",
+    "number": "TN-238000",
+    "guest": "斉藤 麻衣",
+    "rooms": [
+     {
+      "id": "R8",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-07",
+    "checkout": "2027-01-08",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   },
+   "changed": [
+    "dates"
+   ],
+   "fix": {
+    "set": {
+     "種類": "新規"
+    },
+    "why": "変更の元の予約が台帳にない"
+   },
+   "waitHours": 24,
+   "provisional": {
+    "room": "R8",
+    "checkin": "2027-01-07",
+    "checkout": "2027-01-08"
+   }
+  },
+  {
+   "file": "025_tabineko_new.txt",
+   "at": "2026-12-10 16:11",
+   "kind": "new",
+   "bid": "b001",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b001",
+    "number": "TN-250136",
+    "guest": "横山 麻衣",
+    "rooms": [
+     {
+      "id": "R1",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-26",
+    "checkout": "2026-12-27",
+    "nights": 1,
+    "breakfast": "あり",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "026_staywagon_new.txt",
+   "at": "2026-12-10 20:18",
+   "kind": "new",
+   "bid": "b038",
+   "site": "staywagon",
+   "expect": "登録",
+   "truth": {
+    "bid": "b038",
+    "number": "SW-89085",
+    "guest": "Lucas Taylor",
+    "rooms": [
+     {
+      "id": "R2",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-20",
+    "checkout": "2027-01-22",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "StayWagon"
+   }
+  },
+  {
+   "file": "027_staywagon_new.txt",
+   "at": "2026-12-10 20:29",
+   "kind": "new",
+   "bid": "b011",
+   "site": "staywagon",
+   "expect": "登録",
+   "truth": {
+    "bid": "b011",
+    "number": "SW-89043",
+    "guest": "Chloe Walker",
+    "rooms": [
+     {
+      "id": "R2",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-31",
+    "checkout": "2027-01-03",
+    "nights": 3,
+    "breakfast": "あり",
+    "channel": "StayWagon"
+   }
+  },
+  {
+   "file": "028_soramame_change.txt",
+   "at": "2026-12-10 20:30",
+   "kind": "change",
+   "bid": "b045",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b045",
+    "number": "SM-56271",
+    "guest": "斉藤 修",
+    "rooms": [
+     {
+      "id": "R1",
+      "adults": 4,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-01",
+    "checkout": "2027-02-02",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "そらまめトラベル"
+   },
+   "changed": [
+    "dates"
+   ]
+  },
+  {
+   "file": "029_nekonote_new.txt",
+   "at": "2026-12-10 22:54",
+   "kind": "new",
+   "bid": "b008",
+   "site": "nekonote",
+   "expect": "登録",
+   "truth": {
+    "bid": "b008",
+    "number": "KM-10545",
+    "guest": "宮本 理恵",
+    "rooms": [
+     {
+      "id": "R5",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-30",
+    "checkout": "2027-01-02",
+    "nights": 3,
+    "breakfast": "なし",
+    "channel": "ねこのて予約エンジン"
+   },
+   "overlapWith": "b096"
+  },
+  {
+   "file": "030_nekonote_new_dup.txt",
+   "at": "2026-12-10 23:00",
+   "kind": "new",
+   "bid": "b008",
+   "site": "nekonote",
+   "expect": "読み飛ばし",
+   "duplicateOf": "029_nekonote_new.txt",
+   "truth": {
+    "bid": "b008",
+    "number": "KM-10545",
+    "guest": "宮本 理恵",
+    "rooms": [
+     {
+      "id": "R5",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-30",
+    "checkout": "2027-01-02",
+    "nights": 3,
+    "breakfast": "なし",
+    "channel": "ねこのて予約エンジン"
+   }
+  },
+  {
+   "file": "031_soramame_new.txt",
+   "at": "2026-12-11 05:52",
+   "kind": "new",
+   "bid": "b022",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b022",
+    "number": "SM-56091",
+    "guest": "坂口 誠",
+    "rooms": [
+     {
+      "id": "R4",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-11",
+    "checkout": "2026-12-12",
+    "nights": 1,
+    "breakfast": "あり",
+    "channel": "そらまめトラベル"
+   }
+  },
+  {
+   "file": "032_staywagon_new.txt",
+   "at": "2026-12-11 14:22",
+   "kind": "new",
+   "bid": "b015",
+   "site": "staywagon",
+   "expect": "登録",
+   "truth": {
+    "bid": "b015",
+    "number": "SW-89054",
+    "guest": "Leo Wilson",
+    "rooms": [
+     {
+      "id": "R8",
+      "adults": 4,
+      "children": 2
+     }
+    ],
+    "checkin": "2026-12-30",
+    "checkout": "2027-01-02",
+    "nights": 3,
+    "breakfast": "なし",
+    "channel": "StayWagon"
+   }
+  },
+  {
+   "file": "033_tabineko_review.txt",
+   "at": "2026-12-11 15:42",
+   "kind": "not_booking",
+   "expect": "対象外"
+  },
+  {
+   "file": "034_soramame_change.txt",
+   "at": "2026-12-12 09:55",
+   "kind": "change",
+   "bid": "b049",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b049",
+    "number": "SM-56324",
+    "guest": "平野 浩二",
+    "rooms": [
+     {
+      "id": "R4",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-15",
+    "checkout": "2027-02-17",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "そらまめトラベル"
+   },
+   "changed": [
+    "dates"
+   ]
+  },
+  {
+   "file": "035_staywagon_new.txt",
+   "at": "2026-12-12 12:49",
+   "kind": "new",
+   "bid": "b096",
+   "site": "staywagon",
+   "expect": "登録",
+   "truth": {
+    "bid": "b096",
+    "number": "SW-89380",
+    "guest": "Olivia Taylor",
+    "rooms": [
+     {
+      "id": "R5",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-31",
+    "checkout": "2027-01-01",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "StayWagon"
+   },
+   "overlapWith": "b008"
+  },
+  {
+   "file": "036_yukemuri_new.txt",
+   "at": "2026-12-12 15:07",
+   "kind": "new",
+   "bid": "b092",
+   "site": "yukemuri",
+   "expect": "登録",
+   "truth": {
+    "bid": "b092",
+    "number": "YK-7963",
+    "guest": "安田 和也",
+    "rooms": [
+     {
+      "id": "R3",
+      "adults": 3,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-05",
+    "checkout": "2027-01-06",
+    "nights": 1,
+    "breakfast": "あり",
+    "channel": "ゆけむりネット"
+   }
+  },
+  {
+   "file": "037_yukemuri_new_dup.txt",
+   "at": "2026-12-12 15:42",
+   "kind": "new",
+   "bid": "b092",
+   "site": "yukemuri",
+   "expect": "読み飛ばし",
+   "duplicateOf": "036_yukemuri_new.txt",
+   "truth": {
+    "bid": "b092",
+    "number": "YK-7963",
+    "guest": "安田 和也",
+    "rooms": [
+     {
+      "id": "R3",
+      "adults": 3,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-05",
+    "checkout": "2027-01-06",
+    "nights": 1,
+    "breakfast": "あり",
+    "channel": "ゆけむりネット"
+   }
+  },
+  {
+   "file": "038_yukemuri_new.txt",
+   "at": "2026-12-12 16:42",
+   "kind": "new",
+   "bid": "b004",
+   "site": "yukemuri",
+   "expect": "登録",
+   "truth": {
+    "bid": "b004",
+    "number": "YK-7915",
+    "guest": "浜田 美穂",
+    "rooms": [
+     {
+      "id": "R4",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-26",
+    "checkout": "2026-12-29",
+    "nights": 3,
+    "breakfast": "なし",
+    "channel": "ゆけむりネット"
+   }
+  },
+  {
+   "file": "039_soramame_new.txt",
+   "at": "2026-12-13 17:20",
+   "kind": "new",
+   "bid": "b002",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b002",
+    "number": "SM-56005",
+    "guest": "岡本 恵子",
+    "rooms": [
+     {
+      "id": "R2",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-26",
+    "checkout": "2026-12-28",
+    "nights": 2,
+    "breakfast": "あり",
+    "channel": "そらまめトラベル"
+   }
+  },
+  {
+   "file": "040_soramame_new.txt",
+   "at": "2026-12-13 19:08",
+   "kind": "new",
+   "bid": "b029",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b029",
+    "number": "SM-56156",
+    "guest": "山内 友美",
+    "rooms": [
+     {
+      "id": "R3",
+      "adults": 2,
+      "children": 0
+     },
+     {
+      "id": "R7",
+      "adults": 2,
+      "children": 1
+     }
+    ],
+    "checkin": "2027-02-02",
+    "checkout": "2027-02-04",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "そらまめトラベル"
+   }
+  },
+  {
+   "file": "041_yukemuri_new.txt",
+   "at": "2026-12-14 06:07",
+   "kind": "new",
+   "bid": "b023",
+   "site": "yukemuri",
+   "expect": "登録",
+   "truth": {
+    "bid": "b023",
+    "number": "YK-7928",
+    "guest": "上田 和也",
+    "rooms": [
+     {
+      "id": "R7",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-14",
+    "checkout": "2026-12-15",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "ゆけむりネット"
+   }
+  },
+  {
+   "file": "042_soramame_new.txt",
+   "at": "2026-12-14 17:35",
+   "kind": "new",
+   "bid": "b010",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b010",
+    "number": "SM-56046",
+    "guest": "野口 拓也",
+    "rooms": [
+     {
+      "id": "R1",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-31",
+    "checkout": "2027-01-03",
+    "nights": 3,
+    "breakfast": "なし",
+    "channel": "そらまめトラベル"
+   }
+  },
+  {
+   "file": "043_staywagon_cancel.txt",
+   "at": "2026-12-15 04:55",
+   "kind": "cancel",
+   "bid": "b003",
+   "site": "staywagon",
+   "expect": "登録",
+   "truth": null,
+   "cancelled": {
+    "bid": "b003",
+    "number": "SW-89037",
+    "guest": "Lucas Silva",
+    "rooms": [
+     {
+      "id": "R3",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-26",
+    "checkout": "2026-12-27",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "StayWagon"
+   }
+  },
+  {
+   "file": "044_nekonote_en_new.txt",
+   "at": "2026-12-15 14:05",
+   "kind": "new",
+   "bid": "b056",
+   "site": "nekonote_en",
+   "expect": "登録",
+   "truth": {
+    "bid": "b056",
+    "number": "KM-10774",
+    "guest": "Mia Dubois",
+    "rooms": [
+     {
+      "id": "R2",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-11",
+    "checkout": "2027-01-12",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "Nekonote Booking Engine"
+   }
+  },
+  {
+   "file": "045_tabineko_new.txt",
+   "at": "2026-12-16 10:37",
+   "kind": "new",
+   "bid": "b039",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b039",
+    "number": "TN-250323",
+    "guest": "竹内 麻衣",
+    "rooms": [
+     {
+      "id": "R8",
+      "adults": 6,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-24",
+    "checkout": "2026-12-26",
+    "nights": 2,
+    "breakfast": "あり",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "046_nekonote_new.txt",
+   "at": "2026-12-16 12:45",
+   "kind": "new",
+   "bid": "b042",
+   "site": "nekonote",
+   "expect": "登録",
+   "truth": {
+    "bid": "b042",
+    "number": "KM-10695",
+    "guest": "橋本 誠",
+    "rooms": [
+     {
+      "id": "R9",
+      "adults": 4,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-23",
+    "checkout": "2026-12-24",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "ねこのて予約エンジン"
+   }
+  },
+  {
+   "file": "047_soramame_new.txt",
+   "at": "2026-12-16 20:07",
+   "kind": "new",
+   "bid": "b059",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b059",
+    "number": "SM-56350",
+    "guest": "島田 修",
+    "rooms": [
+     {
+      "id": "R5",
+      "adults": 2,
+      "children": 1
+     }
+    ],
+    "checkin": "2027-01-02",
+    "checkout": "2027-01-03",
+    "nights": 1,
+    "breakfast": "あり",
+    "channel": "そらまめトラベル"
+   }
+  },
+  {
+   "file": "048_tabineko_cancel.txt",
+   "at": "2026-12-16 21:26",
+   "kind": "cancel",
+   "bid": "b039",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": null,
+   "cancelled": {
+    "bid": "b039",
+    "number": "TN-250323",
+    "guest": "竹内 麻衣",
+    "rooms": [
+     {
+      "id": "R8",
+      "adults": 6,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-24",
+    "checkout": "2026-12-26",
+    "nights": 2,
+    "breakfast": "あり",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "049_tabineko_new.txt",
+   "at": "2026-12-17 08:28",
+   "kind": "new",
+   "bid": "b013",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b013",
+    "number": "TN-250164",
+    "guest": "平野 大樹",
+    "rooms": [
+     {
+      "id": "R4",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-29",
+    "checkout": "2027-01-01",
+    "nights": 3,
+    "breakfast": "あり",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "050_soramame_new.txt",
+   "at": "2026-12-17 20:15",
+   "kind": "new",
+   "bid": "b097",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b097",
+    "number": "SM-56503",
+    "guest": "前川 亮",
+    "rooms": [
+     {
+      "id": "R1",
+      "adults": 4,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-21",
+    "checkout": "2026-12-22",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "そらまめトラベル"
+   }
+  },
+  {
+   "file": "051_soramame_change.txt",
+   "at": "2026-12-18 04:57",
+   "kind": "change",
+   "bid": "b010",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b010",
+    "number": "SM-56046",
+    "guest": "野口 拓也",
+    "rooms": [
+     {
+      "id": "R1",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-01",
+    "checkout": "2027-01-04",
+    "nights": 3,
+    "breakfast": "なし",
+    "channel": "そらまめトラベル"
+   },
+   "changed": [
+    "dates"
+   ]
+  },
+  {
+   "file": "052_staywagon_cancel.txt",
+   "at": "2026-12-18 11:17",
+   "kind": "cancel",
+   "bid": "b011",
+   "site": "staywagon",
+   "expect": "登録",
+   "truth": null,
+   "cancelled": {
+    "bid": "b011",
+    "number": "SW-89043",
+    "guest": "Chloe Walker",
+    "rooms": [
+     {
+      "id": "R2",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-31",
+    "checkout": "2027-01-03",
+    "nights": 3,
+    "breakfast": "あり",
+    "channel": "StayWagon"
+   }
+  },
+  {
+   "file": "053_nekonote_new.txt",
+   "at": "2026-12-18 11:20",
+   "kind": "new",
+   "bid": "b028",
+   "site": "nekonote",
+   "expect": "登録",
+   "truth": {
+    "bid": "b028",
+    "number": "KM-10650",
+    "guest": "片山 早紀",
+    "rooms": [
+     {
+      "id": "R5",
+      "adults": 3,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-15",
+    "checkout": "2027-01-17",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "ねこのて予約エンジン"
+   }
+  },
+  {
+   "file": "054_staywagon_change.txt",
+   "at": "2026-12-19 05:43",
+   "kind": "change",
+   "bid": "b015",
+   "site": "staywagon",
+   "expect": "登録",
+   "truth": {
+    "bid": "b015",
+    "number": "SW-89054",
+    "guest": "Leo Wilson",
+    "rooms": [
+     {
+      "id": "R8",
+      "adults": 4,
+      "children": 2
+     }
+    ],
+    "checkin": "2026-12-31",
+    "checkout": "2027-01-03",
+    "nights": 3,
+    "breakfast": "なし",
+    "channel": "StayWagon"
+   },
+   "changed": [
+    "dates"
+   ]
+  },
+  {
+   "file": "055_tabineko_new.txt",
+   "at": "2026-12-19 13:12",
+   "kind": "new",
+   "bid": "b100",
+   "site": "tabineko",
+   "expect": "要確認",
+   "truth": {
+    "bid": "b100",
+    "number": "TN-250740",
+    "guest": "中島 誠",
+    "rooms": [
+     {
+      "id": "R1",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-06",
+    "checkout": "2027-01-07",
+    "nights": 1,
+    "breakfast": "あり",
+    "channel": "たびねこ予約"
+   },
+   "fix": {
+    "set": {
+     "チェックアウト日": "2027-01-07",
+     "泊数": 1
+    },
+    "why": "泊数と日付が合わない"
+   },
+   "provisional": {
+    "room": "R1",
+    "checkin": "2027-01-06",
+    "checkout": "2027-01-07"
+   }
+  },
+  {
+   "file": "056_yukemuri_new.txt",
+   "at": "2026-12-19 16:16",
+   "kind": "new",
+   "bid": "b064",
+   "site": "yukemuri",
+   "expect": "登録",
+   "truth": {
+    "bid": "b064",
+    "number": "YK-7934",
+    "guest": "橋本 和也",
+    "rooms": [
+     {
+      "id": "R5",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-24",
+    "checkout": "2027-02-25",
+    "nights": 1,
+    "breakfast": "あり",
+    "channel": "ゆけむりネット"
+   }
+  },
+  {
+   "file": "057_tabineko_new.txt",
+   "at": "2026-12-19 18:29",
+   "kind": "new",
+   "bid": "b014",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b014",
+    "number": "TN-250179",
+    "guest": "横山 陽子",
+    "rooms": [
+     {
+      "id": "R7",
+      "adults": 5,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-31",
+    "checkout": "2027-01-03",
+    "nights": 3,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "058_yukemuri_cancel.txt",
+   "at": "2026-12-20 03:04",
+   "kind": "cancel",
+   "bid": "b064",
+   "site": "yukemuri",
+   "expect": "登録",
+   "truth": null,
+   "cancelled": {
+    "bid": "b064",
+    "number": "YK-7934",
+    "guest": "橋本 和也",
+    "rooms": [
+     {
+      "id": "R5",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-24",
+    "checkout": "2027-02-25",
+    "nights": 1,
+    "breakfast": "あり",
+    "channel": "ゆけむりネット"
+   }
+  },
+  {
+   "file": "059_tabineko_change.txt",
+   "at": "2026-12-20 10:39",
+   "kind": "change",
+   "bid": "b001",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b001",
+    "number": "TN-250136",
+    "guest": "横山 麻衣",
+    "rooms": [
+     {
+      "id": "R1",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-24",
+    "checkout": "2026-12-25",
+    "nights": 1,
+    "breakfast": "あり",
+    "channel": "たびねこ予約"
+   },
+   "changed": [
+    "dates"
+   ]
+  },
+  {
+   "file": "060_staywagon_change.txt",
+   "at": "2026-12-20 14:14",
+   "kind": "change",
+   "bid": "b038",
+   "site": "staywagon",
+   "expect": "登録",
+   "truth": {
+    "bid": "b038",
+    "number": "SW-89085",
+    "guest": "Lucas Taylor",
+    "rooms": [
+     {
+      "id": "R2",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-21",
+    "checkout": "2027-01-23",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "StayWagon"
+   },
+   "changed": [
+    "dates"
+   ]
+  },
+  {
+   "file": "061_tabineko_review.txt",
+   "at": "2026-12-20 19:56",
+   "kind": "not_booking",
+   "expect": "対象外"
+  },
+  {
+   "file": "062_yukemuri_cancel.txt",
+   "at": "2026-12-20 21:15",
+   "kind": "cancel",
+   "bid": "b004",
+   "site": "yukemuri",
+   "expect": "登録",
+   "truth": null,
+   "cancelled": {
+    "bid": "b004",
+    "number": "YK-7915",
+    "guest": "浜田 美穂",
+    "rooms": [
+     {
+      "id": "R4",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-26",
+    "checkout": "2026-12-29",
+    "nights": 3,
+    "breakfast": "なし",
+    "channel": "ゆけむりネット"
+   }
+  },
+  {
+   "file": "063_soramame_new.txt",
+   "at": "2026-12-20 21:32",
+   "kind": "new",
+   "bid": "b071",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b071",
+    "number": "SM-56407",
+    "guest": "渡部 隆之",
+    "rooms": [
+     {
+      "id": "R1",
+      "adults": 2,
+      "children": 1
+     }
+    ],
+    "checkin": "2026-12-27",
+    "checkout": "2026-12-31",
+    "nights": 4,
+    "breakfast": "あり",
+    "channel": "そらまめトラベル"
+   },
+   "overlapWith": "b093"
+  },
+  {
+   "file": "064_soramame_new_dup.txt",
+   "at": "2026-12-20 21:35",
+   "kind": "new",
+   "bid": "b071",
+   "site": "soramame",
+   "expect": "読み飛ばし",
+   "duplicateOf": "063_soramame_new.txt",
+   "truth": {
+    "bid": "b071",
+    "number": "SM-56407",
+    "guest": "渡部 隆之",
+    "rooms": [
+     {
+      "id": "R1",
+      "adults": 2,
+      "children": 1
+     }
+    ],
+    "checkin": "2026-12-27",
+    "checkout": "2026-12-31",
+    "nights": 4,
+    "breakfast": "あり",
+    "channel": "そらまめトラベル"
+   }
+  },
+  {
+   "file": "065_tabineko_cancel.txt",
+   "at": "2026-12-21 04:20",
+   "kind": "cancel",
+   "bid": "b013",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": null,
+   "cancelled": {
+    "bid": "b013",
+    "number": "TN-250164",
+    "guest": "平野 大樹",
+    "rooms": [
+     {
+      "id": "R4",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-29",
+    "checkout": "2027-01-01",
+    "nights": 3,
+    "breakfast": "あり",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "066_soramame_cancel.txt",
+   "at": "2026-12-21 05:31",
+   "kind": "cancel",
+   "bid": "b097",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": null,
+   "cancelled": {
+    "bid": "b097",
+    "number": "SM-56503",
+    "guest": "前川 亮",
+    "rooms": [
+     {
+      "id": "R1",
+      "adults": 4,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-21",
+    "checkout": "2026-12-22",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "そらまめトラベル"
+   }
+  },
+  {
+   "file": "067_nekonote_cancel.txt",
+   "at": "2026-12-21 11:37",
+   "kind": "cancel",
+   "bid": "b009",
+   "site": "nekonote",
+   "expect": "登録",
+   "truth": null,
+   "cancelled": {
+    "bid": "b009",
+    "number": "KM-10569",
+    "guest": "松井 恵子",
+    "rooms": [
+     {
+      "id": "R6",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-30",
+    "checkout": "2027-01-02",
+    "nights": 3,
+    "breakfast": "なし",
+    "channel": "ねこのて予約エンジン"
+   }
+  },
+  {
+   "file": "068_staywagon_cancel.txt",
+   "at": "2026-12-22 06:27",
+   "kind": "cancel",
+   "bid": "b038",
+   "site": "staywagon",
+   "expect": "登録",
+   "truth": null,
+   "cancelled": {
+    "bid": "b038",
+    "number": "SW-89085",
+    "guest": "Lucas Taylor",
+    "rooms": [
+     {
+      "id": "R2",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-21",
+    "checkout": "2027-01-23",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "StayWagon"
+   }
+  },
+  {
+   "file": "069_soramame_cancel.txt",
+   "at": "2026-12-22 11:14",
+   "kind": "cancel",
+   "bid": "b029",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": null,
+   "cancelled": {
+    "bid": "b029",
+    "number": "SM-56156",
+    "guest": "山内 友美",
+    "rooms": [
+     {
+      "id": "R3",
+      "adults": 2,
+      "children": 0
+     },
+     {
+      "id": "R7",
+      "adults": 2,
+      "children": 1
+     }
+    ],
+    "checkin": "2027-02-02",
+    "checkout": "2027-02-04",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "そらまめトラベル"
+   }
+  },
+  {
+   "file": "070_nekonote_new.txt",
+   "at": "2026-12-22 15:49",
+   "kind": "new",
+   "bid": "b036",
+   "site": "nekonote",
+   "expect": "登録",
+   "truth": {
+    "bid": "b036",
+    "number": "KM-10678",
+    "guest": "川口 由香",
+    "rooms": [
+     {
+      "id": "R3",
+      "adults": 2,
+      "children": 1
+     }
+    ],
+    "checkin": "2027-01-17",
+    "checkout": "2027-01-18",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "ねこのて予約エンジン"
+   }
+  },
+  {
+   "file": "071_soramame_change.txt",
+   "at": "2026-12-22 16:21",
+   "kind": "change",
+   "bid": "b105",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b105",
+    "number": "SM-56551",
+    "guest": "山内 理恵",
+    "rooms": [
+     {
+      "id": "R8",
+      "adults": 3,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-12",
+    "checkout": "2027-01-15",
+    "nights": 3,
+    "breakfast": "あり",
+    "channel": "そらまめトラベル"
+   },
+   "changed": [
+    "dates"
+   ],
+   "early": true
+  },
+  {
+   "file": "072_soramame_new.txt",
+   "at": "2026-12-22 16:30",
+   "kind": "new",
+   "bid": "b105",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b105",
+    "number": "SM-56551",
+    "guest": "山内 理恵",
+    "rooms": [
+     {
+      "id": "R8",
+      "adults": 3,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-11",
+    "checkout": "2027-01-14",
+    "nights": 3,
+    "breakfast": "あり",
+    "channel": "そらまめトラベル"
+   }
+  },
+  {
+   "file": "073_soramame_new.txt",
+   "at": "2026-12-22 16:52",
+   "kind": "new",
+   "bid": "b017",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b017",
+    "number": "SM-56074",
+    "guest": "野口 真由美",
+    "rooms": [
+     {
+      "id": "R6",
+      "adults": 3,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-02",
+    "checkout": "2027-01-04",
+    "nights": 2,
+    "breakfast": "あり",
+    "channel": "そらまめトラベル"
+   }
+  },
+  {
+   "file": "074_tabineko_new.txt",
+   "at": "2026-12-22 20:07",
+   "kind": "new",
+   "bid": "b087",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b087",
+    "number": "TN-250680",
+    "guest": "山内 浩二",
+    "rooms": [
+     {
+      "id": "R8",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-18",
+    "checkout": "2027-01-19",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "075_tabineko_new.txt",
+   "at": "2026-12-22 22:17",
+   "kind": "new",
+   "bid": "b053",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b053",
+    "number": "TN-250436",
+    "guest": "北村 拓也",
+    "rooms": [
+     {
+      "id": "R6",
+      "adults": 3,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-21",
+    "checkout": "2027-02-23",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "076_tabineko_new.txt",
+   "at": "2026-12-23 10:41",
+   "kind": "new",
+   "bid": "b016",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b016",
+    "number": "TN-250204",
+    "guest": "中島 陽子",
+    "rooms": [
+     {
+      "id": "R9",
+      "adults": 3,
+      "children": 4
+     }
+    ],
+    "checkin": "2026-12-31",
+    "checkout": "2027-01-03",
+    "nights": 3,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "077_nekonote_new.txt",
+   "at": "2026-12-23 11:09",
+   "kind": "new",
+   "bid": "b082",
+   "site": "nekonote",
+   "expect": "登録",
+   "truth": {
+    "bid": "b082",
+    "number": "KM-10854",
+    "guest": "横山 千尋",
+    "rooms": [
+     {
+      "id": "R3",
+      "adults": 4,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-12",
+    "checkout": "2027-02-14",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "ねこのて予約エンジン"
+   }
+  },
+  {
+   "file": "078_tabineko_new.txt",
+   "at": "2026-12-24 04:51",
+   "kind": "new",
+   "bid": "b093",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b093",
+    "number": "TN-250716",
+    "guest": "石井 恵子",
+    "rooms": [
+     {
+      "id": "R1",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-28",
+    "checkout": "2026-12-29",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   },
+   "overlapWith": "b071"
+  },
+  {
+   "file": "079_staywagon_cancel.txt",
+   "at": "2026-12-24 14:02",
+   "kind": "cancel",
+   "bid": "b015",
+   "site": "staywagon",
+   "expect": "登録",
+   "truth": null,
+   "cancelled": {
+    "bid": "b015",
+    "number": "SW-89054",
+    "guest": "Leo Wilson",
+    "rooms": [
+     {
+      "id": "R8",
+      "adults": 4,
+      "children": 2
+     }
+    ],
+    "checkin": "2026-12-31",
+    "checkout": "2027-01-03",
+    "nights": 3,
+    "breakfast": "なし",
+    "channel": "StayWagon"
+   }
+  },
+  {
+   "file": "080_tabineko_new.txt",
+   "at": "2026-12-24 16:45",
+   "kind": "new",
+   "bid": "b012",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b012",
+    "number": "TN-250145",
+    "guest": "島田 直樹",
+    "rooms": [
+     {
+      "id": "R3",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2026-12-29",
+    "checkout": "2027-01-01",
+    "nights": 3,
+    "breakfast": "あり",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "081_soramame_new.txt",
+   "at": "2026-12-24 21:23",
+   "kind": "new",
+   "bid": "b030",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b030",
+    "number": "SM-56164",
+    "guest": "堀 拓也",
+    "rooms": [
+     {
+      "id": "R4",
+      "adults": 1,
+      "children": 0
+     },
+     {
+      "id": "R9",
+      "adults": 6,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-10",
+    "checkout": "2027-01-13",
+    "nights": 3,
+    "breakfast": "なし",
+    "channel": "そらまめトラベル"
+   }
+  },
+  {
+   "file": "082_nekonote_cancel.txt",
+   "at": "2026-12-25 06:23",
+   "kind": "cancel",
+   "bid": "b028",
+   "site": "nekonote",
+   "expect": "登録",
+   "truth": null,
+   "cancelled": {
+    "bid": "b028",
+    "number": "KM-10650",
+    "guest": "片山 早紀",
+    "rooms": [
+     {
+      "id": "R5",
+      "adults": 3,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-15",
+    "checkout": "2027-01-17",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "ねこのて予約エンジン"
+   }
+  },
+  {
+   "file": "083_soramame_change.txt",
+   "at": "2026-12-25 07:09",
+   "kind": "change",
+   "bid": "b017",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b017",
+    "number": "SM-56074",
+    "guest": "野口 真由美",
+    "rooms": [
+     {
+      "id": "R6",
+      "adults": 3,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-05",
+    "checkout": "2027-01-08",
+    "nights": 3,
+    "breakfast": "あり",
+    "channel": "そらまめトラベル"
+   },
+   "changed": [
+    "dates"
+   ]
+  },
+  {
+   "file": "084_tabineko_review.txt",
+   "at": "2026-12-25 10:40",
+   "kind": "not_booking",
+   "expect": "対象外"
+  },
+  {
+   "file": "085_nekonote_en_new.txt",
+   "at": "2026-12-26 15:23",
+   "kind": "new",
+   "bid": "b077",
+   "site": "nekonote_en",
+   "expect": "登録",
+   "truth": {
+    "bid": "b077",
+    "number": "KM-10844",
+    "guest": "Emma Kim",
+    "rooms": [
+     {
+      "id": "R7",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-12",
+    "checkout": "2027-02-14",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "Nekonote Booking Engine"
+   }
+  },
+  {
+   "file": "086_form_new.txt",
+   "at": "2026-12-26 22:25",
+   "kind": "new",
+   "bid": "b047",
+   "site": "form",
+   "expect": "登録",
+   "truth": {
+    "bid": "b047",
+    "number": null,
+    "guest": "福田 誠",
+    "rooms": [
+     {
+      "id": "R9",
+      "adults": 2,
+      "children": 4
+     }
+    ],
+    "checkin": "2027-01-04",
+    "checkout": "2027-01-08",
+    "nights": 4,
+    "breakfast": "なし",
+    "channel": "見本の宿 公式 予約フォーム"
+   }
+  },
+  {
+   "file": "087_staywagon_new.txt",
+   "at": "2026-12-27 09:05",
+   "kind": "new",
+   "bid": "b089",
+   "site": "staywagon",
+   "expect": "登録",
+   "truth": {
+    "bid": "b089",
+    "number": "SW-89355",
+    "guest": "Felix Silva",
+    "rooms": [
+     {
+      "id": "R2",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-28",
+    "checkout": "2027-03-03",
+    "nights": 3,
+    "breakfast": "なし",
+    "channel": "StayWagon"
+   }
+  },
+  {
+   "file": "088_tabineko_change.txt",
+   "at": "2026-12-27 17:45",
+   "kind": "change",
+   "bid": "b087",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b087",
+    "number": "TN-250680",
+    "guest": "山内 浩二",
+    "rooms": [
+     {
+      "id": "R8",
+      "adults": 3,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-18",
+    "checkout": "2027-01-19",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   },
+   "changed": [
+    "people"
+   ]
+  },
+  {
+   "file": "089_nekonote_new.txt",
+   "at": "2026-12-27 20:10",
+   "kind": "new",
+   "bid": "b018",
+   "site": "nekonote",
+   "expect": "登録",
+   "truth": {
+    "bid": "b018",
+    "number": "KM-10599",
+    "guest": "Felix Novak",
+    "rooms": [
+     {
+      "id": "R2",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-03",
+    "checkout": "2027-01-05",
+    "nights": 2,
+    "breakfast": "あり",
+    "channel": "ねこのて予約エンジン"
+   }
+  },
+  {
+   "file": "090_staywagon_reminder.txt",
+   "at": "2026-12-28 09:00",
+   "kind": "not_booking",
+   "expect": "対象外",
+   "bid": "b096"
+  },
+  {
+   "file": "091_tabineko_review.txt",
+   "at": "2026-12-28 11:53",
+   "kind": "not_booking",
+   "expect": "対象外"
+  },
+  {
+   "file": "092_nekonote_new.txt",
+   "at": "2026-12-28 12:34",
+   "kind": "new",
+   "bid": "b019",
+   "site": "nekonote",
+   "expect": "登録",
+   "truth": {
+    "bid": "b019",
+    "number": "KM-10628",
+    "guest": "山内 翔",
+    "rooms": [
+     {
+      "id": "R6",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-04",
+    "checkout": "2027-01-05",
+    "nights": 1,
+    "breakfast": "あり",
+    "channel": "ねこのて予約エンジン"
+   }
+  },
+  {
+   "file": "093_nekonote_new.txt",
+   "at": "2026-12-28 16:26",
+   "kind": "new",
+   "bid": "b052",
+   "site": "nekonote",
+   "expect": "登録",
+   "truth": {
+    "bid": "b052",
+    "number": "KM-10761",
+    "guest": "若林 健一",
+    "rooms": [
+     {
+      "id": "R6",
+      "adults": 2,
+      "children": 1
+     }
+    ],
+    "checkin": "2027-02-15",
+    "checkout": "2027-02-16",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "ねこのて予約エンジン"
+   }
+  },
+  {
+   "file": "094_nekonote_en_new.txt",
+   "at": "2026-12-29 12:22",
+   "kind": "new",
+   "bid": "b080",
+   "site": "nekonote_en",
+   "expect": "登録",
+   "truth": {
+    "bid": "b080",
+    "number": "KM-10851",
+    "guest": "Felix Kim",
+    "rooms": [
+     {
+      "id": "R2",
+      "adults": 3,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-16",
+    "checkout": "2027-02-18",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "Nekonote Booking Engine"
+   },
+   "overlapWith": "b094"
+  },
+  {
+   "file": "095_nekonote_new.txt",
+   "at": "2026-12-31 10:40",
+   "kind": "new",
+   "bid": "b061",
+   "site": "nekonote",
+   "expect": "登録",
+   "truth": {
+    "bid": "b061",
+    "number": "KM-10804",
+    "guest": "竹内 奈々",
+    "rooms": [
+     {
+      "id": "R1",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-24",
+    "checkout": "2027-02-25",
+    "nights": 1,
+    "breakfast": "あり",
+    "channel": "ねこのて予約エンジン"
+   }
+  },
+  {
+   "file": "096_yukemuri_new.txt",
+   "at": "2026-12-31 15:40",
+   "kind": "new",
+   "bid": "b079",
+   "site": "yukemuri",
+   "expect": "登録",
+   "truth": {
+    "bid": "b079",
+    "number": "YK-7947",
+    "guest": "佐々木 康介",
+    "rooms": [
+     {
+      "id": "R1",
+      "adults": 4,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-11",
+    "checkout": "2027-02-14",
+    "nights": 3,
+    "breakfast": "なし",
+    "channel": "ゆけむりネット"
+   }
+  },
+  {
+   "file": "097_nekonote_new.txt",
+   "at": "2026-12-31 23:59",
+   "kind": "new",
+   "bid": "b024",
+   "site": "nekonote",
+   "expect": "登録",
+   "truth": {
+    "bid": "b024",
+    "number": "KM-10646",
+    "guest": "Emma Schmidt",
+    "rooms": [
+     {
+      "id": "R3",
+      "adults": 5,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-01",
+    "checkout": "2027-01-02",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "ねこのて予約エンジン"
+   }
+  },
+  {
+   "file": "098_tabineko_new.txt",
+   "at": "2027-01-01 00:01",
+   "kind": "new",
+   "bid": "b025",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b025",
+    "number": "TN-250267",
+    "guest": "坂口 直樹",
+    "rooms": [
+     {
+      "id": "R4",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-02",
+    "checkout": "2027-01-03",
+    "nights": 1,
+    "breakfast": "あり",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "099_staywagon_new.txt",
+   "at": "2027-01-01 08:31",
+   "kind": "new",
+   "bid": "b041",
+   "site": "staywagon",
+   "expect": "登録",
+   "truth": {
+    "bid": "b041",
+    "number": "SW-89101",
+    "guest": "Hannah Novak",
+    "rooms": [
+     {
+      "id": "R9",
+      "adults": 2,
+      "children": 1
+     }
+    ],
+    "checkin": "2027-01-30",
+    "checkout": "2027-01-31",
+    "nights": 1,
+    "breakfast": "あり",
+    "channel": "StayWagon"
+   }
+  },
+  {
+   "file": "100_nekonote_change.txt",
+   "at": "2027-01-01 09:27",
+   "kind": "change",
+   "bid": "b036",
+   "site": "nekonote",
+   "expect": "登録",
+   "truth": {
+    "bid": "b036",
+    "number": "KM-10678",
+    "guest": "川口 由香",
+    "rooms": [
+     {
+      "id": "R3",
+      "adults": 2,
+      "children": 1
+     }
+    ],
+    "checkin": "2027-01-10",
+    "checkout": "2027-01-11",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "ねこのて予約エンジン"
+   },
+   "changed": [
+    "dates"
+   ]
+  },
+  {
+   "file": "101_soramame_new.txt",
+   "at": "2027-01-01 10:49",
+   "kind": "new",
+   "bid": "b031",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b031",
+    "number": "SM-56181",
+    "guest": "大野 友美",
+    "rooms": [
+     {
+      "id": "R3",
+      "adults": 2,
+      "children": 2
+     },
+     {
+      "id": "R4",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-17",
+    "checkout": "2027-02-20",
+    "nights": 3,
+    "breakfast": "あり",
+    "channel": "そらまめトラベル"
+   }
+  },
+  {
+   "file": "102_tabineko_new.txt",
+   "at": "2027-01-01 11:12",
+   "kind": "new",
+   "bid": "b043",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b043",
+    "number": "TN-250388",
+    "guest": "安田 陽子",
+    "rooms": [
+     {
+      "id": "R8",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-09",
+    "checkout": "2027-01-11",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "103_tabineko_new.txt",
+   "at": "2027-01-01 18:08",
+   "kind": "new",
+   "bid": "b106",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b106",
+    "number": "TN-250774",
+    "guest": "Felix Garcia",
+    "rooms": [
+     {
+      "id": "R4",
+      "adults": 3,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-16",
+    "checkout": "2027-01-17",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "104_staywagon_new.txt",
+   "at": "2027-01-01 19:38",
+   "kind": "new",
+   "bid": "b094",
+   "site": "staywagon",
+   "expect": "登録",
+   "truth": {
+    "bid": "b094",
+    "number": "SW-89359",
+    "guest": "Ethan Martin",
+    "rooms": [
+     {
+      "id": "R2",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-16",
+    "checkout": "2027-02-17",
+    "nights": 1,
+    "breakfast": "あり",
+    "channel": "StayWagon"
+   },
+   "overlapWith": "b080"
+  },
+  {
+   "file": "105_nekonote_change.txt",
+   "at": "2027-01-01 23:29",
+   "kind": "change",
+   "bid": "b082",
+   "site": "nekonote",
+   "expect": "登録",
+   "truth": {
+    "bid": "b082",
+    "number": "KM-10854",
+    "guest": "横山 千尋",
+    "rooms": [
+     {
+      "id": "R3",
+      "adults": 4,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-11",
+    "checkout": "2027-02-14",
+    "nights": 3,
+    "breakfast": "なし",
+    "channel": "ねこのて予約エンジン"
+   },
+   "changed": [
+    "dates"
+   ]
+  },
+  {
+   "file": "106_tabineko_new.txt",
+   "at": "2027-01-02 19:32",
+   "kind": "new",
+   "bid": "b088",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b088",
+    "number": "TN-250702",
+    "guest": "石井 康介",
+    "rooms": [
+     {
+      "id": "R6",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-11",
+    "checkout": "2027-02-13",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   },
+   "overlapWith": "b095"
+  },
+  {
+   "file": "107_tabineko_new.txt",
+   "at": "2027-01-02 20:04",
+   "kind": "new",
+   "bid": "b075",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b075",
+    "number": "TN-250663",
+    "guest": "高田 早紀",
+    "rooms": [
+     {
+      "id": "R6",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-10",
+    "checkout": "2027-01-12",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "108_soramame_new.txt",
+   "at": "2027-01-02 21:58",
+   "kind": "new",
+   "bid": "b095",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b095",
+    "number": "SM-56472",
+    "guest": "平野 隆之",
+    "rooms": [
+     {
+      "id": "R6",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-12",
+    "checkout": "2027-02-14",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "そらまめトラベル"
+   },
+   "overlapWith": "b088"
+  },
+  {
+   "file": "109_nekonote_cancel.txt",
+   "at": "2027-01-03 06:42",
+   "kind": "cancel",
+   "bid": "b061",
+   "site": "nekonote",
+   "expect": "登録",
+   "truth": null,
+   "cancelled": {
+    "bid": "b061",
+    "number": "KM-10804",
+    "guest": "竹内 奈々",
+    "rooms": [
+     {
+      "id": "R1",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-24",
+    "checkout": "2027-02-25",
+    "nights": 1,
+    "breakfast": "あり",
+    "channel": "ねこのて予約エンジン"
+   }
+  },
+  {
+   "file": "110_tabineko_new.txt",
+   "at": "2027-01-03 21:59",
+   "kind": "new",
+   "bid": "b069",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b069",
+    "number": "TN-250585",
+    "guest": "吉川 淳",
+    "rooms": [
+     {
+      "id": "R3",
+      "adults": 5,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-03-10",
+    "checkout": "2027-03-12",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "111_soramame_new.txt",
+   "at": "2027-01-04 08:14",
+   "kind": "new",
+   "bid": "b035",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b035",
+    "number": "SM-56231",
+    "guest": "片山 陽子",
+    "rooms": [
+     {
+      "id": "R2",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-03-12",
+    "checkout": "2027-03-13",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "そらまめトラベル"
+   }
+  },
+  {
+   "file": "112_yukemuri_invoice.txt",
+   "at": "2027-01-04 09:00",
+   "kind": "not_booking",
+   "expect": "対象外"
+  },
+  {
+   "file": "113_staywagon_new.txt",
+   "at": "2027-01-04 11:07",
+   "kind": "new",
+   "bid": "b078",
+   "site": "staywagon",
+   "expect": "登録",
+   "truth": {
+    "bid": "b078",
+    "number": "SW-89255",
+    "guest": "Leo Kim",
+    "rooms": [
+     {
+      "id": "R8",
+      "adults": 2,
+      "children": 1
+     }
+    ],
+    "checkin": "2027-02-13",
+    "checkout": "2027-02-15",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "StayWagon"
+   }
+  },
+  {
+   "file": "114_tabineko_change.txt",
+   "at": "2027-01-04 19:35",
+   "kind": "change",
+   "bid": "b069",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b069",
+    "number": "TN-250585",
+    "guest": "吉川 淳",
+    "rooms": [
+     {
+      "id": "R3",
+      "adults": 5,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-03-24",
+    "checkout": "2027-03-25",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   },
+   "changed": [
+    "dates"
+   ]
+  },
+  {
+   "file": "115_tabineko_new.txt",
+   "at": "2027-01-05 10:30",
+   "kind": "new",
+   "bid": "b107",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b107",
+    "number": "TN-250794",
+    "guest": "竹内 大樹",
+    "rooms": [
+     {
+      "id": "R2",
+      "adults": 4,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-31",
+    "checkout": "2027-02-01",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "116_soramame_notice.txt",
+   "at": "2027-01-05 11:00",
+   "kind": "not_booking",
+   "expect": "対象外"
+  },
+  {
+   "file": "117_tabineko_cancel.txt",
+   "at": "2027-01-05 18:57",
+   "kind": "cancel",
+   "bid": "b043",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": null,
+   "cancelled": {
+    "bid": "b043",
+    "number": "TN-250388",
+    "guest": "安田 陽子",
+    "rooms": [
+     {
+      "id": "R8",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-09",
+    "checkout": "2027-01-11",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "118_staywagon_change.txt",
+   "at": "2027-01-06 19:40",
+   "kind": "change",
+   "bid": "b104",
+   "site": "staywagon",
+   "expect": "要確認",
+   "truth": {
+    "bid": "b104",
+    "number": "SW-87001",
+    "guest": "Grace Martin",
+    "rooms": [
+     {
+      "id": "R8",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-25",
+    "checkout": "2027-01-26",
+    "nights": 1,
+    "breakfast": "あり",
+    "channel": "StayWagon"
+   },
+   "changed": [
+    "dates"
+   ],
+   "fix": {
+    "set": {
+     "種類": "新規"
+    },
+    "why": "変更の元の予約が台帳にない"
+   },
+   "waitHours": 24,
+   "provisional": {
+    "room": "R8",
+    "checkin": "2027-01-25",
+    "checkout": "2027-01-26"
+   }
+  },
+  {
+   "file": "119_soramame_new.txt",
+   "at": "2027-01-07 21:03",
+   "kind": "new",
+   "bid": "b090",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b090",
+    "number": "SM-56460",
+    "guest": "前川 恵子",
+    "rooms": [
+     {
+      "id": "R1",
+      "adults": 2,
+      "children": 2
+     }
+    ],
+    "checkin": "2027-01-09",
+    "checkout": "2027-01-14",
+    "nights": 5,
+    "breakfast": "なし",
+    "channel": "そらまめトラベル"
+   }
+  },
+  {
+   "file": "120_tabineko_new.txt",
+   "at": "2027-01-08 22:11",
+   "kind": "new",
+   "bid": "b033",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b033",
+    "number": "TN-250294",
+    "guest": "Olivia Silva",
+    "rooms": [
+     {
+      "id": "R2",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-30",
+    "checkout": "2027-01-31",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "121_soramame_new.txt",
+   "at": "2027-01-09 15:33",
+   "kind": "new",
+   "bid": "b073",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b073",
+    "number": "SM-56427",
+    "guest": "大野 早紀",
+    "rooms": [
+     {
+      "id": "R5",
+      "adults": 3,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-11",
+    "checkout": "2027-01-12",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "そらまめトラベル"
+   }
+  },
+  {
+   "file": "122_soramame_change.txt",
+   "at": "2027-01-10 07:39",
+   "kind": "change",
+   "bid": "b035",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b035",
+    "number": "SM-56231",
+    "guest": "片山 陽子",
+    "rooms": [
+     {
+      "id": "R2",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-03-10",
+    "checkout": "2027-03-11",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "そらまめトラベル"
+   },
+   "changed": [
+    "dates"
+   ]
+  },
+  {
+   "file": "123_staywagon_new.txt",
+   "at": "2027-01-10 10:57",
+   "kind": "new",
+   "bid": "b057",
+   "site": "staywagon",
+   "expect": "登録",
+   "truth": {
+    "bid": "b057",
+    "number": "SW-89183",
+    "guest": "Mateo Fischer",
+    "rooms": [
+     {
+      "id": "R4",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-03",
+    "checkout": "2027-02-09",
+    "nights": 6,
+    "breakfast": "なし",
+    "channel": "StayWagon"
+   }
+  },
+  {
+   "file": "124_tabineko_cancel.txt",
+   "at": "2027-01-10 18:13",
+   "kind": "cancel",
+   "bid": "b033",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": null,
+   "cancelled": {
+    "bid": "b033",
+    "number": "TN-250294",
+    "guest": "Olivia Silva",
+    "rooms": [
+     {
+      "id": "R2",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-30",
+    "checkout": "2027-01-31",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "125_nekonote_new.txt",
+   "at": "2027-01-10 22:38",
+   "kind": "new",
+   "bid": "b046",
+   "site": "nekonote",
+   "expect": "登録",
+   "truth": {
+    "bid": "b046",
+    "number": "KM-10732",
+    "guest": "安田 康介",
+    "rooms": [
+     {
+      "id": "R6",
+      "adults": 3,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-03-18",
+    "checkout": "2027-03-19",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "ねこのて予約エンジン"
+   }
+  },
+  {
+   "file": "126_nekonote_new.txt",
+   "at": "2027-01-11 14:59",
+   "kind": "new",
+   "bid": "b083",
+   "site": "nekonote",
+   "expect": "登録",
+   "truth": {
+    "bid": "b083",
+    "number": "KM-10863",
+    "guest": "Lucas Moreau",
+    "rooms": [
+     {
+      "id": "R3",
+      "adults": 5,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-03-14",
+    "checkout": "2027-03-17",
+    "nights": 3,
+    "breakfast": "あり",
+    "channel": "ねこのて予約エンジン"
+   }
+  },
+  {
+   "file": "127_staywagon_change.txt",
+   "at": "2027-01-12 05:20",
+   "kind": "change",
+   "bid": "b078",
+   "site": "staywagon",
+   "expect": "登録",
+   "truth": {
+    "bid": "b078",
+    "number": "SW-89255",
+    "guest": "Leo Kim",
+    "rooms": [
+     {
+      "id": "R8",
+      "adults": 2,
+      "children": 1
+     }
+    ],
+    "checkin": "2027-02-15",
+    "checkout": "2027-02-17",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "StayWagon"
+   },
+   "changed": [
+    "dates"
+   ]
+  },
+  {
+   "file": "128_soramame_new.txt",
+   "at": "2027-01-12 15:05",
+   "kind": "new",
+   "bid": "b099",
+   "site": "soramame",
+   "expect": "要確認",
+   "truth": {
+    "bid": "b099",
+    "number": "SM-56530",
+    "guest": "Emma Martin",
+    "rooms": [
+     {
+      "id": "R9",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-22",
+    "checkout": "2027-01-25",
+    "nights": 3,
+    "breakfast": "なし",
+    "channel": "そらまめトラベル"
+   },
+   "fix": {
+    "set": {
+     "部屋番号": "R9"
+    },
+    "why": "別名にない部屋の名前"
+   },
+   "provisional": {
+    "floating": true,
+    "checkin": "2027-01-22",
+    "checkout": "2027-01-25"
+   }
+  },
+  {
+   "file": "129_nekonote_change.txt",
+   "at": "2027-01-15 08:31",
+   "kind": "change",
+   "bid": "b046",
+   "site": "nekonote",
+   "expect": "登録",
+   "truth": {
+    "bid": "b046",
+    "number": "KM-10732",
+    "guest": "安田 康介",
+    "rooms": [
+     {
+      "id": "R6",
+      "adults": 3,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-04-01",
+    "checkout": "2027-04-02",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "ねこのて予約エンジン"
+   },
+   "changed": [
+    "dates"
+   ]
+  },
+  {
+   "file": "130_staywagon_new.txt",
+   "at": "2027-01-15 11:33",
+   "kind": "new",
+   "bid": "b085",
+   "site": "staywagon",
+   "expect": "登録",
+   "truth": {
+    "bid": "b085",
+    "number": "SW-89325",
+    "guest": "Olivia Novak",
+    "rooms": [
+     {
+      "id": "R3",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-29",
+    "checkout": "2027-01-30",
+    "nights": 1,
+    "breakfast": "あり",
+    "channel": "StayWagon"
+   }
+  },
+  {
+   "file": "131_soramame_new.txt",
+   "at": "2027-01-15 15:39",
+   "kind": "new",
+   "bid": "b086",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b086",
+    "number": "SM-56452",
+    "guest": "平野 恵子",
+    "rooms": [
+     {
+      "id": "R1",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-05",
+    "checkout": "2027-02-07",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "そらまめトラベル"
+   }
+  },
+  {
+   "file": "132_tabineko_new.txt",
+   "at": "2027-01-17 09:21",
+   "kind": "new",
+   "bid": "b067",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b067",
+    "number": "TN-250522",
+    "guest": "高田 彩",
+    "rooms": [
+     {
+      "id": "R5",
+      "adults": 2,
+      "children": 1
+     }
+    ],
+    "checkin": "2027-02-12",
+    "checkout": "2027-02-14",
+    "nights": 2,
+    "breakfast": "あり",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "133_soramame_new.txt",
+   "at": "2027-01-17 12:09",
+   "kind": "new",
+   "bid": "b051",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b051",
+    "number": "SM-56331",
+    "guest": "前川 浩二",
+    "rooms": [
+     {
+      "id": "R1",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-03-18",
+    "checkout": "2027-03-20",
+    "nights": 2,
+    "breakfast": "あり",
+    "channel": "そらまめトラベル"
+   }
+  },
+  {
+   "file": "134_staywagon_new.txt",
+   "at": "2027-01-18 08:11",
+   "kind": "new",
+   "bid": "b084",
+   "site": "staywagon",
+   "expect": "登録",
+   "truth": {
+    "bid": "b084",
+    "number": "SW-89291",
+    "guest": "Liam Park",
+    "rooms": [
+     {
+      "id": "R4",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-23",
+    "checkout": "2027-02-25",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "StayWagon"
+   }
+  },
+  {
+   "file": "135_staywagon_new.txt",
+   "at": "2027-01-19 13:36",
+   "kind": "new",
+   "bid": "b058",
+   "site": "staywagon",
+   "expect": "登録",
+   "truth": {
+    "bid": "b058",
+    "number": "SW-89200",
+    "guest": "Mia Jensen",
+    "rooms": [
+     {
+      "id": "R8",
+      "adults": 4,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-26",
+    "checkout": "2027-01-31",
+    "nights": 5,
+    "breakfast": "なし",
+    "channel": "StayWagon"
+   }
+  },
+  {
+   "file": "136_staywagon_new.txt",
+   "at": "2027-01-19 17:00",
+   "kind": "new",
+   "bid": "b054",
+   "site": "staywagon",
+   "expect": "登録",
+   "truth": {
+    "bid": "b054",
+    "number": "SW-89146",
+    "guest": "Mia Garcia",
+    "rooms": [
+     {
+      "id": "R4",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-11",
+    "checkout": "2027-02-12",
+    "nights": 1,
+    "breakfast": "あり",
+    "channel": "StayWagon"
+   }
+  },
+  {
+   "file": "137_soramame_new.txt",
+   "at": "2027-01-19 18:02",
+   "kind": "new",
+   "bid": "b048",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b048",
+    "number": "SM-56306",
+    "guest": "竹内 蘭子",
+    "rooms": [
+     {
+      "id": "R5",
+      "adults": 3,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-03-16",
+    "checkout": "2027-03-18",
+    "nights": 2,
+    "breakfast": "あり",
+    "channel": "そらまめトラベル"
+   }
+  },
+  {
+   "file": "138_soramame_new.txt",
+   "at": "2027-01-20 07:44",
+   "kind": "new",
+   "bid": "b037",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b037",
+    "number": "SM-56264",
+    "guest": "Mia Novak",
+    "rooms": [
+     {
+      "id": "R3",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-03-04",
+    "checkout": "2027-03-06",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "そらまめトラベル"
+   }
+  },
+  {
+   "file": "139_tabineko_new.txt",
+   "at": "2027-01-21 09:48",
+   "kind": "new",
+   "bid": "b101",
+   "site": "tabineko",
+   "expect": "要確認",
+   "truth": {
+    "bid": "b101",
+    "number": "TN-250751",
+    "guest": "若林 和也",
+    "rooms": [
+     {
+      "id": "R7",
+      "adults": 2,
+      "children": 1
+     }
+    ],
+    "checkin": "2027-01-23",
+    "checkout": "2027-01-25",
+    "nights": 2,
+    "breakfast": "あり",
+    "channel": "たびねこ予約"
+   },
+   "fix": {
+    "set": {
+     "チェックアウト日": "2027-01-25",
+     "泊数": 2
+    },
+    "why": "泊数と日付が合わない"
+   },
+   "provisional": {
+    "room": "R7",
+    "checkin": "2027-01-23",
+    "checkout": "2027-01-25"
+   }
+  },
+  {
+   "file": "140_form_new.txt",
+   "at": "2027-01-21 15:50",
+   "kind": "new",
+   "bid": "b091",
+   "site": "form",
+   "expect": "登録",
+   "truth": {
+    "bid": "b091",
+    "number": null,
+    "guest": "平野 真由美",
+    "rooms": [
+     {
+      "id": "R6",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-03-15",
+    "checkout": "2027-03-16",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "見本の宿 公式 予約フォーム"
+   }
+  },
+  {
+   "file": "141_soramame_change.txt",
+   "at": "2027-01-22 06:59",
+   "kind": "change",
+   "bid": "b051",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b051",
+    "number": "SM-56331",
+    "guest": "前川 浩二",
+    "rooms": [
+     {
+      "id": "R1",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-03-19",
+    "checkout": "2027-03-21",
+    "nights": 2,
+    "breakfast": "あり",
+    "channel": "そらまめトラベル"
+   },
+   "changed": [
+    "dates"
+   ]
+  },
+  {
+   "file": "142_tabineko_new.txt",
+   "at": "2027-01-22 17:02",
+   "kind": "new",
+   "bid": "b060",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b060",
+    "number": "TN-250464",
+    "guest": "安田 淳",
+    "rooms": [
+     {
+      "id": "R2",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-03-11",
+    "checkout": "2027-03-12",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "143_tabineko_new_dup.txt",
+   "at": "2027-01-22 17:13",
+   "kind": "new",
+   "bid": "b060",
+   "site": "tabineko",
+   "expect": "読み飛ばし",
+   "duplicateOf": "142_tabineko_new.txt",
+   "truth": {
+    "bid": "b060",
+    "number": "TN-250464",
+    "guest": "安田 淳",
+    "rooms": [
+     {
+      "id": "R2",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-03-11",
+    "checkout": "2027-03-12",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "144_staywagon_reminder.txt",
+   "at": "2027-01-23 09:00",
+   "kind": "not_booking",
+   "expect": "対象外",
+   "bid": "b058"
+  },
+  {
+   "file": "145_tabineko_new.txt",
+   "at": "2027-01-23 13:50",
+   "kind": "new",
+   "bid": "b050",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b050",
+    "number": "TN-250408",
+    "guest": "西川 悠斗",
+    "rooms": [
+     {
+      "id": "R2",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-03-25",
+    "checkout": "2027-03-26",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "146_soramame_new.txt",
+   "at": "2027-01-24 02:05",
+   "kind": "new",
+   "bid": "b034",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b034",
+    "number": "SM-56202",
+    "guest": "千葉 早紀",
+    "rooms": [
+     {
+      "id": "R9",
+      "adults": 3,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-13",
+    "checkout": "2027-02-14",
+    "nights": 1,
+    "breakfast": "あり",
+    "channel": "そらまめトラベル"
+   }
+  },
+  {
+   "file": "147_tabineko_new.txt",
+   "at": "2027-01-24 15:31",
+   "kind": "new",
+   "bid": "b055",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b055",
+    "number": "TN-250461",
+    "guest": "北村 由香",
+    "rooms": [
+     {
+      "id": "R2",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-25",
+    "checkout": "2027-02-27",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "148_tabineko_new.txt",
+   "at": "2027-01-24 17:02",
+   "kind": "new",
+   "bid": "b070",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b070",
+    "number": "TN-250597",
+    "guest": "松井 淳",
+    "rooms": [
+     {
+      "id": "R2",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-19",
+    "checkout": "2027-02-24",
+    "nights": 5,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "149_tabineko_new.txt",
+   "at": "2027-01-25 03:04",
+   "kind": "new",
+   "bid": "b063",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b063",
+    "number": "TN-250474",
+    "guest": "渡部 友美",
+    "rooms": [
+     {
+      "id": "R3",
+      "adults": 3,
+      "children": 1
+     }
+    ],
+    "checkin": "2027-03-08",
+    "checkout": "2027-03-10",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "150_soramame_new.txt",
+   "at": "2027-01-26 07:11",
+   "kind": "new",
+   "bid": "b066",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b066",
+    "number": "SM-56381",
+    "guest": "杉山 真由美",
+    "rooms": [
+     {
+      "id": "R8",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-03-17",
+    "checkout": "2027-03-19",
+    "nights": 2,
+    "breakfast": "あり",
+    "channel": "そらまめトラベル"
+   }
+  },
+  {
+   "file": "151_staywagon_reminder.txt",
+   "at": "2027-01-26 09:00",
+   "kind": "not_booking",
+   "expect": "対象外",
+   "bid": "b085"
+  },
+  {
+   "file": "152_tabineko_new.txt",
+   "at": "2027-01-26 18:39",
+   "kind": "new",
+   "bid": "b072",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b072",
+    "number": "TN-250622",
+    "guest": "堀 舞",
+    "rooms": [
+     {
+      "id": "R2",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-15",
+    "checkout": "2027-02-16",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "153_staywagon_reminder.txt",
+   "at": "2027-01-27 09:00",
+   "kind": "not_booking",
+   "expect": "対象外",
+   "bid": "b041"
+  },
+  {
+   "file": "154_nekonote_en_new.txt",
+   "at": "2027-01-27 11:18",
+   "kind": "new",
+   "bid": "b076",
+   "site": "nekonote_en",
+   "expect": "登録",
+   "truth": {
+    "bid": "b076",
+    "number": "KM-10838",
+    "guest": "Nora Silva",
+    "rooms": [
+     {
+      "id": "R6",
+      "adults": 3,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-25",
+    "checkout": "2027-03-01",
+    "nights": 4,
+    "breakfast": "あり",
+    "channel": "Nekonote Booking Engine"
+   }
+  },
+  {
+   "file": "155_tabineko_cancel.txt",
+   "at": "2027-01-27 19:59",
+   "kind": "cancel",
+   "bid": "b050",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": null,
+   "cancelled": {
+    "bid": "b050",
+    "number": "TN-250408",
+    "guest": "西川 悠斗",
+    "rooms": [
+     {
+      "id": "R2",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-03-25",
+    "checkout": "2027-03-26",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "156_tabineko_cancel.txt",
+   "at": "2027-01-27 21:41",
+   "kind": "cancel",
+   "bid": "b055",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": null,
+   "cancelled": {
+    "bid": "b055",
+    "number": "TN-250461",
+    "guest": "北村 由香",
+    "rooms": [
+     {
+      "id": "R2",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-25",
+    "checkout": "2027-02-27",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "157_staywagon_new.txt",
+   "at": "2027-01-28 19:29",
+   "kind": "new",
+   "bid": "b044",
+   "site": "staywagon",
+   "expect": "登録",
+   "truth": {
+    "bid": "b044",
+    "number": "SW-89126",
+    "guest": "Nora Kim",
+    "rooms": [
+     {
+      "id": "R5",
+      "adults": 3,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-03-06",
+    "checkout": "2027-03-07",
+    "nights": 1,
+    "breakfast": "あり",
+    "channel": "StayWagon"
+   }
+  },
+  {
+   "file": "158_tabineko_new.txt",
+   "at": "2027-01-29 10:58",
+   "kind": "new",
+   "bid": "b065",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b065",
+    "number": "TN-250497",
+    "guest": "中島 淳",
+    "rooms": [
+     {
+      "id": "R4",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-03-04",
+    "checkout": "2027-03-07",
+    "nights": 3,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "159_tabineko_new.txt",
+   "at": "2027-01-30 04:36",
+   "kind": "new",
+   "bid": "b040",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b040",
+    "number": "TN-250351",
+    "guest": "桐野 美蘭",
+    "rooms": [
+     {
+      "id": "R1",
+      "adults": 3,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-16",
+    "checkout": "2027-02-18",
+    "nights": 2,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   }
+  },
+  {
+   "file": "160_staywagon_new.txt",
+   "at": "2027-01-30 10:10",
+   "kind": "new",
+   "bid": "b027",
+   "site": "staywagon",
+   "expect": "登録",
+   "truth": {
+    "bid": "b027",
+    "number": "SW-89070",
+    "guest": "Ava Dubois",
+    "rooms": [
+     {
+      "id": "R8",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-01-31",
+    "checkout": "2027-02-02",
+    "nights": 2,
+    "breakfast": "あり",
+    "channel": "StayWagon"
+   }
+  },
+  {
+   "file": "161_tabineko_change.txt",
+   "at": "2027-01-30 13:21",
+   "kind": "change",
+   "bid": "b072",
+   "site": "tabineko",
+   "expect": "登録",
+   "truth": {
+    "bid": "b072",
+    "number": "TN-250622",
+    "guest": "堀 舞",
+    "rooms": [
+     {
+      "id": "R2",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-15",
+    "checkout": "2027-02-16",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "たびねこ予約"
+   },
+   "changed": [
+    "people"
+   ]
+  },
+  {
+   "file": "162_staywagon_reminder.txt",
+   "at": "2027-01-31 09:00",
+   "kind": "not_booking",
+   "expect": "対象外",
+   "bid": "b057"
+  },
+  {
+   "file": "163_staywagon_new.txt",
+   "at": "2027-01-31 10:12",
+   "kind": "new",
+   "bid": "b062",
+   "site": "staywagon",
+   "expect": "登録",
+   "truth": {
+    "bid": "b062",
+    "number": "SW-89237",
+    "guest": "Liam Silva",
+    "rooms": [
+     {
+      "id": "R6",
+      "adults": 3,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-02-13",
+    "checkout": "2027-02-14",
+    "nights": 1,
+    "breakfast": "あり",
+    "channel": "StayWagon"
+   }
+  },
+  {
+   "file": "164_staywagon_change.txt",
+   "at": "2027-01-31 14:11",
+   "kind": "change",
+   "bid": "b044",
+   "site": "staywagon",
+   "expect": "登録",
+   "truth": {
+    "bid": "b044",
+    "number": "SW-89126",
+    "guest": "Nora Kim",
+    "rooms": [
+     {
+      "id": "R5",
+      "adults": 3,
+      "children": 0
+     }
+    ],
+    "checkin": "2027-03-20",
+    "checkout": "2027-03-21",
+    "nights": 1,
+    "breakfast": "あり",
+    "channel": "StayWagon"
+   },
+   "changed": [
+    "dates"
+   ]
+  },
+  {
+   "file": "165_soramame_new.txt",
+   "at": "2027-01-31 21:40",
+   "kind": "new",
+   "bid": "b026",
+   "site": "soramame",
+   "expect": "登録",
+   "truth": {
+    "bid": "b026",
+    "number": "SM-56128",
+    "guest": "西川 健一",
+    "rooms": [
+     {
+      "id": "R3",
+      "adults": 3,
+      "children": 2
+     }
+    ],
+    "checkin": "2027-01-31",
+    "checkout": "2027-02-01",
+    "nights": 1,
+    "breakfast": "なし",
+    "channel": "そらまめトラベル"
+   }
+  }
+ ],
+ "forms": [
+  {
+   "id": "F001",
+   "resp": {
+    "at": "2026-12-02 09:52",
+    "kind": "新規",
+    "via": "電話",
+    "name": "千葉 悠斗",
+    "phone": "090-0000-8100",
+    "checkin": "2026-12-13",
+    "nights": "3",
+    "room": "若草",
+    "adults": "2",
+    "children": "0",
+    "breakfast": "素泊まり",
+    "time": "未定",
+    "memo": "",
+    "yado": "あとで"
+   },
+   "ans": {
+    "kind": "new",
+    "bid": "b112",
+    "expect": "登録",
+    "channel": "電話",
+    "truth": {
+     "bid": "b112",
+     "number": null,
+     "guest": "千葉 悠斗",
+     "rooms": [
+      {
+       "id": "R3",
+       "adults": 2,
+       "children": 0
+      }
+     ],
+     "checkin": "2026-12-13",
+     "checkout": "2026-12-16",
+     "nights": 3,
+     "breakfast": "なし",
+     "channel": "電話"
+    },
+    "nameEntered": "千葉 悠斗",
+    "nameTruth": "千葉 悠斗",
+    "voice": false
+   }
+  },
+  {
+   "id": "F002",
+   "resp": {
+    "at": {
+     "base": "2026-12-02 09:52",
+     "sec": 3
+    },
+    "kind": "新規",
+    "via": "電話",
+    "name": "千葉 悠斗",
+    "phone": "090-0000-8100",
+    "checkin": "2026-12-13",
+    "nights": "3",
+    "room": "若草",
+    "adults": "2",
+    "children": "0",
+    "breakfast": "素泊まり",
+    "time": "未定",
+    "memo": "",
+    "yado": "あとで",
+    "atSec": {
+     "base": "2026-12-02 09:52",
+     "sec": 3
+    }
+   },
+   "ans": {
+    "kind": "new",
+    "bid": "b112",
+    "expect": "読み飛ばし",
+    "channel": "電話",
+    "doubleOf": true,
+    "gapSec": 3,
+    "truth": {
+     "bid": "b112",
+     "number": null,
+     "guest": "千葉 悠斗",
+     "rooms": [
+      {
+       "id": "R3",
+       "adults": 2,
+       "children": 0
+      }
+     ],
+     "checkin": "2026-12-13",
+     "checkout": "2026-12-16",
+     "nights": 3,
+     "breakfast": "なし",
+     "channel": "電話"
+    }
+   }
+  },
+  {
+   "id": "F003",
+   "resp": {
+    "at": "2026-12-04 19:57",
+    "kind": "新規",
+    "via": "電話",
+    "name": "シマダ 様",
+    "phone": "090-0000-8692",
+    "checkin": "2027-01-22",
+    "nights": "3",
+    "room": "暁",
+    "adults": "3",
+    "children": "1",
+    "breakfast": "朝食あり",
+    "time": "18:00",
+    "memo": "",
+    "yado": "あとで"
+   },
+   "ans": {
+    "kind": "new",
+    "bid": "b114",
+    "expect": "登録",
+    "channel": "電話",
+    "truth": {
+     "bid": "b114",
+     "number": null,
+     "guest": "島田 美蘭",
+     "rooms": [
+      {
+       "id": "R1",
+       "adults": 3,
+       "children": 1
+      }
+     ],
+     "checkin": "2027-01-22",
+     "checkout": "2027-01-25",
+     "nights": 3,
+     "breakfast": "あり",
+     "channel": "電話"
+    },
+    "nameEntered": "シマダ 様",
+    "nameTruth": "島田 美蘭",
+    "voice": true
+   }
+  },
+  {
+   "id": "F004",
+   "resp": {
+    "at": "2026-12-06 16:32",
+    "kind": "新規",
+    "via": "",
+    "name": "青木 拓也",
+    "phone": "090-0000-6678",
+    "checkin": "2026-12-22",
+    "nights": "1",
+    "room": "朝霧",
+    "adults": "1",
+    "children": "0",
+    "breakfast": "素泊まり",
+    "time": "16:00",
+    "memo": "ベビーベッドがあれば助かります。",
+    "yado": "あとで"
+   },
+   "ans": {
+    "kind": "new",
+    "bid": "b109",
+    "expect": "登録",
+    "channel": "電話",
+    "truth": {
+     "bid": "b109",
+     "number": null,
+     "guest": "青木 拓也",
+     "rooms": [
+      {
+       "id": "R2",
+       "adults": 1,
+       "children": 0
+      }
+     ],
+     "checkin": "2026-12-22",
+     "checkout": "2026-12-23",
+     "nights": 1,
+     "breakfast": "なし",
+     "channel": "電話"
+    },
+    "nameEntered": "青木 拓也",
+    "nameTruth": "青木 拓也",
+    "voice": false
+   }
+  },
+  {
+   "id": "F005",
+   "resp": {
+    "at": "2026-12-08 12:20",
+    "kind": "新規",
+    "via": "FAX",
+    "name": "安田 由香",
+    "phone": "090-0000-5472",
+    "checkin": "2027-01-21",
+    "nights": "1",
+    "room": "暁",
+    "adults": "4",
+    "children": "0",
+    "breakfast": "素泊まり",
+    "time": "15:30",
+    "memo": "",
+    "yado": "はい"
+   },
+   "ans": {
+    "kind": "new",
+    "bid": "b123",
+    "expect": "登録",
+    "channel": "FAX",
+    "truth": {
+     "bid": "b123",
+     "number": null,
+     "guest": "安田 由香",
+     "rooms": [
+      {
+       "id": "R1",
+       "adults": 4,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-01-21",
+     "checkout": "2027-01-22",
+     "nights": 1,
+     "breakfast": "なし",
+     "channel": "FAX"
+    },
+    "nameEntered": "安田 由香",
+    "nameTruth": "安田 由香",
+    "voice": false
+   }
+  },
+  {
+   "id": "F006",
+   "resp": {
+    "at": "2026-12-08 13:20",
+    "kind": "新規",
+    "via": "メール",
+    "name": "Leo Dubois",
+    "phone": "",
+    "checkin": "2027-01-13",
+    "nights": "3",
+    "room": "蘭",
+    "adults": "1",
+    "children": "0",
+    "breakfast": "朝食あり",
+    "time": "未定",
+    "memo": "",
+    "yado": "はい"
+   },
+   "ans": {
+    "kind": "new",
+    "bid": "b125",
+    "expect": "登録",
+    "channel": "メール",
+    "truth": {
+     "bid": "b125",
+     "number": null,
+     "guest": "Leo Dubois",
+     "rooms": [
+      {
+       "id": "R7",
+       "adults": 1,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-01-13",
+     "checkout": "2027-01-16",
+     "nights": 3,
+     "breakfast": "あり",
+     "channel": "メール"
+    },
+    "nameEntered": "Leo Dubois",
+    "nameTruth": "Leo Dubois",
+    "voice": false
+   }
+  },
+  {
+   "id": "F007",
+   "resp": {
+    "at": "2026-12-11 11:12",
+    "kind": "新規",
+    "via": "",
+    "name": "山内 直樹",
+    "phone": "090-0000-9130",
+    "checkin": "2026-12-12",
+    "nights": "1",
+    "room": "ひなた",
+    "adults": "4",
+    "children": "0",
+    "breakfast": "朝食あり",
+    "time": "15:00",
+    "memo": "到着が遅くなるかもしれません。",
+    "yado": "はい"
+   },
+   "ans": {
+    "kind": "new",
+    "bid": "b111",
+    "expect": "登録",
+    "channel": "電話",
+    "truth": {
+     "bid": "b111",
+     "number": null,
+     "guest": "山内 直樹",
+     "rooms": [
+      {
+       "id": "R9",
+       "adults": 4,
+       "children": 0
+      }
+     ],
+     "checkin": "2026-12-12",
+     "checkout": "2026-12-13",
+     "nights": 1,
+     "breakfast": "あり",
+     "channel": "電話"
+    },
+    "nameEntered": "山内 直樹",
+    "nameTruth": "山内 直樹",
+    "voice": false
+   }
+  },
+  {
+   "id": "F008",
+   "resp": {
+    "at": "2026-12-13 10:54",
+    "kind": "取消",
+    "via": "",
+    "name": "",
+    "phone": "",
+    "checkin": "2026-12-22",
+    "room": "朝霧",
+    "yado": "はい"
+   },
+   "ans": {
+    "kind": "cancel",
+    "bid": "b109",
+    "expect": "登録",
+    "truth": null,
+    "cancelled": {
+     "bid": "b109",
+     "number": null,
+     "guest": "青木 拓也",
+     "rooms": [
+      {
+       "id": "R2",
+       "adults": 1,
+       "children": 0
+      }
+     ],
+     "checkin": "2026-12-22",
+     "checkout": "2026-12-23",
+     "nights": 1,
+     "breakfast": "なし",
+     "channel": "電話"
+    }
+   }
+  },
+  {
+   "id": "F009",
+   "resp": {
+    "at": "2026-12-14 12:12",
+    "kind": "変更",
+    "via": "",
+    "name": "",
+    "phone": "",
+    "checkin": "2027-01-12",
+    "nights": "3",
+    "room": "蘭",
+    "adults": "1",
+    "children": "0",
+    "breakfast": "朝食あり",
+    "time": "未定",
+    "memo": "",
+    "origRoom": "（同じ）",
+    "origDate": "2027-01-13",
+    "yado": "あとで"
+   },
+   "ans": {
+    "kind": "change",
+    "bid": "b125",
+    "expect": "登録",
+    "truth": {
+     "bid": "b125",
+     "number": null,
+     "guest": "Leo Dubois",
+     "rooms": [
+      {
+       "id": "R7",
+       "adults": 1,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-01-12",
+     "checkout": "2027-01-15",
+     "nights": 3,
+     "breakfast": "あり",
+     "channel": "メール"
+    },
+    "changed": [
+     "dates"
+    ]
+   }
+  },
+  {
+   "id": "F010",
+   "resp": {
+    "at": "2026-12-16 10:03",
+    "kind": "新規",
+    "via": "電話",
+    "name": "坂口 麻衣",
+    "phone": "090-0000-4546",
+    "checkin": "2027-01-04",
+    "nights": "2",
+    "room": "蘭",
+    "adults": "1",
+    "children": "0",
+    "breakfast": "朝食あり",
+    "time": "17:00",
+    "memo": "",
+    "yado": "はい"
+   },
+   "ans": {
+    "kind": "new",
+    "bid": "b118",
+    "expect": "登録",
+    "channel": "電話",
+    "truth": {
+     "bid": "b118",
+     "number": null,
+     "guest": "坂口 麻衣",
+     "rooms": [
+      {
+       "id": "R7",
+       "adults": 1,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-01-04",
+     "checkout": "2027-01-06",
+     "nights": 2,
+     "breakfast": "あり",
+     "channel": "電話"
+    },
+    "nameEntered": "坂口 麻衣",
+    "nameTruth": "坂口 麻衣",
+    "voice": false
+   }
+  },
+  {
+   "id": "F011",
+   "resp": {
+    "at": "2026-12-21 08:50",
+    "kind": "変更",
+    "via": "",
+    "name": "",
+    "phone": "",
+    "checkin": "2027-01-04",
+    "nights": "2",
+    "room": "暁",
+    "adults": "1",
+    "children": "0",
+    "breakfast": "朝食あり",
+    "time": "17:00",
+    "memo": "",
+    "origRoom": "蘭",
+    "origDate": "2027-01-04",
+    "yado": "あとで"
+   },
+   "ans": {
+    "kind": "change",
+    "bid": "b118",
+    "expect": "登録",
+    "truth": {
+     "bid": "b118",
+     "number": null,
+     "guest": "坂口 麻衣",
+     "rooms": [
+      {
+       "id": "R1",
+       "adults": 1,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-01-04",
+     "checkout": "2027-01-06",
+     "nights": 2,
+     "breakfast": "あり",
+     "channel": "電話"
+    },
+    "changed": [
+     "room"
+    ]
+   }
+  },
+  {
+   "id": "F012",
+   "resp": {
+    "at": "2026-12-23 10:25",
+    "kind": "新規",
+    "via": "FAX",
+    "name": "スギヤマ 様",
+    "phone": "090-0000-8390",
+    "checkin": "2027-02-10",
+    "nights": "1",
+    "room": "蘭",
+    "adults": "1",
+    "children": "0",
+    "breakfast": "朝食あり",
+    "time": "15:00",
+    "memo": "",
+    "yado": "はい"
+   },
+   "ans": {
+    "kind": "new",
+    "bid": "b121",
+    "expect": "登録",
+    "channel": "FAX",
+    "truth": {
+     "bid": "b121",
+     "number": null,
+     "guest": "杉山 直樹",
+     "rooms": [
+      {
+       "id": "R7",
+       "adults": 1,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-02-10",
+     "checkout": "2027-02-11",
+     "nights": 1,
+     "breakfast": "あり",
+     "channel": "FAX"
+    },
+    "nameEntered": "スギヤマ 様",
+    "nameTruth": "杉山 直樹",
+    "voice": true
+   }
+  },
+  {
+   "id": "F013",
+   "resp": {
+    "at": {
+     "base": "2026-12-23 10:25",
+     "sec": 0.5
+    },
+    "kind": "新規",
+    "via": "FAX",
+    "name": "スギヤマ 様",
+    "phone": "090-0000-8390",
+    "checkin": "2027-02-10",
+    "nights": "1",
+    "room": "蘭",
+    "adults": "1",
+    "children": "0",
+    "breakfast": "朝食あり",
+    "time": "15:00",
+    "memo": "",
+    "yado": "はい",
+    "atSec": {
+     "base": "2026-12-23 10:25",
+     "sec": 0.5
+    }
+   },
+   "ans": {
+    "kind": "new",
+    "bid": "b121",
+    "expect": "読み飛ばし",
+    "channel": "FAX",
+    "doubleOf": true,
+    "gapSec": 0.5,
+    "truth": {
+     "bid": "b121",
+     "number": null,
+     "guest": "杉山 直樹",
+     "rooms": [
+      {
+       "id": "R7",
+       "adults": 1,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-02-10",
+     "checkout": "2027-02-11",
+     "nights": 1,
+     "breakfast": "あり",
+     "channel": "FAX"
+    }
+   }
+  },
+  {
+   "id": "F014",
+   "resp": {
+    "at": "2026-12-24 10:12",
+    "kind": "新規",
+    "via": "電話",
+    "name": "斉藤 翔",
+    "phone": "090-0000-2240",
+    "checkin": "2026-12-26",
+    "nights": "1",
+    "room": "しおⅠ",
+    "adults": "3",
+    "children": "0",
+    "breakfast": "素泊まり",
+    "time": "未定",
+    "memo": "",
+    "yado": "はい"
+   },
+   "ans": {
+    "kind": "new",
+    "bid": "b130",
+    "expect": "登録",
+    "channel": "電話",
+    "truth": {
+     "bid": "b130",
+     "number": null,
+     "guest": "斉藤 翔",
+     "rooms": [
+      {
+       "id": "R5",
+       "adults": 3,
+       "children": 0
+      }
+     ],
+     "checkin": "2026-12-26",
+     "checkout": "2026-12-27",
+     "nights": 1,
+     "breakfast": "なし",
+     "channel": "電話"
+    },
+    "nameEntered": "斉藤 翔",
+    "nameTruth": "斉藤 翔",
+    "voice": false
+   }
+  },
+  {
+   "id": "F015",
+   "resp": {
+    "at": "2026-12-25 15:14",
+    "kind": "新規",
+    "via": "メール",
+    "name": "Ava 様",
+    "phone": "",
+    "checkin": "2027-01-18",
+    "nights": "1",
+    "room": "朝霧",
+    "adults": "2",
+    "children": "0",
+    "breakfast": "素泊まり",
+    "time": "未定",
+    "memo": "",
+    "yado": "はい"
+   },
+   "ans": {
+    "kind": "new",
+    "bid": "b128",
+    "expect": "登録",
+    "channel": "メール",
+    "truth": {
+     "bid": "b128",
+     "number": null,
+     "guest": "Ava Park",
+     "rooms": [
+      {
+       "id": "R2",
+       "adults": 2,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-01-18",
+     "checkout": "2027-01-19",
+     "nights": 1,
+     "breakfast": "なし",
+     "channel": "メール"
+    },
+    "nameEntered": "Ava 様",
+    "nameTruth": "Ava Park",
+    "voice": true
+   }
+  },
+  {
+   "id": "F016",
+   "resp": {
+    "at": "2026-12-26 10:20",
+    "kind": "新規",
+    "via": "電話",
+    "name": "森田 美穂",
+    "phone": "090-0000-3630",
+    "checkin": "2027-01-31",
+    "nights": "2",
+    "room": "ひなた",
+    "adults": "6",
+    "children": "0",
+    "breakfast": "素泊まり",
+    "time": "15:00",
+    "memo": "",
+    "yado": "はい"
+   },
+   "ans": {
+    "kind": "new",
+    "bid": "b108",
+    "expect": "登録",
+    "channel": "電話",
+    "truth": {
+     "bid": "b108",
+     "number": null,
+     "guest": "森田 美穂",
+     "rooms": [
+      {
+       "id": "R9",
+       "adults": 6,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-01-31",
+     "checkout": "2027-02-02",
+     "nights": 2,
+     "breakfast": "なし",
+     "channel": "電話"
+    },
+    "nameEntered": "森田 美穂",
+    "nameTruth": "森田 美穂",
+    "voice": false
+   }
+  },
+  {
+   "id": "F017",
+   "resp": {
+    "at": "2026-12-31 14:01",
+    "kind": "新規",
+    "via": "",
+    "name": "前川 和也",
+    "phone": "090-0000-5187",
+    "checkin": "2027-01-06",
+    "nights": "5",
+    "room": "蘭",
+    "adults": "1",
+    "children": "0",
+    "breakfast": "朝食あり",
+    "time": "17:00",
+    "memo": "",
+    "yado": "はい"
+   },
+   "ans": {
+    "kind": "new",
+    "bid": "b113",
+    "expect": "登録",
+    "channel": "電話",
+    "truth": {
+     "bid": "b113",
+     "number": null,
+     "guest": "前川 和也",
+     "rooms": [
+      {
+       "id": "R7",
+       "adults": 1,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-01-06",
+     "checkout": "2027-01-11",
+     "nights": 5,
+     "breakfast": "あり",
+     "channel": "電話"
+    },
+    "nameEntered": "前川 和也",
+    "nameTruth": "前川 和也",
+    "voice": false
+   }
+  },
+  {
+   "id": "F018",
+   "resp": {
+    "at": "2027-01-01 17:54",
+    "kind": "新規",
+    "via": "",
+    "name": "川野 健一",
+    "phone": "090-0000-2578",
+    "checkin": "2027-01-23",
+    "nights": "2",
+    "room": "桐",
+    "adults": "1",
+    "children": "0",
+    "breakfast": "素泊まり",
+    "time": "18:00",
+    "memo": "",
+    "yado": "はい"
+   },
+   "ans": {
+    "kind": "new",
+    "bid": "b119",
+    "expect": "登録",
+    "channel": "電話",
+    "truth": {
+     "bid": "b119",
+     "number": null,
+     "guest": "河野 健一",
+     "rooms": [
+      {
+       "id": "R8",
+       "adults": 1,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-01-23",
+     "checkout": "2027-01-25",
+     "nights": 2,
+     "breakfast": "なし",
+     "channel": "電話"
+    },
+    "nameEntered": "川野 健一",
+    "nameTruth": "河野 健一",
+    "voice": true
+   }
+  },
+  {
+   "id": "F019",
+   "resp": {
+    "at": "2027-01-03 13:08",
+    "kind": "新規",
+    "via": "FAX",
+    "name": "松井 翔",
+    "phone": "090-0000-2570",
+    "checkin": "2027-01-10",
+    "nights": "1",
+    "room": "しおⅠ",
+    "adults": "2",
+    "children": "0",
+    "breakfast": "朝食あり",
+    "time": "未定",
+    "memo": "",
+    "yado": "はい"
+   },
+   "ans": {
+    "kind": "new",
+    "bid": "b120",
+    "expect": "登録",
+    "channel": "FAX",
+    "truth": {
+     "bid": "b120",
+     "number": null,
+     "guest": "松井 翔",
+     "rooms": [
+      {
+       "id": "R5",
+       "adults": 2,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-01-10",
+     "checkout": "2027-01-11",
+     "nights": 1,
+     "breakfast": "あり",
+     "channel": "FAX"
+    },
+    "nameEntered": "松井 翔",
+    "nameTruth": "松井 翔",
+    "voice": false
+   }
+  },
+  {
+   "id": "F020",
+   "resp": {
+    "at": "2027-01-03 20:00",
+    "kind": "取消",
+    "via": "",
+    "name": "",
+    "phone": "",
+    "checkin": "2027-01-06",
+    "room": "蘭",
+    "yado": "あとで"
+   },
+   "ans": {
+    "kind": "cancel",
+    "bid": "b113",
+    "expect": "登録",
+    "truth": null,
+    "cancelled": {
+     "bid": "b113",
+     "number": null,
+     "guest": "前川 和也",
+     "rooms": [
+      {
+       "id": "R7",
+       "adults": 1,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-01-06",
+     "checkout": "2027-01-11",
+     "nights": 5,
+     "breakfast": "あり",
+     "channel": "電話"
+    }
+   }
+  },
+  {
+   "id": "F021",
+   "resp": {
+    "at": "2027-01-07 09:16",
+    "kind": "新規",
+    "via": "メール",
+    "name": "河野 恵子",
+    "phone": "",
+    "checkin": "2027-02-08",
+    "nights": "3",
+    "room": "しおⅠ",
+    "adults": "2",
+    "children": "0",
+    "breakfast": "朝食あり",
+    "time": "15:00",
+    "memo": "到着が遅くなるかもしれません。",
+    "yado": "はい"
+   },
+   "ans": {
+    "kind": "new",
+    "bid": "b124",
+    "expect": "登録",
+    "channel": "メール",
+    "truth": {
+     "bid": "b124",
+     "number": null,
+     "guest": "河野 恵子",
+     "rooms": [
+      {
+       "id": "R5",
+       "adults": 2,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-02-08",
+     "checkout": "2027-02-11",
+     "nights": 3,
+     "breakfast": "あり",
+     "channel": "メール"
+    },
+    "nameEntered": "河野 恵子",
+    "nameTruth": "河野 恵子",
+    "voice": false
+   }
+  },
+  {
+   "id": "F022",
+   "resp": {
+    "at": "2027-01-08 08:29",
+    "kind": "新規",
+    "via": "電話",
+    "name": "若林 奈々",
+    "phone": "090-0000-6069",
+    "checkin": "2027-01-28",
+    "nights": "3",
+    "room": "暁",
+    "adults": "2",
+    "children": "0",
+    "breakfast": "素泊まり",
+    "time": "未定",
+    "memo": "",
+    "yado": "はい"
+   },
+   "ans": {
+    "kind": "new",
+    "bid": "b110",
+    "expect": "登録",
+    "channel": "電話",
+    "truth": {
+     "bid": "b110",
+     "number": null,
+     "guest": "若林 奈々",
+     "rooms": [
+      {
+       "id": "R1",
+       "adults": 2,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-01-28",
+     "checkout": "2027-01-31",
+     "nights": 3,
+     "breakfast": "なし",
+     "channel": "電話"
+    },
+    "nameEntered": "若林 奈々",
+    "nameTruth": "若林 奈々",
+    "voice": false
+   }
+  },
+  {
+   "id": "F023",
+   "resp": {
+    "at": "2027-01-12 11:48",
+    "kind": "新規",
+    "via": "メール",
+    "name": "上田 修",
+    "phone": "",
+    "checkin": "2027-02-10",
+    "nights": "2",
+    "room": "桐",
+    "adults": "6",
+    "children": "0",
+    "breakfast": "素泊まり",
+    "time": "未定",
+    "memo": "",
+    "yado": "あとで"
+   },
+   "ans": {
+    "kind": "new",
+    "bid": "b129",
+    "expect": "登録",
+    "channel": "メール",
+    "truth": {
+     "bid": "b129",
+     "number": null,
+     "guest": "上田 修",
+     "rooms": [
+      {
+       "id": "R8",
+       "adults": 6,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-02-10",
+     "checkout": "2027-02-12",
+     "nights": 2,
+     "breakfast": "なし",
+     "channel": "メール"
+    },
+    "nameEntered": "上田 修",
+    "nameTruth": "上田 修",
+    "voice": false
+   }
+  },
+  {
+   "id": "F024",
+   "resp": {
+    "at": "2027-01-12 17:44",
+    "kind": "変更",
+    "via": "",
+    "name": "",
+    "phone": "",
+    "checkin": "2027-02-11",
+    "nights": "2",
+    "room": "桐",
+    "adults": "6",
+    "children": "0",
+    "breakfast": "素泊まり",
+    "time": "未定",
+    "memo": "",
+    "origRoom": "（同じ）",
+    "origDate": "2027-02-10",
+    "yado": "あとで"
+   },
+   "ans": {
+    "kind": "change",
+    "bid": "b129",
+    "expect": "登録",
+    "truth": {
+     "bid": "b129",
+     "number": null,
+     "guest": "上田 修",
+     "rooms": [
+      {
+       "id": "R8",
+       "adults": 6,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-02-11",
+     "checkout": "2027-02-13",
+     "nights": 2,
+     "breakfast": "なし",
+     "channel": "メール"
+    },
+    "changed": [
+     "dates"
+    ]
+   }
+  },
+  {
+   "id": "F025",
+   "resp": {
+    "at": "2027-01-13 10:19",
+    "kind": "新規",
+    "via": "",
+    "name": "横山 健一",
+    "phone": "090-0000-2896",
+    "checkin": "2027-02-17",
+    "nights": "1",
+    "room": "しおⅠ",
+    "adults": "2",
+    "children": "0",
+    "breakfast": "朝食あり",
+    "time": "15:00",
+    "memo": "",
+    "yado": "はい"
+   },
+   "ans": {
+    "kind": "new",
+    "bid": "b117",
+    "expect": "登録",
+    "channel": "電話",
+    "truth": {
+     "bid": "b117",
+     "number": null,
+     "guest": "横山 健一",
+     "rooms": [
+      {
+       "id": "R5",
+       "adults": 2,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-02-17",
+     "checkout": "2027-02-18",
+     "nights": 1,
+     "breakfast": "あり",
+     "channel": "電話"
+    },
+    "nameEntered": "横山 健一",
+    "nameTruth": "横山 健一",
+    "voice": false
+   }
+  },
+  {
+   "id": "F026",
+   "resp": {
+    "at": "2027-01-14 12:55",
+    "kind": "新規",
+    "via": "電話",
+    "name": "橋本 舞",
+    "phone": "090-0000-5450",
+    "checkin": "2027-02-28",
+    "nights": "1",
+    "room": "蘭",
+    "adults": "2",
+    "children": "2",
+    "breakfast": "素泊まり",
+    "time": "未定",
+    "memo": "",
+    "yado": "あとで"
+   },
+   "ans": {
+    "kind": "new",
+    "bid": "b116",
+    "expect": "登録",
+    "channel": "電話",
+    "truth": {
+     "bid": "b116",
+     "number": null,
+     "guest": "橋本 舞",
+     "rooms": [
+      {
+       "id": "R7",
+       "adults": 2,
+       "children": 2
+      }
+     ],
+     "checkin": "2027-02-28",
+     "checkout": "2027-03-01",
+     "nights": 1,
+     "breakfast": "なし",
+     "channel": "電話"
+    },
+    "nameEntered": "橋本 舞",
+    "nameTruth": "橋本 舞",
+    "voice": false
+   }
+  },
+  {
+   "id": "F027",
+   "resp": {
+    "at": "2027-01-14 18:08",
+    "kind": "新規",
+    "via": "メール",
+    "name": "Noah Lee",
+    "phone": "",
+    "checkin": "2027-01-27",
+    "nights": "2",
+    "room": "しおⅠ",
+    "adults": "2",
+    "children": "0",
+    "breakfast": "素泊まり",
+    "time": "15:30",
+    "memo": "",
+    "yado": "はい"
+   },
+   "ans": {
+    "kind": "new",
+    "bid": "b126",
+    "expect": "登録",
+    "channel": "メール",
+    "truth": {
+     "bid": "b126",
+     "number": null,
+     "guest": "Noah Lee",
+     "rooms": [
+      {
+       "id": "R5",
+       "adults": 2,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-01-27",
+     "checkout": "2027-01-29",
+     "nights": 2,
+     "breakfast": "なし",
+     "channel": "メール"
+    },
+    "nameEntered": "Noah Lee",
+    "nameTruth": "Noah Lee",
+    "voice": false
+   }
+  },
+  {
+   "id": "F028",
+   "resp": {
+    "at": "2027-01-16 17:21",
+    "kind": "新規",
+    "via": "メール",
+    "name": "Lucas Dubois",
+    "phone": "",
+    "checkin": "2027-01-17",
+    "nights": "1",
+    "room": "蘭",
+    "adults": "2",
+    "children": "1",
+    "breakfast": "素泊まり",
+    "time": "19:00",
+    "memo": "到着が遅くなるかもしれません。",
+    "yado": "はい"
+   },
+   "ans": {
+    "kind": "new",
+    "bid": "b127",
+    "expect": "登録",
+    "channel": "メール",
+    "truth": {
+     "bid": "b127",
+     "number": null,
+     "guest": "Lucas Dubois",
+     "rooms": [
+      {
+       "id": "R7",
+       "adults": 2,
+       "children": 1
+      }
+     ],
+     "checkin": "2027-01-17",
+     "checkout": "2027-01-18",
+     "nights": 1,
+     "breakfast": "なし",
+     "channel": "メール"
+    },
+    "nameEntered": "Lucas Dubois",
+    "nameTruth": "Lucas Dubois",
+    "voice": false
+   }
+  },
+  {
+   "id": "F029",
+   "resp": {
+    "at": "2027-01-18 17:00",
+    "kind": "取消",
+    "via": "",
+    "name": "",
+    "phone": "",
+    "checkin": "2027-01-27",
+    "room": "しおⅠ",
+    "yado": "あとで"
+   },
+   "ans": {
+    "kind": "cancel",
+    "bid": "b126",
+    "expect": "登録",
+    "truth": null,
+    "cancelled": {
+     "bid": "b126",
+     "number": null,
+     "guest": "Noah Lee",
+     "rooms": [
+      {
+       "id": "R5",
+       "adults": 2,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-01-27",
+     "checkout": "2027-01-29",
+     "nights": 2,
+     "breakfast": "なし",
+     "channel": "メール"
+    }
+   }
+  },
+  {
+   "id": "F030",
+   "resp": {
+    "at": "2027-01-23 16:12",
+    "kind": "新規",
+    "via": "FAX",
+    "name": "森田 千尋",
+    "phone": "090-0000-4776",
+    "checkin": "2027-02-05",
+    "nights": "1",
+    "room": "しおⅡ",
+    "adults": "3",
+    "children": "0",
+    "breakfast": "朝食あり",
+    "time": "15:30",
+    "memo": "",
+    "yado": "あとで"
+   },
+   "ans": {
+    "kind": "new",
+    "bid": "b122",
+    "expect": "登録",
+    "channel": "FAX",
+    "truth": {
+     "bid": "b122",
+     "number": null,
+     "guest": "森田 千尋",
+     "rooms": [
+      {
+       "id": "R6",
+       "adults": 3,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-02-05",
+     "checkout": "2027-02-06",
+     "nights": 1,
+     "breakfast": "あり",
+     "channel": "FAX"
+    },
+    "nameEntered": "森田 千尋",
+    "nameTruth": "森田 千尋",
+    "voice": false
+   }
+  },
+  {
+   "id": "F031",
+   "resp": {
+    "at": "2027-01-24 09:56",
+    "kind": "新規",
+    "via": "",
+    "name": "石井 誠",
+    "phone": "090-0000-1258",
+    "checkin": "2027-03-08",
+    "nights": "2",
+    "room": "蘭",
+    "adults": "2",
+    "children": "0",
+    "breakfast": "朝食あり",
+    "time": "未定",
+    "memo": "",
+    "yado": "はい"
+   },
+   "ans": {
+    "kind": "new",
+    "bid": "b115",
+    "expect": "登録",
+    "channel": "電話",
+    "truth": {
+     "bid": "b115",
+     "number": null,
+     "guest": "石井 誠",
+     "rooms": [
+      {
+       "id": "R7",
+       "adults": 2,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-03-08",
+     "checkout": "2027-03-10",
+     "nights": 2,
+     "breakfast": "あり",
+     "channel": "電話"
+    },
+    "nameEntered": "石井 誠",
+    "nameTruth": "石井 誠",
+    "voice": false
+   }
+  },
+  {
+   "id": "F032",
+   "resp": {
+    "at": "2027-01-26 19:08",
+    "kind": "変更",
+    "via": "",
+    "name": "",
+    "phone": "",
+    "checkin": "2027-02-05",
+    "nights": "1",
+    "room": "桐",
+    "adults": "3",
+    "children": "0",
+    "breakfast": "朝食あり",
+    "time": "15:30",
+    "memo": "",
+    "origRoom": "しおⅡ",
+    "origDate": "2027-02-05",
+    "yado": "はい"
+   },
+   "ans": {
+    "kind": "change",
+    "bid": "b122",
+    "expect": "登録",
+    "truth": {
+     "bid": "b122",
+     "number": null,
+     "guest": "森田 千尋",
+     "rooms": [
+      {
+       "id": "R8",
+       "adults": 3,
+       "children": 0
+      }
+     ],
+     "checkin": "2027-02-05",
+     "checkout": "2027-02-06",
+     "nights": 1,
+     "breakfast": "あり",
+     "channel": "FAX"
+    },
+    "changed": [
+     "room"
+    ]
+   }
+  }
+ ],
+ "bookings": {
+  "b001": {
+   "bid": "b001",
+   "number": "TN-250136",
+   "guest": "横山 麻衣",
+   "rooms": [
+    {
+     "id": "R1",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2026-12-24",
+   "checkout": "2026-12-25",
+   "nights": 1,
+   "breakfast": "あり",
+   "channel": "たびねこ予約",
+   "cancelled": null,
+   "site": "tabineko",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b002": {
+   "bid": "b002",
+   "number": "SM-56005",
+   "guest": "岡本 恵子",
+   "rooms": [
+    {
+     "id": "R2",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2026-12-26",
+   "checkout": "2026-12-28",
+   "nights": 2,
+   "breakfast": "あり",
+   "channel": "そらまめトラベル",
+   "cancelled": null,
+   "site": "soramame",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b003": {
+   "bid": "b003",
+   "number": "SW-89037",
+   "guest": "Lucas Silva",
+   "rooms": [
+    {
+     "id": "R3",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2026-12-26",
+   "checkout": "2026-12-27",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "StayWagon",
+   "cancelled": "2026-12-15 04:55",
+   "site": "staywagon",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b004": {
+   "bid": "b004",
+   "number": "YK-7915",
+   "guest": "浜田 美穂",
+   "rooms": [
+    {
+     "id": "R4",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2026-12-26",
+   "checkout": "2026-12-29",
+   "nights": 3,
+   "breakfast": "なし",
+   "channel": "ゆけむりネット",
+   "cancelled": "2026-12-20 21:15",
+   "site": "yukemuri",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b005": {
+   "bid": "b005",
+   "number": "KM-10520",
+   "guest": "渡部 修",
+   "rooms": [
+    {
+     "id": "R7",
+     "adults": 3,
+     "children": 0
+    }
+   ],
+   "checkin": "2026-12-24",
+   "checkout": "2026-12-25",
+   "nights": 1,
+   "breakfast": "あり",
+   "channel": "ねこのて予約エンジン",
+   "cancelled": null,
+   "site": "nekonote",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b006": {
+   "bid": "b006",
+   "number": "TN-250140",
+   "guest": "上田 真由美",
+   "rooms": [
+    {
+     "id": "R6",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2026-12-26",
+   "checkout": "2026-12-28",
+   "nights": 2,
+   "breakfast": "あり",
+   "channel": "たびねこ予約",
+   "cancelled": null,
+   "site": "tabineko",
+   "trap": "room_change",
+   "overlapWith": null
+  },
+  "b007": {
+   "bid": "b007",
+   "number": "SM-56012",
+   "guest": "岡本 浩二",
+   "rooms": [
+    {
+     "id": "R9",
+     "adults": 2,
+     "children": 4
+    }
+   ],
+   "checkin": "2026-12-26",
+   "checkout": "2026-12-27",
+   "nights": 1,
+   "breakfast": "あり",
+   "channel": "そらまめトラベル",
+   "cancelled": null,
+   "site": "soramame",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b008": {
+   "bid": "b008",
+   "number": "KM-10545",
+   "guest": "宮本 理恵",
+   "rooms": [
+    {
+     "id": "R5",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2026-12-30",
+   "checkout": "2027-01-02",
+   "nights": 3,
+   "breakfast": "なし",
+   "channel": "ねこのて予約エンジン",
+   "cancelled": null,
+   "site": "nekonote",
+   "trap": null,
+   "overlapWith": "b096"
+  },
+  "b009": {
+   "bid": "b009",
+   "number": "KM-10569",
+   "guest": "松井 恵子",
+   "rooms": [
+    {
+     "id": "R6",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2026-12-30",
+   "checkout": "2027-01-02",
+   "nights": 3,
+   "breakfast": "なし",
+   "channel": "ねこのて予約エンジン",
+   "cancelled": "2026-12-21 11:37",
+   "site": "nekonote",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b010": {
+   "bid": "b010",
+   "number": "SM-56046",
+   "guest": "野口 拓也",
+   "rooms": [
+    {
+     "id": "R1",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-01",
+   "checkout": "2027-01-04",
+   "nights": 3,
+   "breakfast": "なし",
+   "channel": "そらまめトラベル",
+   "cancelled": null,
+   "site": "soramame",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b011": {
+   "bid": "b011",
+   "number": "SW-89043",
+   "guest": "Chloe Walker",
+   "rooms": [
+    {
+     "id": "R2",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2026-12-31",
+   "checkout": "2027-01-03",
+   "nights": 3,
+   "breakfast": "あり",
+   "channel": "StayWagon",
+   "cancelled": "2026-12-18 11:17",
+   "site": "staywagon",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b012": {
+   "bid": "b012",
+   "number": "TN-250145",
+   "guest": "島田 直樹",
+   "rooms": [
+    {
+     "id": "R3",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2026-12-29",
+   "checkout": "2027-01-01",
+   "nights": 3,
+   "breakfast": "あり",
+   "channel": "たびねこ予約",
+   "cancelled": null,
+   "site": "tabineko",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b013": {
+   "bid": "b013",
+   "number": "TN-250164",
+   "guest": "平野 大樹",
+   "rooms": [
+    {
+     "id": "R4",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2026-12-29",
+   "checkout": "2027-01-01",
+   "nights": 3,
+   "breakfast": "あり",
+   "channel": "たびねこ予約",
+   "cancelled": "2026-12-21 04:20",
+   "site": "tabineko",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b014": {
+   "bid": "b014",
+   "number": "TN-250179",
+   "guest": "横山 陽子",
+   "rooms": [
+    {
+     "id": "R7",
+     "adults": 5,
+     "children": 0
+    }
+   ],
+   "checkin": "2026-12-31",
+   "checkout": "2027-01-03",
+   "nights": 3,
+   "breakfast": "なし",
+   "channel": "たびねこ予約",
+   "cancelled": null,
+   "site": "tabineko",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b015": {
+   "bid": "b015",
+   "number": "SW-89054",
+   "guest": "Leo Wilson",
+   "rooms": [
+    {
+     "id": "R8",
+     "adults": 4,
+     "children": 2
+    }
+   ],
+   "checkin": "2026-12-31",
+   "checkout": "2027-01-03",
+   "nights": 3,
+   "breakfast": "なし",
+   "channel": "StayWagon",
+   "cancelled": "2026-12-24 14:02",
+   "site": "staywagon",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b016": {
+   "bid": "b016",
+   "number": "TN-250204",
+   "guest": "中島 陽子",
+   "rooms": [
+    {
+     "id": "R9",
+     "adults": 3,
+     "children": 4
+    }
+   ],
+   "checkin": "2026-12-31",
+   "checkout": "2027-01-03",
+   "nights": 3,
+   "breakfast": "なし",
+   "channel": "たびねこ予約",
+   "cancelled": null,
+   "site": "tabineko",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b017": {
+   "bid": "b017",
+   "number": "SM-56074",
+   "guest": "野口 真由美",
+   "rooms": [
+    {
+     "id": "R6",
+     "adults": 3,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-05",
+   "checkout": "2027-01-08",
+   "nights": 3,
+   "breakfast": "あり",
+   "channel": "そらまめトラベル",
+   "cancelled": null,
+   "site": "soramame",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b018": {
+   "bid": "b018",
+   "number": "KM-10599",
+   "guest": "Felix Novak",
+   "rooms": [
+    {
+     "id": "R2",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-03",
+   "checkout": "2027-01-05",
+   "nights": 2,
+   "breakfast": "あり",
+   "channel": "ねこのて予約エンジン",
+   "cancelled": null,
+   "site": "nekonote",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b019": {
+   "bid": "b019",
+   "number": "KM-10628",
+   "guest": "山内 翔",
+   "rooms": [
+    {
+     "id": "R6",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-04",
+   "checkout": "2027-01-05",
+   "nights": 1,
+   "breakfast": "あり",
+   "channel": "ねこのて予約エンジン",
+   "cancelled": null,
+   "site": "nekonote",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b020": {
+   "bid": "b020",
+   "number": "TN-250233",
+   "guest": "Liam Fischer",
+   "rooms": [
+    {
+     "id": "R3",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2026-12-05",
+   "checkout": "2026-12-06",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "たびねこ予約",
+   "cancelled": null,
+   "site": "tabineko",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b021": {
+   "bid": "b021",
+   "number": "SW-89067",
+   "guest": "Mia Fischer",
+   "rooms": [
+    {
+     "id": "R4",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2026-12-09",
+   "checkout": "2026-12-11",
+   "nights": 2,
+   "breakfast": "なし",
+   "channel": "StayWagon",
+   "cancelled": null,
+   "site": "staywagon",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b022": {
+   "bid": "b022",
+   "number": "SM-56091",
+   "guest": "坂口 誠",
+   "rooms": [
+    {
+     "id": "R4",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2026-12-11",
+   "checkout": "2026-12-12",
+   "nights": 1,
+   "breakfast": "あり",
+   "channel": "そらまめトラベル",
+   "cancelled": null,
+   "site": "soramame",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b023": {
+   "bid": "b023",
+   "number": "YK-7928",
+   "guest": "上田 和也",
+   "rooms": [
+    {
+     "id": "R7",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2026-12-14",
+   "checkout": "2026-12-15",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "ゆけむりネット",
+   "cancelled": null,
+   "site": "yukemuri",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b024": {
+   "bid": "b024",
+   "number": "KM-10646",
+   "guest": "Emma Schmidt",
+   "rooms": [
+    {
+     "id": "R3",
+     "adults": 5,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-01",
+   "checkout": "2027-01-02",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "ねこのて予約エンジン",
+   "cancelled": null,
+   "site": "nekonote",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b025": {
+   "bid": "b025",
+   "number": "TN-250267",
+   "guest": "坂口 直樹",
+   "rooms": [
+    {
+     "id": "R4",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-02",
+   "checkout": "2027-01-03",
+   "nights": 1,
+   "breakfast": "あり",
+   "channel": "たびねこ予約",
+   "cancelled": null,
+   "site": "tabineko",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b026": {
+   "bid": "b026",
+   "number": "SM-56128",
+   "guest": "西川 健一",
+   "rooms": [
+    {
+     "id": "R3",
+     "adults": 3,
+     "children": 2
+    }
+   ],
+   "checkin": "2027-01-31",
+   "checkout": "2027-02-01",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "そらまめトラベル",
+   "cancelled": null,
+   "site": "soramame",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b027": {
+   "bid": "b027",
+   "number": "SW-89070",
+   "guest": "Ava Dubois",
+   "rooms": [
+    {
+     "id": "R8",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-31",
+   "checkout": "2027-02-02",
+   "nights": 2,
+   "breakfast": "あり",
+   "channel": "StayWagon",
+   "cancelled": null,
+   "site": "staywagon",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b028": {
+   "bid": "b028",
+   "number": "KM-10650",
+   "guest": "片山 早紀",
+   "rooms": [
+    {
+     "id": "R5",
+     "adults": 3,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-15",
+   "checkout": "2027-01-17",
+   "nights": 2,
+   "breakfast": "なし",
+   "channel": "ねこのて予約エンジン",
+   "cancelled": "2026-12-25 06:23",
+   "site": "nekonote",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b029": {
+   "bid": "b029",
+   "number": "SM-56156",
+   "guest": "山内 友美",
+   "rooms": [
+    {
+     "id": "R3",
+     "adults": 2,
+     "children": 0
+    },
+    {
+     "id": "R7",
+     "adults": 2,
+     "children": 1
+    }
+   ],
+   "checkin": "2027-02-02",
+   "checkout": "2027-02-04",
+   "nights": 2,
+   "breakfast": "なし",
+   "channel": "そらまめトラベル",
+   "cancelled": "2026-12-22 11:14",
+   "site": "soramame",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b030": {
+   "bid": "b030",
+   "number": "SM-56164",
+   "guest": "堀 拓也",
+   "rooms": [
+    {
+     "id": "R4",
+     "adults": 1,
+     "children": 0
+    },
+    {
+     "id": "R9",
+     "adults": 6,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-10",
+   "checkout": "2027-01-13",
+   "nights": 3,
+   "breakfast": "なし",
+   "channel": "そらまめトラベル",
+   "cancelled": null,
+   "site": "soramame",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b031": {
+   "bid": "b031",
+   "number": "SM-56181",
+   "guest": "大野 友美",
+   "rooms": [
+    {
+     "id": "R3",
+     "adults": 2,
+     "children": 2
+    },
+    {
+     "id": "R4",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-02-17",
+   "checkout": "2027-02-20",
+   "nights": 3,
+   "breakfast": "あり",
+   "channel": "そらまめトラベル",
+   "cancelled": null,
+   "site": "soramame",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b032": {
+   "bid": "b032",
+   "number": "SM-56184",
+   "guest": "大野 美蘭",
+   "rooms": [
+    {
+     "id": "R3",
+     "adults": 3,
+     "children": 0
+    },
+    {
+     "id": "R5",
+     "adults": 3,
+     "children": 0
+    }
+   ],
+   "checkin": "2026-12-07",
+   "checkout": "2026-12-08",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "そらまめトラベル",
+   "cancelled": null,
+   "site": "soramame",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b033": {
+   "bid": "b033",
+   "number": "TN-250294",
+   "guest": "Olivia Silva",
+   "rooms": [
+    {
+     "id": "R2",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-30",
+   "checkout": "2027-01-31",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "たびねこ予約",
+   "cancelled": "2027-01-10 18:13",
+   "site": "tabineko",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b034": {
+   "bid": "b034",
+   "number": "SM-56202",
+   "guest": "千葉 早紀",
+   "rooms": [
+    {
+     "id": "R9",
+     "adults": 3,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-02-13",
+   "checkout": "2027-02-14",
+   "nights": 1,
+   "breakfast": "あり",
+   "channel": "そらまめトラベル",
+   "cancelled": null,
+   "site": "soramame",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b035": {
+   "bid": "b035",
+   "number": "SM-56231",
+   "guest": "片山 陽子",
+   "rooms": [
+    {
+     "id": "R2",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-03-10",
+   "checkout": "2027-03-11",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "そらまめトラベル",
+   "cancelled": null,
+   "site": "soramame",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b036": {
+   "bid": "b036",
+   "number": "KM-10678",
+   "guest": "川口 由香",
+   "rooms": [
+    {
+     "id": "R3",
+     "adults": 2,
+     "children": 1
+    }
+   ],
+   "checkin": "2027-01-10",
+   "checkout": "2027-01-11",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "ねこのて予約エンジン",
+   "cancelled": null,
+   "site": "nekonote",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b037": {
+   "bid": "b037",
+   "number": "SM-56264",
+   "guest": "Mia Novak",
+   "rooms": [
+    {
+     "id": "R3",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-03-04",
+   "checkout": "2027-03-06",
+   "nights": 2,
+   "breakfast": "なし",
+   "channel": "そらまめトラベル",
+   "cancelled": null,
+   "site": "soramame",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b038": {
+   "bid": "b038",
+   "number": "SW-89085",
+   "guest": "Lucas Taylor",
+   "rooms": [
+    {
+     "id": "R2",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-21",
+   "checkout": "2027-01-23",
+   "nights": 2,
+   "breakfast": "なし",
+   "channel": "StayWagon",
+   "cancelled": "2026-12-22 06:27",
+   "site": "staywagon",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b039": {
+   "bid": "b039",
+   "number": "TN-250323",
+   "guest": "竹内 麻衣",
+   "rooms": [
+    {
+     "id": "R8",
+     "adults": 6,
+     "children": 0
+    }
+   ],
+   "checkin": "2026-12-24",
+   "checkout": "2026-12-26",
+   "nights": 2,
+   "breakfast": "あり",
+   "channel": "たびねこ予約",
+   "cancelled": "2026-12-16 21:26",
+   "site": "tabineko",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b040": {
+   "bid": "b040",
+   "number": "TN-250351",
+   "guest": "桐野 美蘭",
+   "rooms": [
+    {
+     "id": "R1",
+     "adults": 3,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-02-16",
+   "checkout": "2027-02-18",
+   "nights": 2,
+   "breakfast": "なし",
+   "channel": "たびねこ予約",
+   "cancelled": null,
+   "site": "tabineko",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b041": {
+   "bid": "b041",
+   "number": "SW-89101",
+   "guest": "Hannah Novak",
+   "rooms": [
+    {
+     "id": "R9",
+     "adults": 2,
+     "children": 1
+    }
+   ],
+   "checkin": "2027-01-30",
+   "checkout": "2027-01-31",
+   "nights": 1,
+   "breakfast": "あり",
+   "channel": "StayWagon",
+   "cancelled": null,
+   "site": "staywagon",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b042": {
+   "bid": "b042",
+   "number": "KM-10695",
+   "guest": "橋本 誠",
+   "rooms": [
+    {
+     "id": "R9",
+     "adults": 4,
+     "children": 0
+    }
+   ],
+   "checkin": "2026-12-23",
+   "checkout": "2026-12-24",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "ねこのて予約エンジン",
+   "cancelled": null,
+   "site": "nekonote",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b043": {
+   "bid": "b043",
+   "number": "TN-250388",
+   "guest": "安田 陽子",
+   "rooms": [
+    {
+     "id": "R8",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-09",
+   "checkout": "2027-01-11",
+   "nights": 2,
+   "breakfast": "なし",
+   "channel": "たびねこ予約",
+   "cancelled": "2027-01-05 18:57",
+   "site": "tabineko",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b044": {
+   "bid": "b044",
+   "number": "SW-89126",
+   "guest": "Nora Kim",
+   "rooms": [
+    {
+     "id": "R5",
+     "adults": 3,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-03-20",
+   "checkout": "2027-03-21",
+   "nights": 1,
+   "breakfast": "あり",
+   "channel": "StayWagon",
+   "cancelled": null,
+   "site": "staywagon",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b045": {
+   "bid": "b045",
+   "number": "SM-56271",
+   "guest": "斉藤 修",
+   "rooms": [
+    {
+     "id": "R1",
+     "adults": 4,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-02-01",
+   "checkout": "2027-02-02",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "そらまめトラベル",
+   "cancelled": null,
+   "site": "soramame",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b046": {
+   "bid": "b046",
+   "number": "KM-10732",
+   "guest": "安田 康介",
+   "rooms": [
+    {
+     "id": "R6",
+     "adults": 3,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-04-01",
+   "checkout": "2027-04-02",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "ねこのて予約エンジン",
+   "cancelled": null,
+   "site": "nekonote",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b047": {
+   "bid": "b047",
+   "number": null,
+   "guest": "福田 誠",
+   "rooms": [
+    {
+     "id": "R9",
+     "adults": 2,
+     "children": 4
+    }
+   ],
+   "checkin": "2027-01-04",
+   "checkout": "2027-01-08",
+   "nights": 4,
+   "breakfast": "なし",
+   "channel": "見本の宿 公式 予約フォーム",
+   "cancelled": null,
+   "site": "form",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b048": {
+   "bid": "b048",
+   "number": "SM-56306",
+   "guest": "竹内 蘭子",
+   "rooms": [
+    {
+     "id": "R5",
+     "adults": 3,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-03-16",
+   "checkout": "2027-03-18",
+   "nights": 2,
+   "breakfast": "あり",
+   "channel": "そらまめトラベル",
+   "cancelled": null,
+   "site": "soramame",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b049": {
+   "bid": "b049",
+   "number": "SM-56324",
+   "guest": "平野 浩二",
+   "rooms": [
+    {
+     "id": "R4",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-02-15",
+   "checkout": "2027-02-17",
+   "nights": 2,
+   "breakfast": "なし",
+   "channel": "そらまめトラベル",
+   "cancelled": null,
+   "site": "soramame",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b050": {
+   "bid": "b050",
+   "number": "TN-250408",
+   "guest": "西川 悠斗",
+   "rooms": [
+    {
+     "id": "R2",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-03-25",
+   "checkout": "2027-03-26",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "たびねこ予約",
+   "cancelled": "2027-01-27 19:59",
+   "site": "tabineko",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b051": {
+   "bid": "b051",
+   "number": "SM-56331",
+   "guest": "前川 浩二",
+   "rooms": [
+    {
+     "id": "R1",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-03-19",
+   "checkout": "2027-03-21",
+   "nights": 2,
+   "breakfast": "あり",
+   "channel": "そらまめトラベル",
+   "cancelled": null,
+   "site": "soramame",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b052": {
+   "bid": "b052",
+   "number": "KM-10761",
+   "guest": "若林 健一",
+   "rooms": [
+    {
+     "id": "R6",
+     "adults": 2,
+     "children": 1
+    }
+   ],
+   "checkin": "2027-02-15",
+   "checkout": "2027-02-16",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "ねこのて予約エンジン",
+   "cancelled": null,
+   "site": "nekonote",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b053": {
+   "bid": "b053",
+   "number": "TN-250436",
+   "guest": "北村 拓也",
+   "rooms": [
+    {
+     "id": "R6",
+     "adults": 3,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-02-21",
+   "checkout": "2027-02-23",
+   "nights": 2,
+   "breakfast": "なし",
+   "channel": "たびねこ予約",
+   "cancelled": null,
+   "site": "tabineko",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b054": {
+   "bid": "b054",
+   "number": "SW-89146",
+   "guest": "Mia Garcia",
+   "rooms": [
+    {
+     "id": "R4",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-02-11",
+   "checkout": "2027-02-12",
+   "nights": 1,
+   "breakfast": "あり",
+   "channel": "StayWagon",
+   "cancelled": null,
+   "site": "staywagon",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b055": {
+   "bid": "b055",
+   "number": "TN-250461",
+   "guest": "北村 由香",
+   "rooms": [
+    {
+     "id": "R2",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-02-25",
+   "checkout": "2027-02-27",
+   "nights": 2,
+   "breakfast": "なし",
+   "channel": "たびねこ予約",
+   "cancelled": "2027-01-27 21:41",
+   "site": "tabineko",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b056": {
+   "bid": "b056",
+   "number": "KM-10774",
+   "guest": "Mia Dubois",
+   "rooms": [
+    {
+     "id": "R2",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-11",
+   "checkout": "2027-01-12",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "Nekonote Booking Engine",
+   "cancelled": null,
+   "site": "nekonote_en",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b057": {
+   "bid": "b057",
+   "number": "SW-89183",
+   "guest": "Mateo Fischer",
+   "rooms": [
+    {
+     "id": "R4",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-02-03",
+   "checkout": "2027-02-09",
+   "nights": 6,
+   "breakfast": "なし",
+   "channel": "StayWagon",
+   "cancelled": null,
+   "site": "staywagon",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b058": {
+   "bid": "b058",
+   "number": "SW-89200",
+   "guest": "Mia Jensen",
+   "rooms": [
+    {
+     "id": "R8",
+     "adults": 4,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-26",
+   "checkout": "2027-01-31",
+   "nights": 5,
+   "breakfast": "なし",
+   "channel": "StayWagon",
+   "cancelled": null,
+   "site": "staywagon",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b059": {
+   "bid": "b059",
+   "number": "SM-56350",
+   "guest": "島田 修",
+   "rooms": [
+    {
+     "id": "R5",
+     "adults": 2,
+     "children": 1
+    }
+   ],
+   "checkin": "2027-01-02",
+   "checkout": "2027-01-03",
+   "nights": 1,
+   "breakfast": "あり",
+   "channel": "そらまめトラベル",
+   "cancelled": null,
+   "site": "soramame",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b060": {
+   "bid": "b060",
+   "number": "TN-250464",
+   "guest": "安田 淳",
+   "rooms": [
+    {
+     "id": "R2",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-03-11",
+   "checkout": "2027-03-12",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "たびねこ予約",
+   "cancelled": null,
+   "site": "tabineko",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b061": {
+   "bid": "b061",
+   "number": "KM-10804",
+   "guest": "竹内 奈々",
+   "rooms": [
+    {
+     "id": "R1",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-02-24",
+   "checkout": "2027-02-25",
+   "nights": 1,
+   "breakfast": "あり",
+   "channel": "ねこのて予約エンジン",
+   "cancelled": "2027-01-03 06:42",
+   "site": "nekonote",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b062": {
+   "bid": "b062",
+   "number": "SW-89237",
+   "guest": "Liam Silva",
+   "rooms": [
+    {
+     "id": "R6",
+     "adults": 3,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-02-13",
+   "checkout": "2027-02-14",
+   "nights": 1,
+   "breakfast": "あり",
+   "channel": "StayWagon",
+   "cancelled": null,
+   "site": "staywagon",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b063": {
+   "bid": "b063",
+   "number": "TN-250474",
+   "guest": "渡部 友美",
+   "rooms": [
+    {
+     "id": "R3",
+     "adults": 3,
+     "children": 1
+    }
+   ],
+   "checkin": "2027-03-08",
+   "checkout": "2027-03-10",
+   "nights": 2,
+   "breakfast": "なし",
+   "channel": "たびねこ予約",
+   "cancelled": null,
+   "site": "tabineko",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b064": {
+   "bid": "b064",
+   "number": "YK-7934",
+   "guest": "橋本 和也",
+   "rooms": [
+    {
+     "id": "R5",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-02-24",
+   "checkout": "2027-02-25",
+   "nights": 1,
+   "breakfast": "あり",
+   "channel": "ゆけむりネット",
+   "cancelled": "2026-12-20 03:04",
+   "site": "yukemuri",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b065": {
+   "bid": "b065",
+   "number": "TN-250497",
+   "guest": "中島 淳",
+   "rooms": [
+    {
+     "id": "R4",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-03-04",
+   "checkout": "2027-03-07",
+   "nights": 3,
+   "breakfast": "なし",
+   "channel": "たびねこ予約",
+   "cancelled": null,
+   "site": "tabineko",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b066": {
+   "bid": "b066",
+   "number": "SM-56381",
+   "guest": "杉山 真由美",
+   "rooms": [
+    {
+     "id": "R8",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-03-17",
+   "checkout": "2027-03-19",
+   "nights": 2,
+   "breakfast": "あり",
+   "channel": "そらまめトラベル",
+   "cancelled": null,
+   "site": "soramame",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b067": {
+   "bid": "b067",
+   "number": "TN-250522",
+   "guest": "高田 彩",
+   "rooms": [
+    {
+     "id": "R5",
+     "adults": 2,
+     "children": 1
+    }
+   ],
+   "checkin": "2027-02-12",
+   "checkout": "2027-02-14",
+   "nights": 2,
+   "breakfast": "あり",
+   "channel": "たびねこ予約",
+   "cancelled": null,
+   "site": "tabineko",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b068": {
+   "bid": "b068",
+   "number": "TN-250549",
+   "guest": "宮本 拓也",
+   "rooms": [
+    {
+     "id": "R6",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2026-12-13",
+   "checkout": "2026-12-15",
+   "nights": 2,
+   "breakfast": "なし",
+   "channel": "たびねこ予約",
+   "cancelled": null,
+   "site": "tabineko",
+   "trap": "room_change",
+   "overlapWith": null
+  },
+  "b069": {
+   "bid": "b069",
+   "number": "TN-250585",
+   "guest": "吉川 淳",
+   "rooms": [
+    {
+     "id": "R3",
+     "adults": 5,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-03-24",
+   "checkout": "2027-03-25",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "たびねこ予約",
+   "cancelled": null,
+   "site": "tabineko",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b070": {
+   "bid": "b070",
+   "number": "TN-250597",
+   "guest": "松井 淳",
+   "rooms": [
+    {
+     "id": "R2",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-02-19",
+   "checkout": "2027-02-24",
+   "nights": 5,
+   "breakfast": "なし",
+   "channel": "たびねこ予約",
+   "cancelled": null,
+   "site": "tabineko",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b071": {
+   "bid": "b071",
+   "number": "SM-56407",
+   "guest": "渡部 隆之",
+   "rooms": [
+    {
+     "id": "R1",
+     "adults": 2,
+     "children": 1
+    }
+   ],
+   "checkin": "2026-12-27",
+   "checkout": "2026-12-31",
+   "nights": 4,
+   "breakfast": "あり",
+   "channel": "そらまめトラベル",
+   "cancelled": null,
+   "site": "soramame",
+   "trap": null,
+   "overlapWith": "b093"
+  },
+  "b072": {
+   "bid": "b072",
+   "number": "TN-250622",
+   "guest": "堀 舞",
+   "rooms": [
+    {
+     "id": "R2",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-02-15",
+   "checkout": "2027-02-16",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "たびねこ予約",
+   "cancelled": null,
+   "site": "tabineko",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b073": {
+   "bid": "b073",
+   "number": "SM-56427",
+   "guest": "大野 早紀",
+   "rooms": [
+    {
+     "id": "R5",
+     "adults": 3,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-11",
+   "checkout": "2027-01-12",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "そらまめトラベル",
+   "cancelled": null,
+   "site": "soramame",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b074": {
+   "bid": "b074",
+   "number": "TN-250630",
+   "guest": "北村 理恵",
+   "rooms": [
+    {
+     "id": "R6",
+     "adults": 3,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-02-02",
+   "checkout": "2027-02-04",
+   "nights": 2,
+   "breakfast": "なし",
+   "channel": "たびねこ予約",
+   "cancelled": null,
+   "site": "tabineko",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b075": {
+   "bid": "b075",
+   "number": "TN-250663",
+   "guest": "高田 早紀",
+   "rooms": [
+    {
+     "id": "R6",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-10",
+   "checkout": "2027-01-12",
+   "nights": 2,
+   "breakfast": "なし",
+   "channel": "たびねこ予約",
+   "cancelled": null,
+   "site": "tabineko",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b076": {
+   "bid": "b076",
+   "number": "KM-10838",
+   "guest": "Nora Silva",
+   "rooms": [
+    {
+     "id": "R6",
+     "adults": 3,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-02-25",
+   "checkout": "2027-03-01",
+   "nights": 4,
+   "breakfast": "あり",
+   "channel": "Nekonote Booking Engine",
+   "cancelled": null,
+   "site": "nekonote_en",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b077": {
+   "bid": "b077",
+   "number": "KM-10844",
+   "guest": "Emma Kim",
+   "rooms": [
+    {
+     "id": "R7",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-02-12",
+   "checkout": "2027-02-14",
+   "nights": 2,
+   "breakfast": "なし",
+   "channel": "Nekonote Booking Engine",
+   "cancelled": null,
+   "site": "nekonote_en",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b078": {
+   "bid": "b078",
+   "number": "SW-89255",
+   "guest": "Leo Kim",
+   "rooms": [
+    {
+     "id": "R8",
+     "adults": 2,
+     "children": 1
+    }
+   ],
+   "checkin": "2027-02-15",
+   "checkout": "2027-02-17",
+   "nights": 2,
+   "breakfast": "なし",
+   "channel": "StayWagon",
+   "cancelled": null,
+   "site": "staywagon",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b079": {
+   "bid": "b079",
+   "number": "YK-7947",
+   "guest": "佐々木 康介",
+   "rooms": [
+    {
+     "id": "R1",
+     "adults": 4,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-02-11",
+   "checkout": "2027-02-14",
+   "nights": 3,
+   "breakfast": "なし",
+   "channel": "ゆけむりネット",
+   "cancelled": null,
+   "site": "yukemuri",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b080": {
+   "bid": "b080",
+   "number": "KM-10851",
+   "guest": "Felix Kim",
+   "rooms": [
+    {
+     "id": "R2",
+     "adults": 3,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-02-16",
+   "checkout": "2027-02-18",
+   "nights": 2,
+   "breakfast": "なし",
+   "channel": "Nekonote Booking Engine",
+   "cancelled": null,
+   "site": "nekonote_en",
+   "trap": null,
+   "overlapWith": "b094"
+  },
+  "b081": {
+   "bid": "b081",
+   "number": null,
+   "guest": "青木 美穂",
+   "rooms": [
+    {
+     "id": "R3",
+     "adults": 4,
+     "children": 0
+    }
+   ],
+   "checkin": "2026-12-17",
+   "checkout": "2026-12-18",
+   "nights": 1,
+   "breakfast": "あり",
+   "channel": "見本の宿 公式 予約フォーム",
+   "cancelled": null,
+   "site": "form",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b082": {
+   "bid": "b082",
+   "number": "KM-10854",
+   "guest": "横山 千尋",
+   "rooms": [
+    {
+     "id": "R3",
+     "adults": 4,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-02-11",
+   "checkout": "2027-02-14",
+   "nights": 3,
+   "breakfast": "なし",
+   "channel": "ねこのて予約エンジン",
+   "cancelled": null,
+   "site": "nekonote",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b083": {
+   "bid": "b083",
+   "number": "KM-10863",
+   "guest": "Lucas Moreau",
+   "rooms": [
+    {
+     "id": "R3",
+     "adults": 5,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-03-14",
+   "checkout": "2027-03-17",
+   "nights": 3,
+   "breakfast": "あり",
+   "channel": "ねこのて予約エンジン",
+   "cancelled": null,
+   "site": "nekonote",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b084": {
+   "bid": "b084",
+   "number": "SW-89291",
+   "guest": "Liam Park",
+   "rooms": [
+    {
+     "id": "R4",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-02-23",
+   "checkout": "2027-02-25",
+   "nights": 2,
+   "breakfast": "なし",
+   "channel": "StayWagon",
+   "cancelled": null,
+   "site": "staywagon",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b085": {
+   "bid": "b085",
+   "number": "SW-89325",
+   "guest": "Olivia Novak",
+   "rooms": [
+    {
+     "id": "R3",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-29",
+   "checkout": "2027-01-30",
+   "nights": 1,
+   "breakfast": "あり",
+   "channel": "StayWagon",
+   "cancelled": null,
+   "site": "staywagon",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b086": {
+   "bid": "b086",
+   "number": "SM-56452",
+   "guest": "平野 恵子",
+   "rooms": [
+    {
+     "id": "R1",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-02-05",
+   "checkout": "2027-02-07",
+   "nights": 2,
+   "breakfast": "なし",
+   "channel": "そらまめトラベル",
+   "cancelled": null,
+   "site": "soramame",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b087": {
+   "bid": "b087",
+   "number": "TN-250680",
+   "guest": "山内 浩二",
+   "rooms": [
+    {
+     "id": "R8",
+     "adults": 3,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-18",
+   "checkout": "2027-01-19",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "たびねこ予約",
+   "cancelled": null,
+   "site": "tabineko",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b088": {
+   "bid": "b088",
+   "number": "TN-250702",
+   "guest": "石井 康介",
+   "rooms": [
+    {
+     "id": "R6",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-02-11",
+   "checkout": "2027-02-13",
+   "nights": 2,
+   "breakfast": "なし",
+   "channel": "たびねこ予約",
+   "cancelled": null,
+   "site": "tabineko",
+   "trap": null,
+   "overlapWith": "b095"
+  },
+  "b089": {
+   "bid": "b089",
+   "number": "SW-89355",
+   "guest": "Felix Silva",
+   "rooms": [
+    {
+     "id": "R2",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-02-28",
+   "checkout": "2027-03-03",
+   "nights": 3,
+   "breakfast": "なし",
+   "channel": "StayWagon",
+   "cancelled": null,
+   "site": "staywagon",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b090": {
+   "bid": "b090",
+   "number": "SM-56460",
+   "guest": "前川 恵子",
+   "rooms": [
+    {
+     "id": "R1",
+     "adults": 2,
+     "children": 2
+    }
+   ],
+   "checkin": "2027-01-09",
+   "checkout": "2027-01-14",
+   "nights": 5,
+   "breakfast": "なし",
+   "channel": "そらまめトラベル",
+   "cancelled": null,
+   "site": "soramame",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b091": {
+   "bid": "b091",
+   "number": null,
+   "guest": "平野 真由美",
+   "rooms": [
+    {
+     "id": "R6",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-03-15",
+   "checkout": "2027-03-16",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "見本の宿 公式 予約フォーム",
+   "cancelled": null,
+   "site": "form",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b092": {
+   "bid": "b092",
+   "number": "YK-7963",
+   "guest": "安田 和也",
+   "rooms": [
+    {
+     "id": "R3",
+     "adults": 3,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-05",
+   "checkout": "2027-01-06",
+   "nights": 1,
+   "breakfast": "あり",
+   "channel": "ゆけむりネット",
+   "cancelled": null,
+   "site": "yukemuri",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b093": {
+   "bid": "b093",
+   "number": "TN-250716",
+   "guest": "石井 恵子",
+   "rooms": [
+    {
+     "id": "R1",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2026-12-28",
+   "checkout": "2026-12-29",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "たびねこ予約",
+   "cancelled": null,
+   "site": "tabineko",
+   "trap": null,
+   "overlapWith": "b071"
+  },
+  "b094": {
+   "bid": "b094",
+   "number": "SW-89359",
+   "guest": "Ethan Martin",
+   "rooms": [
+    {
+     "id": "R2",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-02-16",
+   "checkout": "2027-02-17",
+   "nights": 1,
+   "breakfast": "あり",
+   "channel": "StayWagon",
+   "cancelled": null,
+   "site": "staywagon",
+   "trap": null,
+   "overlapWith": "b080"
+  },
+  "b095": {
+   "bid": "b095",
+   "number": "SM-56472",
+   "guest": "平野 隆之",
+   "rooms": [
+    {
+     "id": "R6",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-02-12",
+   "checkout": "2027-02-14",
+   "nights": 2,
+   "breakfast": "なし",
+   "channel": "そらまめトラベル",
+   "cancelled": null,
+   "site": "soramame",
+   "trap": null,
+   "overlapWith": "b088"
+  },
+  "b096": {
+   "bid": "b096",
+   "number": "SW-89380",
+   "guest": "Olivia Taylor",
+   "rooms": [
+    {
+     "id": "R5",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2026-12-31",
+   "checkout": "2027-01-01",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "StayWagon",
+   "cancelled": null,
+   "site": "staywagon",
+   "trap": null,
+   "overlapWith": "b008"
+  },
+  "b097": {
+   "bid": "b097",
+   "number": "SM-56503",
+   "guest": "前川 亮",
+   "rooms": [
+    {
+     "id": "R1",
+     "adults": 4,
+     "children": 0
+    }
+   ],
+   "checkin": "2026-12-21",
+   "checkout": "2026-12-22",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "そらまめトラベル",
+   "cancelled": "2026-12-21 05:31",
+   "site": "soramame",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b098": {
+   "bid": "b098",
+   "number": "TN-250727",
+   "guest": "岡本 真由美",
+   "rooms": [
+    {
+     "id": "R9",
+     "adults": 4,
+     "children": 1
+    }
+   ],
+   "checkin": "2027-02-08",
+   "checkout": "2027-02-10",
+   "nights": 2,
+   "breakfast": "あり",
+   "channel": "たびねこ予約",
+   "cancelled": null,
+   "site": "tabineko",
+   "trap": "unknown_room",
+   "overlapWith": null
+  },
+  "b099": {
+   "bid": "b099",
+   "number": "SM-56530",
+   "guest": "Emma Martin",
+   "rooms": [
+    {
+     "id": "R9",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-22",
+   "checkout": "2027-01-25",
+   "nights": 3,
+   "breakfast": "なし",
+   "channel": "そらまめトラベル",
+   "cancelled": null,
+   "site": "soramame",
+   "trap": "unknown_room",
+   "overlapWith": null
+  },
+  "b100": {
+   "bid": "b100",
+   "number": "TN-250740",
+   "guest": "中島 誠",
+   "rooms": [
+    {
+     "id": "R1",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-06",
+   "checkout": "2027-01-07",
+   "nights": 1,
+   "breakfast": "あり",
+   "channel": "たびねこ予約",
+   "cancelled": null,
+   "site": "tabineko",
+   "trap": "nights_mismatch",
+   "overlapWith": null
+  },
+  "b101": {
+   "bid": "b101",
+   "number": "TN-250751",
+   "guest": "若林 和也",
+   "rooms": [
+    {
+     "id": "R7",
+     "adults": 2,
+     "children": 1
+    }
+   ],
+   "checkin": "2027-01-23",
+   "checkout": "2027-01-25",
+   "nights": 2,
+   "breakfast": "あり",
+   "channel": "たびねこ予約",
+   "cancelled": null,
+   "site": "tabineko",
+   "trap": "nights_mismatch",
+   "overlapWith": null
+  },
+  "b102": {
+   "bid": "b102",
+   "number": "SW-89408",
+   "guest": "Leo Martin",
+   "rooms": [
+    {
+     "id": "R2",
+     "adults": 2,
+     "children": 1
+    }
+   ],
+   "checkin": "2027-01-09",
+   "checkout": "2027-01-11",
+   "nights": 2,
+   "breakfast": "なし",
+   "channel": "StayWagon",
+   "cancelled": null,
+   "site": "staywagon",
+   "trap": "ambiguous_date",
+   "overlapWith": null
+  },
+  "b103": {
+   "bid": "b103",
+   "number": "TN-238000",
+   "guest": "斉藤 麻衣",
+   "rooms": [
+    {
+     "id": "R8",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-07",
+   "checkout": "2027-01-08",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "たびねこ予約",
+   "cancelled": null,
+   "site": "tabineko",
+   "trap": "orphan_change",
+   "overlapWith": null
+  },
+  "b104": {
+   "bid": "b104",
+   "number": "SW-87001",
+   "guest": "Grace Martin",
+   "rooms": [
+    {
+     "id": "R8",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-25",
+   "checkout": "2027-01-26",
+   "nights": 1,
+   "breakfast": "あり",
+   "channel": "StayWagon",
+   "cancelled": null,
+   "site": "staywagon",
+   "trap": "orphan_change",
+   "overlapWith": null
+  },
+  "b105": {
+   "bid": "b105",
+   "number": "SM-56551",
+   "guest": "山内 理恵",
+   "rooms": [
+    {
+     "id": "R8",
+     "adults": 3,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-12",
+   "checkout": "2027-01-15",
+   "nights": 3,
+   "breakfast": "あり",
+   "channel": "そらまめトラベル",
+   "cancelled": null,
+   "site": "soramame",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b106": {
+   "bid": "b106",
+   "number": "TN-250774",
+   "guest": "Felix Garcia",
+   "rooms": [
+    {
+     "id": "R4",
+     "adults": 3,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-16",
+   "checkout": "2027-01-17",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "たびねこ予約",
+   "cancelled": null,
+   "site": "tabineko",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b107": {
+   "bid": "b107",
+   "number": "TN-250794",
+   "guest": "竹内 大樹",
+   "rooms": [
+    {
+     "id": "R2",
+     "adults": 4,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-31",
+   "checkout": "2027-02-01",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "たびねこ予約",
+   "cancelled": null,
+   "site": "tabineko",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b108": {
+   "bid": "b108",
+   "number": null,
+   "guest": "森田 美穂",
+   "rooms": [
+    {
+     "id": "R9",
+     "adults": 6,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-31",
+   "checkout": "2027-02-02",
+   "nights": 2,
+   "breakfast": "なし",
+   "channel": "電話",
+   "cancelled": null,
+   "site": "form",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b109": {
+   "bid": "b109",
+   "number": null,
+   "guest": "青木 拓也",
+   "rooms": [
+    {
+     "id": "R2",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2026-12-22",
+   "checkout": "2026-12-23",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "電話",
+   "cancelled": "2026-12-13 10:54",
+   "site": "form",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b110": {
+   "bid": "b110",
+   "number": null,
+   "guest": "若林 奈々",
+   "rooms": [
+    {
+     "id": "R1",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-28",
+   "checkout": "2027-01-31",
+   "nights": 3,
+   "breakfast": "なし",
+   "channel": "電話",
+   "cancelled": null,
+   "site": "form",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b111": {
+   "bid": "b111",
+   "number": null,
+   "guest": "山内 直樹",
+   "rooms": [
+    {
+     "id": "R9",
+     "adults": 4,
+     "children": 0
+    }
+   ],
+   "checkin": "2026-12-12",
+   "checkout": "2026-12-13",
+   "nights": 1,
+   "breakfast": "あり",
+   "channel": "電話",
+   "cancelled": null,
+   "site": "form",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b112": {
+   "bid": "b112",
+   "number": null,
+   "guest": "千葉 悠斗",
+   "rooms": [
+    {
+     "id": "R3",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2026-12-13",
+   "checkout": "2026-12-16",
+   "nights": 3,
+   "breakfast": "なし",
+   "channel": "電話",
+   "cancelled": null,
+   "site": "form",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b113": {
+   "bid": "b113",
+   "number": null,
+   "guest": "前川 和也",
+   "rooms": [
+    {
+     "id": "R7",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-06",
+   "checkout": "2027-01-11",
+   "nights": 5,
+   "breakfast": "あり",
+   "channel": "電話",
+   "cancelled": "2027-01-03 20:00",
+   "site": "form",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b114": {
+   "bid": "b114",
+   "number": null,
+   "guest": "島田 美蘭",
+   "rooms": [
+    {
+     "id": "R1",
+     "adults": 3,
+     "children": 1
+    }
+   ],
+   "checkin": "2027-01-22",
+   "checkout": "2027-01-25",
+   "nights": 3,
+   "breakfast": "あり",
+   "channel": "電話",
+   "cancelled": null,
+   "site": "form",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b115": {
+   "bid": "b115",
+   "number": null,
+   "guest": "石井 誠",
+   "rooms": [
+    {
+     "id": "R7",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-03-08",
+   "checkout": "2027-03-10",
+   "nights": 2,
+   "breakfast": "あり",
+   "channel": "電話",
+   "cancelled": null,
+   "site": "form",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b116": {
+   "bid": "b116",
+   "number": null,
+   "guest": "橋本 舞",
+   "rooms": [
+    {
+     "id": "R7",
+     "adults": 2,
+     "children": 2
+    }
+   ],
+   "checkin": "2027-02-28",
+   "checkout": "2027-03-01",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "電話",
+   "cancelled": null,
+   "site": "form",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b117": {
+   "bid": "b117",
+   "number": null,
+   "guest": "横山 健一",
+   "rooms": [
+    {
+     "id": "R5",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-02-17",
+   "checkout": "2027-02-18",
+   "nights": 1,
+   "breakfast": "あり",
+   "channel": "電話",
+   "cancelled": null,
+   "site": "form",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b118": {
+   "bid": "b118",
+   "number": null,
+   "guest": "坂口 麻衣",
+   "rooms": [
+    {
+     "id": "R1",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-04",
+   "checkout": "2027-01-06",
+   "nights": 2,
+   "breakfast": "あり",
+   "channel": "電話",
+   "cancelled": null,
+   "site": "form",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b119": {
+   "bid": "b119",
+   "number": null,
+   "guest": "河野 健一",
+   "rooms": [
+    {
+     "id": "R8",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-23",
+   "checkout": "2027-01-25",
+   "nights": 2,
+   "breakfast": "なし",
+   "channel": "電話",
+   "cancelled": null,
+   "site": "form",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b120": {
+   "bid": "b120",
+   "number": null,
+   "guest": "松井 翔",
+   "rooms": [
+    {
+     "id": "R5",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-10",
+   "checkout": "2027-01-11",
+   "nights": 1,
+   "breakfast": "あり",
+   "channel": "FAX",
+   "cancelled": null,
+   "site": "form",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b121": {
+   "bid": "b121",
+   "number": null,
+   "guest": "杉山 直樹",
+   "rooms": [
+    {
+     "id": "R7",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-02-10",
+   "checkout": "2027-02-11",
+   "nights": 1,
+   "breakfast": "あり",
+   "channel": "FAX",
+   "cancelled": null,
+   "site": "form",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b122": {
+   "bid": "b122",
+   "number": null,
+   "guest": "森田 千尋",
+   "rooms": [
+    {
+     "id": "R8",
+     "adults": 3,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-02-05",
+   "checkout": "2027-02-06",
+   "nights": 1,
+   "breakfast": "あり",
+   "channel": "FAX",
+   "cancelled": null,
+   "site": "form",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b123": {
+   "bid": "b123",
+   "number": null,
+   "guest": "安田 由香",
+   "rooms": [
+    {
+     "id": "R1",
+     "adults": 4,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-21",
+   "checkout": "2027-01-22",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "FAX",
+   "cancelled": null,
+   "site": "form",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b124": {
+   "bid": "b124",
+   "number": null,
+   "guest": "河野 恵子",
+   "rooms": [
+    {
+     "id": "R5",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-02-08",
+   "checkout": "2027-02-11",
+   "nights": 3,
+   "breakfast": "あり",
+   "channel": "メール",
+   "cancelled": null,
+   "site": "form",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b125": {
+   "bid": "b125",
+   "number": null,
+   "guest": "Leo Dubois",
+   "rooms": [
+    {
+     "id": "R7",
+     "adults": 1,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-12",
+   "checkout": "2027-01-15",
+   "nights": 3,
+   "breakfast": "あり",
+   "channel": "メール",
+   "cancelled": null,
+   "site": "form",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b126": {
+   "bid": "b126",
+   "number": null,
+   "guest": "Noah Lee",
+   "rooms": [
+    {
+     "id": "R5",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-27",
+   "checkout": "2027-01-29",
+   "nights": 2,
+   "breakfast": "なし",
+   "channel": "メール",
+   "cancelled": "2027-01-18 17:00",
+   "site": "form",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b127": {
+   "bid": "b127",
+   "number": null,
+   "guest": "Lucas Dubois",
+   "rooms": [
+    {
+     "id": "R7",
+     "adults": 2,
+     "children": 1
+    }
+   ],
+   "checkin": "2027-01-17",
+   "checkout": "2027-01-18",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "メール",
+   "cancelled": null,
+   "site": "form",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b128": {
+   "bid": "b128",
+   "number": null,
+   "guest": "Ava Park",
+   "rooms": [
+    {
+     "id": "R2",
+     "adults": 2,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-01-18",
+   "checkout": "2027-01-19",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "メール",
+   "cancelled": null,
+   "site": "form",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b129": {
+   "bid": "b129",
+   "number": null,
+   "guest": "上田 修",
+   "rooms": [
+    {
+     "id": "R8",
+     "adults": 6,
+     "children": 0
+    }
+   ],
+   "checkin": "2027-02-11",
+   "checkout": "2027-02-13",
+   "nights": 2,
+   "breakfast": "なし",
+   "channel": "メール",
+   "cancelled": null,
+   "site": "form",
+   "trap": null,
+   "overlapWith": null
+  },
+  "b130": {
+   "bid": "b130",
+   "number": null,
+   "guest": "斉藤 翔",
+   "rooms": [
+    {
+     "id": "R5",
+     "adults": 3,
+     "children": 0
+    }
+   ],
+   "checkin": "2026-12-26",
+   "checkout": "2026-12-27",
+   "nights": 1,
+   "breakfast": "なし",
+   "channel": "電話",
+   "cancelled": null,
+   "site": "form",
+   "trap": null,
+   "overlapWith": null
+  }
+ },
+ "overlaps": [
+  [
+   "b071",
+   "b093"
+  ],
+  [
+   "b080",
+   "b094"
+  ],
+  [
+   "b088",
+   "b095"
+  ],
+  [
+   "b008",
+   "b096"
+  ]
+ ]
+}

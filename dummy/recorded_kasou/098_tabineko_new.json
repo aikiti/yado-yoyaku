@@ -1,0 +1,113 @@
+{
+ "file": "098_tabineko_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:33:14.343Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "たびねこ予約",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "TN-250267"
+    ],
+    "booking_number_text": "TN-250267",
+    "guest_name": "坂口 直樹 様",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 2,
+     "weekday_text": "土",
+     "time": "17:00",
+     "text": "2027年1月2日(土)17:00"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 1,
+     "day": 3,
+     "weekday_text": "日",
+     "time": "10:00",
+     "text": "2027年1月3日(日)10:00"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "一棟貸し「雫」",
+      "guess": "R4",
+      "adults": 2,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "大人2名",
+    "breakfast": "yes",
+    "plan": "朝食付きプラン",
+    "amount": 12000,
+    "requests": "到着が遅くなるかもしれません。",
+    "concerns": []
+   },
+   "usage": {
+    "input": 855,
+    "output": 424,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "たびねこ予約",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "TN-250267"
+    ],
+    "booking_number_text": "TN-250267",
+    "guest_name": "坂口 直樹",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 2,
+     "weekday_text": "土",
+     "time": "17:00",
+     "text": "2027年1月2日(土)17:00"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 1,
+     "day": 3,
+     "weekday_text": "日",
+     "time": "10:00",
+     "text": "2027年1月3日(日)10:00"
+    },
+    "nights": 1,
+    "nights_text": "1泊",
+    "rooms": [
+     {
+      "text": "一棟貸し「雫」",
+      "guess": "R4",
+      "adults": 2,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": null,
+    "infants": null,
+    "people_text": "大人2名",
+    "breakfast": "yes",
+    "plan": "朝食付きプラン",
+    "amount": 12000,
+    "requests": "到着が遅くなるかもしれません。",
+    "concerns": []
+   },
+   "usage": {
+    "input": 855,
+    "output": 422,
+    "thought": 0
+   }
+  }
+ ]
+}

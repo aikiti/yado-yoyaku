@@ -1,0 +1,113 @@
+{
+ "file": "134_staywagon_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:37:45.134Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "StayWagon",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "SW-89291"
+    ],
+    "booking_number_text": "SW-89291",
+    "guest_name": "Liam Park",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 23,
+     "weekday_text": "Tue",
+     "time": "15:00",
+     "text": "Tue, 23 Feb 2027"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 25,
+     "weekday_text": "Thu",
+     "time": null,
+     "text": "Thu, 25 Feb 2027"
+    },
+    "nights": 2,
+    "nights_text": "2 nights",
+    "rooms": [
+     {
+      "text": "Shizuku House (Entire house)",
+      "guess": "R4",
+      "adults": 1,
+      "children": null
+     }
+    ],
+    "adults": 1,
+    "children": null,
+    "infants": null,
+    "people_text": "1 adult",
+    "breakfast": "no",
+    "plan": "Room only",
+    "amount": 24000,
+    "requests": "Arrival around 17:00",
+    "concerns": []
+   },
+   "usage": {
+    "input": 838,
+    "output": 403,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "StayWagon",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "SW-89291"
+    ],
+    "booking_number_text": "SW-89291",
+    "guest_name": "Liam Park",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 23,
+     "weekday_text": "Tue",
+     "time": "15:00",
+     "text": "Tue, 23 Feb 2027"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 25,
+     "weekday_text": "Thu",
+     "time": null,
+     "text": "Thu, 25 Feb 2027"
+    },
+    "nights": 2,
+    "nights_text": "2 nights",
+    "rooms": [
+     {
+      "text": "Shizuku House (Entire house)",
+      "guess": "R4",
+      "adults": 1,
+      "children": null
+     }
+    ],
+    "adults": 1,
+    "children": null,
+    "infants": null,
+    "people_text": "1 adult",
+    "breakfast": "no",
+    "plan": "Room only",
+    "amount": 24000,
+    "requests": "Arrival around 17:00",
+    "concerns": []
+   },
+   "usage": {
+    "input": 838,
+    "output": 403,
+    "thought": 0
+   }
+  }
+ ]
+}

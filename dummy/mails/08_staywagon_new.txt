@@ -1,0 +1,26 @@
+From: StayWagon <no-reply@staywagon.example>
+To: yoyaku@yado.example
+Date: 2026-11-10 07:48
+Subject: [StayWagon] New reservation - SW-88507
+Content-Type: text/plain
+
+Hello Mihon no Yado,
+
+StayWagon has received a new reservation for your property.
+
+--- Reservation ---
+Booking ref     : SW-88507
+Status          : New
+Guest name      : Sophie Laurent
+Check-in        : Fri, 5 Feb 2027 (check-in from 15:00)
+Check-out       : Mon, 8 Feb 2027
+Length of stay  : 3 nights
+Room            : Shio I Cottage
+Guests          : 2 adults
+Meal plan       : Breakfast included
+Total price     : JPY 96,000
+Guest request   : -
+-------------------
+
+Please do not reply to this email.
+StayWagon Partner Desk

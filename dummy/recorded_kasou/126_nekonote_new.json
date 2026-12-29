@@ -1,0 +1,113 @@
+{
+ "file": "126_nekonote_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:36:40.216Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ねこのて予約エンジン",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "KM-10863"
+    ],
+    "booking_number_text": "KM-10863",
+    "guest_name": "Lucas Moreau 様",
+    "checkin": {
+     "year": 2027,
+     "month": 3,
+     "day": 14,
+     "weekday_text": "日",
+     "time": "15:00",
+     "text": "2027年3月14日(日)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 3,
+     "day": 17,
+     "weekday_text": "水",
+     "time": null,
+     "text": "3月17日(水)"
+    },
+    "nights": 3,
+    "nights_text": "3泊",
+    "rooms": [
+     {
+      "text": "若草(一棟貸し・5名様まで)",
+      "guess": "R3",
+      "adults": 5,
+      "children": null
+     }
+    ],
+    "adults": 5,
+    "children": null,
+    "infants": null,
+    "people_text": "大人5名",
+    "breakfast": "yes",
+    "plan": "朝食付きプラン",
+    "amount": 62400,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 881,
+    "output": 402,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ねこのて予約エンジン",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "KM-10863"
+    ],
+    "booking_number_text": "KM-10863",
+    "guest_name": "Lucas Moreau",
+    "checkin": {
+     "year": 2027,
+     "month": 3,
+     "day": 14,
+     "weekday_text": "日",
+     "time": "15:00",
+     "text": "2027年3月14日(日)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 3,
+     "day": 17,
+     "weekday_text": "水",
+     "time": null,
+     "text": "3月17日(水)"
+    },
+    "nights": 3,
+    "nights_text": "3泊",
+    "rooms": [
+     {
+      "text": "若草(一棟貸し・5名様まで)",
+      "guess": "R3",
+      "adults": 5,
+      "children": null
+     }
+    ],
+    "adults": 5,
+    "children": null,
+    "infants": null,
+    "people_text": "大人5名",
+    "breakfast": "yes",
+    "plan": "朝食付きプラン",
+    "amount": 62400,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 881,
+    "output": 401,
+    "thought": 0
+   }
+  }
+ ]
+}

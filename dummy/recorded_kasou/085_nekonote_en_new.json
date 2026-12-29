@@ -1,0 +1,113 @@
+{
+ "file": "085_nekonote_en_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:31:22.364Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "Nekonote Booking Engine",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "KM-10844"
+    ],
+    "booking_number_text": "KM-10844",
+    "guest_name": "Emma Kim",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 12,
+     "weekday_text": "Fri",
+     "time": "18:00",
+     "text": "12 Feb 2027 (Fri)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 14,
+     "weekday_text": "Sun",
+     "time": null,
+     "text": "14 Feb 2027 (Sun)"
+    },
+    "nights": 2,
+    "nights_text": "2",
+    "rooms": [
+     {
+      "text": "Ran House (Entire house)",
+      "guess": "R7",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "adults": 1,
+    "children": 0,
+    "infants": 0,
+    "people_text": "Adults: 1",
+    "breakfast": "no",
+    "plan": "Room only",
+    "amount": 36000,
+    "requests": "none",
+    "concerns": []
+   },
+   "usage": {
+    "input": 895,
+    "output": 401,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "Nekonote Booking Engine",
+    "facility": "Mihon no Yado",
+    "booking_numbers": [
+     "KM-10844"
+    ],
+    "booking_number_text": "KM-10844",
+    "guest_name": "Emma Kim",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 12,
+     "weekday_text": "Fri",
+     "time": "18:00",
+     "text": "12 Feb 2027 (Fri)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 14,
+     "weekday_text": "Sun",
+     "time": null,
+     "text": "14 Feb 2027 (Sun)"
+    },
+    "nights": 2,
+    "nights_text": "2",
+    "rooms": [
+     {
+      "text": "Ran House (Entire house)",
+      "guess": "R7",
+      "adults": 1,
+      "children": 0
+     }
+    ],
+    "adults": 1,
+    "children": 0,
+    "infants": 0,
+    "people_text": "Adults: 1",
+    "breakfast": "no",
+    "plan": "Room only",
+    "amount": 36000,
+    "requests": "none",
+    "concerns": []
+   },
+   "usage": {
+    "input": 895,
+    "output": 401,
+    "thought": 0
+   }
+  }
+ ]
+}

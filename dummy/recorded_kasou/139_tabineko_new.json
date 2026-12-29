@@ -1,0 +1,117 @@
+{
+ "file": "139_tabineko_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:38:17.886Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "たびねこ予約",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "TN-250751"
+    ],
+    "booking_number_text": "TN-250751",
+    "guest_name": "若林 和也",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 23,
+     "weekday_text": "土",
+     "time": "15:00",
+     "text": "2027年1月23日(土)15:00"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 1,
+     "day": 25,
+     "weekday_text": "月",
+     "time": "10:00",
+     "text": "2027年1月25日(月)10:00"
+    },
+    "nights": 3,
+    "nights_text": "3泊",
+    "rooms": [
+     {
+      "text": "一棟貸し「蘭」",
+      "guess": "R7",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": 1,
+    "infants": null,
+    "people_text": "大人2名・子ども1名",
+    "breakfast": "yes",
+    "plan": "朝食付きプラン",
+    "amount": 36000,
+    "requests": null,
+    "concerns": [
+     "チェックイン2027年1月23日は土曜日ですが、チェックアウトまでの泊数が3泊と記載されておりチェックアウトの日付（1月25日）と食い違っています"
+    ]
+   },
+   "usage": {
+    "input": 849,
+    "output": 474,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "たびねこ予約",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "TN-250751"
+    ],
+    "booking_number_text": "TN-250751",
+    "guest_name": "若林 和也",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 23,
+     "weekday_text": "土",
+     "time": "15:00",
+     "text": "2027年1月23日(土)15:00"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 1,
+     "day": 25,
+     "weekday_text": "月",
+     "time": "10:00",
+     "text": "2027年1月25日(月)10:00"
+    },
+    "nights": 3,
+    "nights_text": "3泊",
+    "rooms": [
+     {
+      "text": "一棟貸し「蘭」",
+      "guess": "R7",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": 1,
+    "infants": null,
+    "people_text": "大人2名・子ども1名",
+    "breakfast": "yes",
+    "plan": "朝食付きプラン",
+    "amount": 36000,
+    "requests": null,
+    "concerns": [
+     "チェックインからチェックアウトまでの日数が泊数（3泊）と一致しません"
+    ]
+   },
+   "usage": {
+    "input": 849,
+    "output": 449,
+    "thought": 0
+   }
+  }
+ ]
+}

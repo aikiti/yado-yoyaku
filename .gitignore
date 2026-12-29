@@ -1,0 +1,29 @@
+# まとめた1ファイル（tools/bundle.js が作る）
+dist/
+
+# 仮想試験運用の結果
+仮想試験運用/node_run/
+
+# clasp の設定（スクリプトの ID が入る）
+.clasp.json
+.clasprc.json
+
+# キーや控え
+*.key
+*api_key*
+.env
+*.bak
+
+# 書き出す道具の印
+.kakidashi
+
+# そのほか
+node_modules/
+__pycache__/
+.DS_Store
+練習用の宿/scenes/*/ops.json
+練習用の宿/scenes/*/kept/
+
+# 本物の予約者一覧など（お客様の情報が入る）
+*.csv
+*.xlsx

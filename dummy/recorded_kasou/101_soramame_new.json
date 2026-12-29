@@ -1,0 +1,125 @@
+{
+ "file": "101_soramame_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:33:30.778Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "そらまめトラベル",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "SM-56181"
+    ],
+    "booking_number_text": "SM-56181",
+    "guest_name": "大野 友美",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 17,
+     "weekday_text": "水",
+     "time": null,
+     "text": "2027/02/17(水)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 20,
+     "weekday_text": "土",
+     "time": null,
+     "text": "2027/02/20(土)"
+    },
+    "nights": 3,
+    "nights_text": "3泊",
+    "rooms": [
+     {
+      "text": "Wakakusa Villa(大人2名・子ども2名)",
+      "guess": "R3",
+      "adults": 2,
+      "children": 2
+     },
+     {
+      "text": "Shizuku House(大人2名)",
+      "guess": "R4",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "adults": 4,
+    "children": 2,
+    "infants": null,
+    "people_text": "合計 大人4名・子ども2名",
+    "breakfast": "yes",
+    "plan": "朝食付きプラン",
+    "amount": 84000,
+    "requests": "記念日の旅行です。",
+    "concerns": []
+   },
+   "usage": {
+    "input": 896,
+    "output": 459,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "そらまめトラベル",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "SM-56181"
+    ],
+    "booking_number_text": "SM-56181",
+    "guest_name": "大野 友美",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 17,
+     "weekday_text": "水",
+     "time": null,
+     "text": "2027/02/17(水)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 20,
+     "weekday_text": "土",
+     "time": null,
+     "text": "2027/02/20(土)"
+    },
+    "nights": 3,
+    "nights_text": "3泊",
+    "rooms": [
+     {
+      "text": "Wakakusa Villa(大人2名・子ども2名)",
+      "guess": "R3",
+      "adults": 2,
+      "children": 2
+     },
+     {
+      "text": "Shizuku House(大人2名)",
+      "guess": "R4",
+      "adults": 2,
+      "children": 0
+     }
+    ],
+    "adults": 4,
+    "children": 2,
+    "infants": null,
+    "people_text": "合計 大人4名・子ども2名",
+    "breakfast": "yes",
+    "plan": "朝食付きプラン",
+    "amount": 84000,
+    "requests": "記念日の旅行です。",
+    "concerns": []
+   },
+   "usage": {
+    "input": 896,
+    "output": 459,
+    "thought": 0
+   }
+  }
+ ]
+}

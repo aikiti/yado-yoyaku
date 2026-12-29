@@ -1,0 +1,113 @@
+{
+ "file": "131_soramame_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:37:28.056Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "そらまめトラベル",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "SM-56452"
+    ],
+    "booking_number_text": "SM-56452",
+    "guest_name": "平野 恵子",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 5,
+     "weekday_text": "金",
+     "time": null,
+     "text": "2027/02/05(金)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 7,
+     "weekday_text": "日",
+     "time": null,
+     "text": "2027/02/07(日)"
+    },
+    "nights": 2,
+    "nights_text": "2泊",
+    "rooms": [
+     {
+      "text": "Akatsuki House",
+      "guess": "R1",
+      "adults": 1,
+      "children": null
+     }
+    ],
+    "adults": 1,
+    "children": null,
+    "infants": null,
+    "people_text": "大人1名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 28000,
+    "requests": "なし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 851,
+    "output": 394,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "そらまめトラベル",
+    "facility": "見本の宿",
+    "booking_numbers": [
+     "SM-56452"
+    ],
+    "booking_number_text": "SM-56452",
+    "guest_name": "平野 恵子",
+    "checkin": {
+     "year": 2027,
+     "month": 2,
+     "day": 5,
+     "weekday_text": "金",
+     "time": null,
+     "text": "2027/02/05(金)"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 2,
+     "day": 7,
+     "weekday_text": "日",
+     "time": null,
+     "text": "2027/02/07(日)"
+    },
+    "nights": 2,
+    "nights_text": "2泊",
+    "rooms": [
+     {
+      "text": "Akatsuki House",
+      "guess": "R1",
+      "adults": 1,
+      "children": null
+     }
+    ],
+    "adults": 1,
+    "children": null,
+    "infants": null,
+    "people_text": "大人1名",
+    "breakfast": "no",
+    "plan": "素泊まり",
+    "amount": 28000,
+    "requests": null,
+    "concerns": []
+   },
+   "usage": {
+    "input": 851,
+    "output": 393,
+    "thought": 0
+   }
+  }
+ ]
+}

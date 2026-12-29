@@ -1,0 +1,25 @@
+From: StayWagon <no-reply@staywagon.example>
+To: yoyaku@yado.example
+Date: 2026-12-27 09:05
+Subject: [StayWagon] New reservation - SW-89355
+Content-Type: text/plain
+
+Hello Mihon no Yado,
+
+StayWagon has received a new reservation for your property.
+
+--- Reservation ---
+Booking ref     : SW-89355
+Status          : New
+Guest name      : Felix Silva
+Check-in        : Sun, 28 Feb 2027 (check-in from 15:00)
+Check-out       : Wed, 3 Mar 2027
+Length of stay  : 3 nights
+Room            : Asagiri House (Entire house)
+Guests          : 2 adults
+Meal plan       : Room only
+Total price     : JPY 39,000
+-------------------
+
+Please do not reply to this email.
+StayWagon Partner Desk

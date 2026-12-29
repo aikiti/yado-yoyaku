@@ -1,0 +1,109 @@
+{
+ "file": "086_form_new.txt",
+ "model": "gemini-3.5-flash-lite",
+ "recordedAt": "2026-11-28T03:31:27.666Z",
+ "runs": [
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "見本の宿 公式",
+    "facility": "見本の宿",
+    "booking_numbers": [],
+    "booking_number_text": null,
+    "guest_name": "福田 誠",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 4,
+     "weekday_text": null,
+     "time": "19:00ごろ",
+     "text": "2027/01/04"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 1,
+     "day": 8,
+     "weekday_text": null,
+     "time": null,
+     "text": "2027/01/08"
+    },
+    "nights": null,
+    "nights_text": null,
+    "rooms": [
+     {
+      "text": "ひなた",
+      "guess": "R9",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": 4,
+    "infants": null,
+    "people_text": "大人2名・子ども4名",
+    "breakfast": "no",
+    "plan": null,
+    "amount": null,
+    "requests": "とくになし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 782,
+    "output": 364,
+    "thought": 0
+   }
+  },
+  {
+   "data": {
+    "kind": "new",
+    "not_booking_type": null,
+    "site": "ホームページのご予約フォーム",
+    "facility": "見本の宿",
+    "booking_numbers": [],
+    "booking_number_text": null,
+    "guest_name": "福田 誠",
+    "checkin": {
+     "year": 2027,
+     "month": 1,
+     "day": 4,
+     "weekday_text": null,
+     "time": "19:00ごろ",
+     "text": "2027/01/04"
+    },
+    "checkout": {
+     "year": 2027,
+     "month": 1,
+     "day": 8,
+     "weekday_text": null,
+     "time": null,
+     "text": "2027/01/08"
+    },
+    "nights": null,
+    "nights_text": null,
+    "rooms": [
+     {
+      "text": "ひなた",
+      "guess": "R9",
+      "adults": null,
+      "children": null
+     }
+    ],
+    "adults": 2,
+    "children": 4,
+    "infants": null,
+    "people_text": "大人2名・子ども4名",
+    "breakfast": "no",
+    "plan": null,
+    "amount": null,
+    "requests": "とくになし",
+    "concerns": []
+   },
+   "usage": {
+    "input": 782,
+    "output": 364,
+    "thought": 0
+   }
+  }
+ ]
+}
