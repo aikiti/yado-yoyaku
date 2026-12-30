@@ -2,7 +2,7 @@
 
 この文は、宿の方に頼まれて「予約の仕組み」を入れるのを手伝う AI（Claude Code・Codex・Gemini CLI など）に向けて書いています。
 人が読む入れ方は [docs/入れ方.md](docs/入れ方.md) です。
-仕組みの提供は aikichi-dx（https://aikichi-dx.com）、ライセンスは MIT です（[LICENSE](LICENSE)）。
+仕組みの提供は aikichi-dx（[aikichi-dx.com](https://aikichi-dx.com)）、ライセンスは MIT です（[LICENSE](LICENSE)）。
 
 ## あなたの役目
 
@@ -44,7 +44,7 @@
 node tools/run_tests.js
 ```
 
-東京時間と世界標準時の両方で、失敗が 0 であることを見ます。
+東京時間と世界標準時の両方で、失敗が 0 であることを見ます。1〜5分かかります。1回のコマンドに時間の制限があるときは、裏で動かして終わりを待ってください。
 
 ### 2. 部屋の表を下書きする
 

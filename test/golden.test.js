@@ -58,7 +58,8 @@ function outputs() {
 
 test('毎朝の一覧と稼働表シートの中身が、控えと1文字も変わらない', () => {
   const out = outputs();
-  if (!fs.existsSync(GOLD) || process.env.UPDATE_GOLDEN === '1') {
+  if (process.env.UPDATE_GOLDEN !== '1') assert.ok(fs.existsSync(GOLD), '控え（test/golden/morning_grid.json）がありません');
+  if (process.env.UPDATE_GOLDEN === '1') {
     fs.mkdirSync(path.dirname(GOLD), { recursive: true });
     fs.writeFileSync(GOLD, JSON.stringify(out, null, 1));
   }

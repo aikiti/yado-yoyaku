@@ -13,6 +13,7 @@ const ROOT = path.resolve(__dirname, '..');
 const files = fs.readdirSync(path.join(ROOT, 'test')).filter((f) => f.endsWith('.test.js')).map((f) => path.join('test', f));
 let failed = false;
 for (const tz of ['Asia/Tokyo', 'UTC']) {
+  console.log('TZ=' + tz + ' で回しています（1〜3分。終わるまで何も出ません）');
   const r = spawnSync(process.execPath, ['--test', '--test-reporter=spec'].concat(files), {
     cwd: ROOT, env: Object.assign({}, process.env, { TZ: tz }), encoding: 'utf8'
   });

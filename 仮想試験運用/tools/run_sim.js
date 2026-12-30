@@ -43,6 +43,7 @@ const RV = require(path.join(__dirname, 'review_cols.js'));
 const CLEAN_CHECK = require(path.join(__dirname, 'clean_check.js'));
 
 const SET = process.env.SET || 'kasou';
+console.error('流しています（2か月分で4〜7分。終わるまで何も出ません）');
 // 追加の形（PLUS=tsuika）: もとの組に、別の組のメール・正解・宿の方の役の手直しを重ねる
 const PLUS = process.env.PLUS || '';
 const readJson = (name) => JSON.parse(fs.readFileSync(path.join(ROOT, 'dummy', name), 'utf8'));

@@ -154,8 +154,10 @@ node 仮想試験運用/tools/run_nise.js
 grep -n "GmailApp" src/*.js
 ```
 
+Windows の PowerShell では `Select-String "GmailApp" src/*.js` と打ちます。
+
 ## 不具合や心配な点を見つけたら
 
-- **安全の穴**（悪用できそうな所）は、だれでも見られる Issue に書かず、このリポジトリの「Security」→「Report a vulnerability」から知らせてください
+- **安全の穴**（悪用できそうな所）は、だれでも見られる Issue に書かず、このリポジトリの上のタブ「Security and quality」→「Report a vulnerability」から知らせてください（[ここからも開けます](https://github.com/aikiti/yado-yoyaku/security/advisories/new)。GitHub へのログインが要ります）
 - ほかの不具合は、GitHub の Issue に書いてください
 - どちらにも、お客様の情報や API キーは書かないでください
